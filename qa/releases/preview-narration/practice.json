@@ -1,0 +1,23 @@
+{
+  "dataset": null,
+  "status": "BLOCKED",
+  "practice": true,
+  "stage": "before",
+  "metrics": {
+    "all": {
+      "n": 60,
+      "median": 0.9754286763891913,
+      "p10": 0.9146032320935232,
+      "minimum": 0.8791037534733963
+    },
+    "illustration": {
+      "n": 60,
+      "median": 0.9754286763891913,
+      "p10": 0.9146032320935232,
+      "minimum": 0.8791037534733963
+    },
+    "photo": null
+  },
+  "blind": null,
+  "warnings": 20
+}

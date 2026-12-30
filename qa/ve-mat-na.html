@@ -1,0 +1,34 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khoanh hình • Mây</title>
+<style>body{font:16px/1.5 system-ui;background:#f5f2ee;color:#233153;margin:20px auto;padding:0 12px;max-width:900px}button,select,input{font:inherit;max-width:100%;padding:7px;border:1px solid #b3bbcd;background:white;border-radius:8px;margin:4px}button{cursor:pointer;color:#fff;background:#16665e}canvas{display:block;max-width:100%;max-height:68vh;cursor:crosshair;touch-action:none;margin:12px auto}#tip{color:#995a12}</style>
+<h2>Vẽ mặt nạ đối chiếu thủ công</h2><p>Chọn một ảnh PNG. Tô kín phần nhìn thấy của nhân vật, kể cả tóc và phụ kiện. Loại nền và khe hở. Màu xanh là phần sẽ giữ. Mở ảnh khác sẽ xóa nét hiện tại.</p>
+<input type="file" id="file" accept="image/png"><select id="mode"><option value="add">Tô chủ thể</option><option value="erase">Xóa vùng</option></select><label>Cỡ cọ <input id="brush" type="range" min="1" max="125" value="12"></label>
+<button id="undo">Hoàn tác</button><button id="save">Tải PNG nhị phân</button><label><input type="checkbox" id="only">Xem mặt nạ</label><div id="tip"></div>
+<canvas id="c"></canvas>
+<script>
+const $=id=>document.getElementById(id),c=$('c'),ctx=c.getContext('2d'),m=document.createElement('canvas'),a=m.getContext('2d',{willReadFrequently:true})
+let im,trace,historyList=[],base
+function paint(){
+ if(!im)return
+ a.fillStyle='black';a.fillRect(0,0,m.width,m.height)
+ for(let s of historyList){a.strokeStyle=s.color;a.lineWidth=s.size;a.lineJoin=a.lineCap='round';a.beginPath();a.moveTo(...s.points[0]);for(let p of s.points)a.lineTo(...p);a.stroke()}
+ ctx.clearRect(0,0,c.width,c.height)
+ if($('only').checked)return ctx.drawImage(m,0,0)
+ ctx.drawImage(im,0,0);let pixels=ctx.getImageData(0,0,c.width,c.height),mask=a.getImageData(0,0,m.width,m.height)
+ for(let i=0;i<pixels.data.length;i+=4)if(mask.data[i]>=128){pixels.data[i]*=.5;pixels.data[i+1]=pixels.data[i+1]*.45+140;pixels.data[i+2]*=.8;pixels.data[i+3]=255}
+ ctx.putImageData(pixels,0,0)
+}
+$('file').onchange=async e=>{
+ let f=e.target.files[0];if(!f)return;let pic=await createImageBitmap(f)
+ if(pic.width*pic.height>16000000){$('tip').textContent='Tối đa 16 triệu pixel.';return}
+ im=pic;base=f.name.replace(/\.png$/i,'');historyList=[];c.width=m.width=im.width;c.height=m.height=im.height;paint();$('tip').textContent=base+' · '+im.width+' × '+im.height
+}
+function draw(e){let r=c.getBoundingClientRect();trace.points.push([(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]);paint()}
+c.onpointerdown=e=>{if(!im)return;c.setPointerCapture(e.pointerId);trace={color:$('mode').value==='add'?'white':'black',size:+$('brush').value,points:[]};historyList.push(trace);draw(e)}
+c.onpointermove=e=>{if(trace)draw(e)};c.onpointerup=c.onpointercancel=()=>trace=null
+$('undo').onclick=()=>{historyList.pop();paint()};$('only').onchange=paint
+$('save').onclick=()=>{
+ if(!im)return;let data=a.getImageData(0,0,m.width,m.height)
+ for(let i=0;i<data.data.length;i+=4)data.data[i]=data.data[i+1]=data.data[i+2]=data.data[i]>=128?255:0
+ a.putImageData(data,0,0);let link=document.createElement('a');link.download=base+'-mask.png';link.href=m.toDataURL();link.click();paint()
+}
+</script></html>

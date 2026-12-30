@@ -1,0 +1,17 @@
+{
+  "name": "may25-studio",
+  "version": "3.3.0-preview",
+  "description": "May25 studio • Vietnamese speech and layered animation",
+  "scripts": {
+    "test": "node --test tests/stage.test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^7.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "onnxruntime-node": "^1.22.0"
+  },
+  "private": true
+}

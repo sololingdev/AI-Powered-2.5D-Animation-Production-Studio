@@ -1,0 +1,35 @@
+{
+  "version": "v1.4",
+  "status": "PASS",
+  "elapsed_seconds": 14.43,
+  "frames": 29,
+  "shots": 6,
+  "resolution": [
+    512,
+    288
+  ],
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 512,
+        "height": 288,
+        "r_frame_rate": "12/1",
+        "duration": "2.416667",
+        "nb_frames": "29"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "2.416000",
+        "nb_frames": "115"
+      }
+    ]
+  },
+  "cache": "ee6b8db67727a0",
+  "scope": "Linux Blender 4.3.2, FFmpeg; draft smoke + cumulative unittest"
+}

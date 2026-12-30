@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "episodes": [
+    {
+      "Role2": {
+        "body.png": "4c2a0d130172a63e75cacb575033892cb3479d28f8a08e91ff2d7ac25d2fdcac",
+        "upper.png": "98f3f8d5254b14ca2485e70049c21596c1d2414a77e17553d21c2c03042d6452",
+        "leg.png": "31299053d2a94962ae8ee79740988db53a92e6f44d6221ccac8b882ff960a8ee",
+        "lower.png": "d17ce985285ba04a42b850486b6299bcee4ab1f96a52d3725e07a6b75a4b72a4",
+        "foot.png": "792ca589780b00c9dcbf431e0894e0516dc490cb942f416f121b4d110900710c",
+        "head.png": "694230d33e50a7020d030e703bc675b1b6849a3a256b6e95062c9e72577e4929",
+        "voice": "linh",
+        "variant": "base"
+      },
+      "main": {
+        "body.png": "451d6b236a8b4ff2f889f011025672f6551eb21286f79bd8c1c176d68de7c292",
+        "upper.png": "5ff7f57248f85e441db30703344a4aa4bc5aafbd52de29f3f3a7bc904c407274",
+        "leg.png": "2fcd9217b0f214a004ecc52c16a0a8ed546e9d59e6e98afdad6bbcf551d5f21e",
+        "lower.png": "4900e049f8cb88ae2a659aa01b6180469eedc6d9afba52b15804b43b97e935c9",
+        "foot.png": "86b4c86563812143deffcc017b40e4fd75c49b087a80c9a349a23b501d27fe70",
+        "head.png": "8f8845230881da75e83e6a8a9eae03f32a2c3950c4a8e30557122334543a54ec",
+        "voice": "may",
+        "variant": "base"
+      }
+    },
+    {
+      "Role2": {
+        "body.png": "4c2a0d130172a63e75cacb575033892cb3479d28f8a08e91ff2d7ac25d2fdcac",
+        "upper.png": "98f3f8d5254b14ca2485e70049c21596c1d2414a77e17553d21c2c03042d6452",
+        "leg.png": "31299053d2a94962ae8ee79740988db53a92e6f44d6221ccac8b882ff960a8ee",
+        "lower.png": "d17ce985285ba04a42b850486b6299bcee4ab1f96a52d3725e07a6b75a4b72a4",
+        "foot.png": "792ca589780b00c9dcbf431e0894e0516dc490cb942f416f121b4d110900710c",
+        "head.png": "694230d33e50a7020d030e703bc675b1b6849a3a256b6e95062c9e72577e4929",
+        "voice": "linh",
+        "variant": "base"
+      },
+      "main": {
+        "body.png": "0e710473fa6df5c3333d7d52a6ff88d2911e7d7b9075e0037e70752ccb8c2862",
+        "upper.png": "c140b129aeb1cfd09dfbd9ec050c25f2422c0b7459856ec1133ba6032c59e636",
+        "leg.png": "2fcd9217b0f214a004ecc52c16a0a8ed546e9d59e6e98afdad6bbcf551d5f21e",
+        "lower.png": "1fb9c9ecc0311f2b9de3229ca66ecfd815cf9760503a1bb5fc8268ea97035fa2",
+        "foot.png": "1a4ccc5261fcf699cf8e2cb5a204695bacf81ab8d925a0b8f2b8b529196af072",
+        "head.png": "8f8845230881da75e83e6a8a9eae03f32a2c3950c4a8e30557122334543a54ec",
+        "voice": "may",
+        "variant": "rain"
+      }
+    }
+  ]
+}

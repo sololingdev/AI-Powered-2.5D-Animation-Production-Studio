@@ -1,0 +1,2 @@
+PASS: 3 offline ballots, 20 unique cards each, 5 choices per item, JS mock, no scores saved
+PASS: offline aggregation arithmetic + malformed batch rejection. Mask editor syntax checked.

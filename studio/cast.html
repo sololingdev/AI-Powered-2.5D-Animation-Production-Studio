@@ -1,0 +1,176 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mây • Sổ nhân vật</title>
+<style>
+@font-face{font-family:May;src:url('/font.ttf')}*{box-sizing:border-box}body{background:#eff2f5;color:#202442;margin:0;font:16px May,system-ui}main{max-width:1260px;margin:auto;padding:24px}header{display:flex;align-items:center;gap:20px;flex-wrap:wrap}a{color:#13645c}h1,h2{margin:6px 0}h2{font-size:20px}small,p{color:#5e6580}section{border-radius:18px;background:white;padding:20px;box-shadow:0 3px 10px #2730500c;min-width:0}label{display:block;font-size:14px;margin-top:10px}button,input,select,textarea{box-sizing:border-box;max-width:100%;padding:9px;border:1px solid #d6dcea;border-radius:10px;font:inherit;color:inherit;background:#f7f8fb}input:not([type=checkbox]),textarea,select{display:block;width:100%}button{background:#23294a;color:white;cursor:pointer;margin:8px 5px 0 0}button:hover{background:#414c83}.ok{background:#087269}#notice{position:sticky;top:0;z-index:3;padding:12px 18px;background:#202442;color:#fbe8ae;border-radius:12px;margin:12px 0}article{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:14px}canvas{width:100%;background:#dfe6ee;border-radius:12px;touch-action:none;cursor:crosshair}pre{font:13px/1.45 monospace;overflow-wrap:anywhere;white-space:pre-wrap;max-height:250px;overflow:auto}.sw{width:24px;height:24px;display:inline-block;border-radius:50%;margin:3px}summary{cursor:pointer;padding:10px 0}hr{border:0;border-top:1px solid #e2e4ed;margin:16px 0} @media(max-width:880px){article{grid-template-columns:1fr}}
+</style>
+<main><header><a href="/">← Trình dựng phim</a><h1>Sổ nhân vật</h1><small>MÂY STUDIO　/　LƯU CỤC BỘ</small></header>
+<div id="notice" role="status">Mở hồ sơ cũ hoặc dùng bộ Mây và Linh. Tải sổ về máy trước khi đóng trang.</div>
+<article>
+<section><h2>01　Danh sách vai</h2><label>Người duyệt<input id="by" placeholder="Tên người duyệt"></label><label>Lý do thay đổi<input id="reason" value="Duyệt thiết kế"></label>
+<label>Thêm vai bằng tên<input id="newName" placeholder="Ví dụ Vừng"></label><button id="newRole">Tạo vai</button>
+<button id="sample">Dùng Mây và Linh</button>
+<label>Nạp registry.json hoặc sổ đã lưu<input id="bookFile" type="file" accept=".json"></label>
+<label>Nhân vật<select id="who"></select></label><div id="palette"></div><label>Phiên bản<select id="rev"></select></label><label>Trang phục<select id="outfit"></select></label>
+<button id="restore">Khôi phục thành bản mới</button><button id="compare">So với mới nhất</button>
+<pre id="log"></pre></section>
+<section><h2>02　Ảnh theo nhân vật</h2><p>Kéo trên ảnh để khoanh riêng một chủ thể. Chỉ dùng ảnh bạn có quyền sử dụng.</p>
+<input type="file" id="file" accept="image/png,image/webp,image/jpeg"><canvas id="preview" width="480" height="290"></canvas>
+<small id="box"></small><button id="reset">Chọn toàn ảnh</button>
+<label>Số chủ thể trong ảnh<input id="subjects" type="number" min="1" value="1"></label>
+<label>Nguồn<input id="source"></label><label>Phạm vi sử dụng<input id="scope" value="Cục bộ trong dự án"></label>
+<label><input type="checkbox" id="confirmRole"> Tôi đã kiểm tra vùng ảnh và đúng vai</label>
+<button class="ok" id="attach">Gắn ảnh vào hồ sơ</button><div id="references"></div></section>
+<section><h2>03　Duyệt và sử dụng</h2><label>Mã bộ đồ<input id="style" value="winter"></label><label>Trang phục mới<select id="clothes"></select></label><label>Màu vải<input type="color" id="fabric" value="#315ea4"></label><button id="addStyle">Lưu bộ đồ mới</button>
+<details><summary>Sửa thông tin nhân vật</summary><textarea rows="8" id="patch"></textarea><button id="edit">Duyệt thay đổi</button></details>
+<hr><p>Chọn phiên bản cho từng vai, sau đó lưu sổ và tải danh sách đã chọn. Dùng danh sách đó ở mục Hồ sơ nhân vật xuyên tập trong trình dựng.</p>
+<button class="ok" id="saveBook">Tải sổ có lịch sử</button><button id="chosen">Tải danh sách đã chọn</button><button id="legacy">Xuất định dạng v3.0</button>
+<p><small>JSON có thể chứa ảnh gốc. Không chia sẻ khi chưa có quyền. Chỉnh thiết kế mới sẽ dựa trên hồ sơ mới nhất.</small></p>
+</section></article><section id="portrait" style="margin-top:16px">
+<h2>04　Tạo hình từ ảnh · Bản thử</h2>
+<p>Chọn một vai và ảnh chính ở trên. Dùng ảnh chính diện có nền đơn giản. Ảnh phụ giúp so màu, tỉ lệ và cảnh báo sai khác. Khi duyệt, bộ ảnh này sẽ thay bộ ảnh của phiên bản mới nhất. Bản cũ vẫn còn trong sổ.</p>
+<article>
+<div>
+<label>Thêm 2–4 ảnh đơn cùng vai (tùy chọn)<input type="file" multiple id="album" accept="image/png,image/jpeg,image/webp"></label>
+<label>Phần nhìn thấy<select id="mode"><option value="">Tự ước lượng</option><option value="face">Chỉ đầu</option><option value="full">Toàn thân</option></select></label>
+<details><summary>Thay lớp PNG đã chỉnh</summary>
+<label>Đầu RGBA 640 × 640, bỏ mắt và miệng<input type="file" id="headFile" accept="image/png"></label>
+<label>Áo RGBA 384 × 384<input type="file" id="bodyFile" accept="image/png"></label>
+<label>Mặt nạ đen trắng cùng cỡ mask.png đã xuất<input type="file" id="maskFile" accept="image/png"></label></details>
+<button class="ok" id="make">Tạo bản nháp</button>
+<p id="flags"></p>
+<small>Đối chiếu mã màu theo thứ tự áo, quần, điểm nhấn, da, tóc.</small><pre id="audit"></pre>
+</div>
+<div>
+<label>Chạm hình để đặt mốc hoặc tô viền<select id="tool"></select></label>
+<canvas id="region" width="390" height="310"></canvas>
+<label>Cỡ cọ<input type="range" min="2" max="58" value="14" id="brush"></label>
+<button id="again">Cập nhật xem trước</button><button id="undo">Bỏ chỉnh sửa</button>
+<details><summary>Mốc và tạo hình dạng JSON</summary><textarea rows="14" id="params"></textarea></details>
+</div>
+<div>
+<img alt="" id="card" style="width:100%">
+<button id="layers">Tải lớp PNG và bảng so sánh</button>
+<label><input type="checkbox" id="sign"> Đã kiểm tra chủ thể, phiên bản, phần suy đoán và biểu cảm</label>
+<button id="approve" class="ok">Duyệt và lưu phiên bản mới</button>
+<p>Sau khi duyệt, tải sổ có lịch sử trong mục 03. Bản nháp chưa duyệt không được đưa vào phim.</p>
+</div>
+</article></section>
+</main>
+<script>
+const $=x=>document.getElementById(x),msg=t=>$('notice').textContent=t;
+let book,records,pins={},im,raw,crop,anchor;
+const key=()=>$('who').value, latest=k=>book.history.filter(h=>h.character_id===k).at(-1);
+const run=fn=>async ev=>{try{await fn(ev)}catch(e){msg(e.message)}};
+async function api(d){let r=await fetch(['draft','approve'].includes(d.op)?'/portrait':'/vault',{method:'POST',headers:{'Content-Type':'application/json','X-May':'SESSION_KEY'},body:JSON.stringify({book,pins,id:key(),by:$('by').value,reason:$('reason').value,...d})}),v=await r.json();if(v.error)throw Error(v.error);return v}
+function choose(el,arr,value){el.replaceChildren(...arr.map(([k,v])=>new Option(v,k)));if(value)el.value=value}
+function paint(){clean();raw=im=crop=null;ctx.clearRect(0,0,cv.width,cv.height);$('box').textContent='';for(let id of ['file','album','headFile','bodyFile','maskFile','source'])$(id).value='';$('subjects').value='1';$('mode').value='';
+ let k=key(),a=records[k],h=book.history.filter(x=>x.character_id===k)
+ choose($('rev'),h.map(x=>[x.revision,'#'+x.revision+' · '+x.by]),String(a.passport.revision))
+ choose($('outfit'),['base',...Object.keys(a.passport.variants)].map(s=>[s,s]),a.appearance_variant)
+ $('patch').value=JSON.stringify({name:a.name,voice:a.voice,aliases:a.aliases,traits:a.traits},null,2)
+ $('log').textContent=h.map(x=>'#'+x.revision+'  '+x.by+'  '+x.reason).join('\n')
+ $('palette').textContent=k+'  /  '+a.voice+'  /  '+a.look.hair
+ $('confirmRole').checked=false;$('references').replaceChildren()
+ for(let r of a.passport.references){let b=document.createElement('button');b.textContent=r.source+' · '+r.crop.join(',');b.onclick=()=>load(r.bytes,r.source,r.crop);$('references').append(b)}
+}
+async function refresh(d,reset=false){
+ let id=key(),next=reset?{}:{...pins};if(!['select','migrate'].includes(d.op))delete next[id]
+ let v=await api({...d,pins:next});pins=next;book=v.book;records=v.records
+ choose($('who'),Object.entries(records).map(([k,a])=>[k,a.name]),records[id]?id:null);paint();msg('Đã kiểm tra hồ sơ · '+book.head.slice(0,12)+' · Chưa tự lưu vào máy')
+}
+function download(data,name){let url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+$('sample').onclick=run(async()=>refresh({op:'migrate',records:await (await fetch('/cast-sample')).json()},true))
+$('bookFile').onchange=run(async ev=>{let b=JSON.parse(await ev.target.files[0].text());await refresh(b.format?{book:b,op:'select'}:{op:'migrate',records:b},true)})
+$('newRole').onclick=run(async()=>{
+ let name=$('newName').value.trim();if(!name)throw Error('Nhập tên vai')
+ let id='C'+crypto.randomUUID().replaceAll('-','').slice(0,16)
+ await refresh({op:'new',name,id});$('who').value=id;paint();$('newName').value=''
+})
+$('who').onchange=paint
+for(let field of ['rev','outfit'])$(field).onchange=run(async()=>{let old=pins;pins={...pins,[key()]:{revision:+$('rev').value,variant:field==='rev'?'base':$('outfit').value}};try{await refresh({op:'select'})}catch(e){pins=old;paint();throw e}})
+$('compare').onclick=run(async()=>{$('log').textContent=JSON.stringify((await api({op:'diff',before:+$('rev').value,after:latest(key()).revision})).diff,null,2)})
+$('restore').onclick=run(()=>refresh({op:'restore',revision:+$('rev').value}))
+$('addStyle').onclick=run(()=>refresh({op:'variant',variant:$('style').value,patch:{fabric:$('fabric').value,outfit:$('clothes').value}}))
+$('edit').onclick=run(()=>refresh({op:'edit',patch:JSON.parse($('patch').value)}))
+$('saveBook').onclick=run(()=>download(book,'cast-book'))
+$('chosen').onclick=run(()=>download(records,'approved'))
+$('legacy').onclick=run(async()=>download((await api({op:'legacy'})).records,'registry-v3'))
+const cv=$('preview'),ctx=cv.getContext('2d');
+function draw(){clean();if(!im)return;cv.width=im.width;cv.height=im.height;ctx.drawImage(im,0,0);if(crop){ctx.strokeStyle='#00ffca';ctx.lineWidth=im.width/170;ctx.strokeRect(...crop)}$('box').textContent=(crop||[0,0,im.width,im.height]).join(' · ');$('confirmRole').checked=false}
+function load(s,name,c){let pic=new Image();pic.onload=()=>{im=pic;raw=s;crop=c;$('source').value=name;draw()};pic.src='data:image/png;base64,'+s}
+$('file').onchange=run(async ev=>{let f=ev.target.files[0];if(f.size>8388608)throw Error('Ảnh vượt 8 MB');let reader=new FileReader();reader.onload=()=>load(reader.result.split(',')[1],f.name,null);reader.readAsDataURL(f)})
+$('reset').onclick=()=>{crop=null;draw()}
+function point(ev){let b=cv.getBoundingClientRect();return [Math.round(Math.min(1,Math.max(0,(ev.clientX-b.left)/b.width))*cv.width),Math.round(Math.min(1,Math.max(0,(ev.clientY-b.top)/b.height))*cv.height)]}
+cv.onpointerdown=ev=>{anchor=point(ev);cv.setPointerCapture(ev.pointerId)}
+cv.onpointermove=ev=>{if(!anchor)return;let [x,y]=point(ev),[a,b]=anchor;crop=[Math.min(x,a),Math.min(y,b),Math.abs(x-a),Math.abs(y-b)];draw()}
+cv.onpointerup=cv.onpointercancel=()=>anchor=null
+$('attach').onclick=run(()=>refresh({op:'attach',data:raw,source:$('source').value,scope:$('scope').value,crop,subjects:+$('subjects').value,confirmed:$('confirmRole').checked}))
+fetch('/init').then(r=>r.json()).then(db=>choose($('clothes'),db.styles.outfit.map(x=>[x,x])))
+const region=$('region'), rc=region.getContext('2d'),mat=document.createElement('canvas'),mc=mat.getContext('2d',{willReadFrequently:true})
+let draft,session,stroke=false,changed=false,maskEdited=false
+const labels={crown:'Đường mái',chin:'Cằm',leftEye:'Mắt trái ảnh',rightEye:'Mắt phải ảnh',mouth:'Miệng',shoulderL:'Vai trái',shoulderR:'Vai phải',elbowL:'Khuỷu trái',elbowR:'Khuỷu phải',kneeL:'Gối trái',kneeR:'Gối phải',erase:'Cọ xóa nền',add:'Cọ giữ nhân vật'}
+const notes={backlight:'Ngược sáng',occlusion:'Có thể bị che ở giữa',angle:'Kiểm tra hướng mặt',contrast:'Tương phản thấp',missing:'Thiếu hình',body_inferred:'Cơ thể suy đoán',multiple:'Có thể có nhiều chủ thể',check_legs:'Kiểm tra chân',feet_cut:'Chân sát mép ảnh',edge_cut:'Bị cắt ở mép',blur:'Mờ',complex_background:'Nền phức tạp',palette_mismatch:'Màu giữa các ảnh khác nhau',resolution:'Ảnh nhỏ'}
+choose($('tool'),Object.entries(labels))
+function clean(){session=draft=null;changed=false;maskEdited=false;$('sign').checked=false;$('card').removeAttribute('src');$('params').value=$('flags').textContent=$('audit').textContent='';rc.clearRect(0,0,region.width,region.height)}
+function invalidate(){changed=true;$('sign').checked=false}
+function redraw(){
+ if(!session||!draft)return
+ let [x,y,iw,ih]=session.files[0].crop||[0,0,im.width,im.height],w=mat.width,h=mat.height
+ region.width=w;region.height=h;rc.drawImage(im,x,y,iw,ih,0,0,w,h)
+ let fg=rc.getImageData(0,0,w,h),mask=mc.getImageData(0,0,w,h)
+ for(let i=0;i<fg.data.length;i+=4)if(mask.data[i]<128){fg.data[i]*=.33;fg.data[i+1]*=.37;fg.data[i+2]*=.49}
+ rc.putImageData(fg,0,0)
+ let [l,t,r,b]=draft.box
+ for(let [name,[u,v]] of Object.entries(JSON.parse($('params').value).points)){
+   rc.beginPath();rc.arc(l+u*(r-l),t+v*(b-t),Math.max(w/80,3),0,Math.PI*2);rc.fillStyle=name===$('tool').value?'#ffbf2d':'#53f9e6';rc.fill();rc.strokeStyle='#202442';rc.lineWidth=Math.max(w/210,1);rc.stroke()
+ }
+}
+function paintPoint(ev){
+ if(!session||!draft)return
+ let a=region.getBoundingClientRect(),x=(ev.clientX-a.left)*region.width/a.width,y=(ev.clientY-a.top)*region.height/a.height,tool=$('tool').value
+ let opt=JSON.parse($('params').value),[l,t,r,b]=draft.box
+ if(['erase','add'].includes(tool)){
+   mc.fillStyle=tool==='add'?'white':'black';mc.beginPath();mc.arc(x,y,+$('brush').value,0,Math.PI*2);mc.fill();maskEdited=true
+ }else{
+   let clamp=q=>Math.max(0,Math.min(1,q));opt.points[tool]=[clamp((x-l)/(r-l)),clamp((y-t)/(b-t))];$('params').value=JSON.stringify(opt,null,2)
+ }
+ invalidate();redraw()
+}
+region.onpointerdown=ev=>{stroke=true;region.setPointerCapture(ev.pointerId);paintPoint(ev)}
+region.onpointermove=ev=>{if(stroke)paintPoint(ev)}
+region.onpointerup=region.onpointercancel=()=>stroke=false
+$('tool').onchange=redraw
+$('params').oninput=invalidate
+for(let k of ['album','mode','headFile','bodyFile','maskFile','source','scope','subjects'])$(k).onchange=clean
+function readFile(f){if(f.size>8388608)throw Error('Tệp trên 8 MB');return new Promise((resolve,reject)=>{let reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.onerror=reject;reader.readAsDataURL(f)})}
+async function showDraft(reset){
+ if(!book||!raw)throw Error('Chọn sổ vai và ảnh chính trước')
+ if(reset){
+   clean()
+   const scope=$('scope').value,files=[{data:raw,crop,scope,subjects:+$('subjects').value,source:$('source').value}]
+   for(let f of $('album').files)files.push({data:await readFile(f),scope,subjects:1,source:f.name})
+   const options={custom:{}}
+   if($('mode').value)options.faceOnly=$('mode').value==='face'
+   for(let k of ['head','body','mask'])if($(k+'File').files.length)(k==='mask'?options:options.custom)[k]=await readFile($(k+'File').files[0])
+   session={files,options}
+ }else{
+   if(!draft)throw Error('Tạo bản nháp trước')
+   Object.assign(session.options,JSON.parse($('params').value))
+   if(maskEdited)session.options.mask=mat.toDataURL().split(',')[1]
+ }
+ let stamp=session;invalidate();msg('Đang tách lớp tại máy…')
+ let v=await api({...session,op:'draft'})
+ if(stamp!==session)return
+ let image=new Image();image.src='data:image/png;base64,'+v.mask;await image.decode()
+ if(stamp!==session)return
+ draft=v;mat.width=image.width;mat.height=image.height;mc.drawImage(image,0,0)
+ $('params').value=JSON.stringify({points:v.points,look:v.look},null,2)
+ $('card').src='data:image/png;base64,'+v.sheet
+ $('flags').textContent=[...v.warnings.map(w=>notes[w]||w),'Cần đối chiếu góc, vùng che và '+v.inferred.join(', ')].join(' • ')
+ $('audit').textContent=[v.look,...v.comparisons].map((a,i)=>'Ảnh '+(i+1)+'   ×'+a.size+'\n'+a.colors.join(' ')+'\n'+(a.warnings||[]).map(w=>notes[w]||w).join(', ')).join('\n')
+ changed=maskEdited=false;redraw();msg('Bản nháp cho '+records[key()].name+' · Chưa ghi vào sổ')
+}
+$('make').onclick=$('undo').onclick=run(()=>showDraft(true))
+$('again').onclick=run(()=>showDraft(false))
+$('layers').onclick=run(()=>{if(changed||!draft)throw Error('Cập nhật bản nháp trước');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([Uint8Array.from(atob(draft.archive),c=>c.charCodeAt(0))],{type:'application/zip'}));a.download=key()+'-layers.zip';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)})
+$('approve').onclick=run(async()=>{if(changed||!draft||!$('sign').checked||!$('confirmRole').checked)throw Error('Cập nhật bản nháp, xác nhận vai ở mục 02 và duyệt hình ở mục 04');await refresh({...session,op:'approve',token:draft.token,confirmed:true})})
+</script></html>

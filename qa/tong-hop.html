@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mây · Tổng hợp phiếu</title>
+<style>body{background:#f3f4f8;color:#202744;max-width:780px;margin:4vh auto;font:17px/1.5 system-ui}main{background:#fff;padding:24px;border-radius:24px}h1{margin:0}b,small{color:#087765}label{display:block;margin:15px 0;font-weight:bold}button,input{display:block;margin:8px 0;border:1px solid #ccd4e2;background:#f5f7fa;font:inherit;padding:10px;border-radius:10px;max-width:100%;box-sizing:border-box}button{background:#19335a;color:white;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}#result{font-size:1.3em}</style>
+<main><b>MÂY　 /　 CHỈ DÀNH CHO NGƯỜI TỔNG HỢP</b><h1>Đối chiếu ba phiếu</h1>
+<p>Mở khóa đáp án và ba tệp JSON được tải về sau khi chấm. Tất cả tính toán diễn ra trên thiết bị này.</p>
+<label>1　Đáp án cùng đợt · key.json<input id="key" type="file" accept=".json"></label>
+<label>2　Chọn cùng lúc 3 phiếu<input id="files" type="file" multiple accept=".json"></label>
+<button id="run">Tổng hợp</button><b id="result" role="status"></b><pre id="detail"></pre><a id="save" hidden download="ket-qua.json">Lưu kết quả JSON</a>
+<p>Người tổ chức cần xác nhận người chấm độc lập. Ba mã phiếu khác nhau chưa đủ xác minh điều này. Chỉ so ngưỡng 54/60 với lượt trước sửa.</p></main>
+<script>
+const $=id=>document.getElementById(id);
+function score(key,forms){
+ const check=v=>{if(!v)throw Error('Kiểm tra số phiếu, mã đợt, thứ tự chấm và số câu.')};
+ check(forms.length===3&&new Set(forms.map(f=>f.id)).size===3)
+ let details=[],byGroup={},attr={}
+ for(let f of forms){
+   let slot=key.slots[f.id];check(slot&&key.batch===f.batch&&key.stage===f.stage&&f.results.length===20&&new Set(f.results.map(r=>r.question)).size===20)
+   for(let r of f.results){
+     let a=slot[r.question];check(a&&Number.isInteger(r.answer)&&r.answer>=0&&r.answer<5&&Number.isInteger(r.ms)&&r.ms>=0)
+     let ok=r.answer===a.answer;details.push({id:f.id,role:a.role,matched:ok,choice:a.choices[r.answer],attribute:r.attribute,note:r.note,ms:r.ms})
+     let k=byGroup[a.group]??={correct:0,total:0};k.total++;if(ok)k.correct++
+     let name=String(r.attribute);attr[name]=(Object.hasOwn(attr,name)?attr[name]:0)+1
+   }
+ }
+ let n=details.filter(r=>r.matched).length;
+ return {batch:key.batch,stage:key.stage,correct:n,total:60,threshold_met:key.stage==='before'?n>=54:null,status:key.practice?'BLOCKED':'REVIEW_REQUIRED',byGroup,attr,edit_seconds:key.edit_seconds,details}
+}
+$('run').onclick=async()=>{
+ $('detail').textContent='';$('save').hidden=true
+ try{
+ const parse=async f=>JSON.parse(await f.text())
+ if(!$('key').files.length)throw Error('Chọn tệp key.json.')
+ let key=await parse($('key').files[0]),r=score(key,await Promise.all([...$('files').files].map(parse)))
+ $('result').textContent=(r.stage==='before'?'Trước sửa':'Sau sửa')+' · '+r.correct+'/60 · '+(key.practice?'Bộ tập dượt, chưa nghiệm thu':'Chờ đối chiếu độc lập')
+ $('detail').textContent=JSON.stringify({nhom:r.byGroup,thuoc_tinh:r.attr,giay_sua:r.edit_seconds},null,2)
+ $('save').href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));$('save').hidden=false
+ }catch(e){$('result').textContent=e.message}
+}
+</script></html>

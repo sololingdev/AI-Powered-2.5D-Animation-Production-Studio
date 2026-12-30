@@ -1,0 +1,36 @@
+test_ai_response_mock (test_studio.StudioTest.test_ai_response_mock) ... ok
+test_beat (test_studio.StudioTest.test_beat) ... ok
+test_cache_identity (test_studio.StudioTest.test_cache_identity) ... ok
+test_catalog (test_studio.StudioTest.test_catalog) ... ok
+test_demo (test_studio.StudioTest.test_demo) ... ok
+test_duck (test_studio.StudioTest.test_duck) ... ok
+test_editor_backend (test_studio.StudioTest.test_editor_backend) ... ok
+test_invalid (test_studio.StudioTest.test_invalid) ... ok
+test_legacy (test_studio.StudioTest.test_legacy) ... ok
+test_plaintext (test_studio.StudioTest.test_plaintext) ... ok
+test_transition (test_studio.StudioTest.test_transition) ... ok
+test_voice_mappings (test_studio.StudioTest.test_voice_mappings) ... ok
+test_lock_released (test_v11.StabilityTests.test_lock_released) ... ok
+test_project_save_load_and_replace (test_v11.StabilityTests.test_project_save_load_and_replace) ... ok
+test_project_traversal (test_v11.StabilityTests.test_project_traversal) ... ok
+test_sandbox_media (test_v12.EditorTests.test_sandbox_media) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.805s
+
+OK
+127.0.0.1 - - [29/Dec/2026 08:42:48] "GET /init HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:42:48] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:42:48] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:42:48] "POST /projects HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:42:48] "POST /save HTTP/1.1" 403 -
+JS actual editor script / mock DOM: PASS
+Real HTTP server + JS logic simulation: PASS (not full browser)
+/workspace/scratch/d0cafb9a6749/May25/build/aad4f6ed00628a
+Vẽ nhân vật, trộn âm thanh và dựng rig…
+Render 1 khung hình…
+/workspace/scratch/d0cafb9a6749/May25/build/aad4f6ed00628a/storyboard.jpg
+Render 4 khung hình…
+Đang ghép video và kiểm tra luồng âm thanh…
+/workspace/scratch/d0cafb9a6749/May25/build/aad4f6ed00628a/video.mp4
+{"version": "v1.2", "status": "PASS", "elapsed_seconds": 8.5, "frames": 5, "shots": 1, "resolution": [288, 512], "video": {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "codec_type": "video", "width": 288, "height": 512, "r_frame_rate": "12/1", "duration": "0.416667", "nb_frames": "5"}, {"codec_name": "aac", "codec_type": "audio", "r_frame_rate": "0/0", "duration": "0.416000", "nb_frames": "21"}]}, "cache": "aad4f6ed00628a", "scope": "Linux Blender 4.3.2, FFmpeg; draft smoke + cumulative unittest"}

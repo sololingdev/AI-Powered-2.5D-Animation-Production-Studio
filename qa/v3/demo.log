@@ -1,0 +1,31 @@
+1/2 tap-01: bắt đầu
+1/2 tap-01: /workspace/scratch/d0cafb9a6749/May25/build/d3ba46f5111a61
+1/2 tap-01: /workspace/scratch/d0cafb9a6749/May25/build/d3ba46f5111a61/storyboard.jpg
+1/2 tap-01: Render 175 khung hình…
+1/2 tap-01: Đang ghép video và kiểm tra luồng âm thanh…
+1/2 tap-01: /workspace/scratch/d0cafb9a6749/May25/build/d3ba46f5111a61/video.mp4
+2/2 tap-02: bắt đầu
+2/2 tap-02: /workspace/scratch/d0cafb9a6749/May25/build/2e45e7ab134f76
+2/2 tap-02: Vẽ nhân vật, trộn âm thanh và dựng rig…
+2/2 tap-02: Render 5 khung hình…
+2/2 tap-02: /workspace/scratch/d0cafb9a6749/May25/build/2e45e7ab134f76/storyboard.jpg
+2/2 tap-02: Render 199 khung hình…
+2/2 tap-02: Đang ghép video và kiểm tra luồng âm thanh…
+2/2 tap-02: /workspace/scratch/d0cafb9a6749/May25/build/2e45e7ab134f76/video.mp4
+Blender scene state: PASS
+Rig lock & projected face centers: PASS
+Embedded rig texture mapping & content: PASS
+Blender 4.3.2
+Read blend: "/workspace/scratch/d0cafb9a6749/May25/build/star-demo/videos/tap-01/film.blend"
+
+Blender quit
+Blender scene state: PASS
+Rig lock & projected face centers: PASS
+Embedded rig texture mapping & content: PASS
+Blender 4.3.2
+Read blend: "/workspace/scratch/d0cafb9a6749/May25/build/star-demo/videos/tap-02/film.blend"
+
+Blender quit
+1/2 tap-01: đã có bản xuất hợp lệ
+2/2 tap-02: đã có bản xuất hợp lệ
+Cross-episode assets, role locks, audio, decode, resume: PASS

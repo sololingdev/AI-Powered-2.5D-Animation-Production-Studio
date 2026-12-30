@@ -1,0 +1,132 @@
+{
+  "title": "Khám phá thế giới Mây",
+  "fps": 12,
+  "beat": false,
+  "format": "16:9",
+  "music": "",
+  "shots": [
+    {
+      "text": "forest",
+      "duration": 0.4,
+      "set": "forest",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "book",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "text": "classroom",
+      "duration": 0.4,
+      "set": "classroom",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "gift",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "text": "cafe",
+      "duration": 0.4,
+      "set": "cafe",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "lantern",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "text": "beach",
+      "duration": 0.4,
+      "set": "beach",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "plant",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "text": "space",
+      "duration": 0.4,
+      "set": "space",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "shell",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "text": "workshop",
+      "duration": 0.4,
+      "set": "workshop",
+      "emotion": "curious",
+      "props": [
+        {
+          "kind": "robot",
+          "x": 1.4,
+          "y": -0.55,
+          "scale": 1.7
+        }
+      ]
+    },
+    {
+      "set": "festival",
+      "props": [
+        {
+          "kind": "kite",
+          "x": 1.12,
+          "height": 0,
+          "float": 0.15
+        }
+      ],
+      "text": "Thả diều",
+      "duration": 1.6
+    },
+    {
+      "set": "glade",
+      "props": [
+        {
+          "kind": "star",
+          "x": 1.12,
+          "height": 0.88,
+          "float": 0.15
+        }
+      ],
+      "text": "Một vì sao",
+      "duration": 1.6
+    },
+    {
+      "set": "festival",
+      "props": [
+        {
+          "kind": "balloon",
+          "x": 1.12,
+          "height": 0,
+          "float": 0.15
+        }
+      ],
+      "text": "Đêm hội",
+      "duration": 1.6
+    }
+  ]
+}

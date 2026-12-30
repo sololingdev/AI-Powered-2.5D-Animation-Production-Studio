@@ -1,0 +1,398 @@
+{
+  "tap-01": {
+    "fps": 15,
+    "music_level": 0.38,
+    "sfx_level": 0.44,
+    "shots": {
+      "1": {
+        "duration": 2.74,
+        "framing": "medium",
+        "camera": "push",
+        "move": 0.6,
+        "emotion": "lost",
+        "beats": [
+          {
+            "at": 0.0,
+            "emotion": "curious"
+          },
+          {
+            "at": 0.333,
+            "emotion": "lost"
+          },
+          {
+            "at": 0.667,
+            "emotion": "sad"
+          }
+        ],
+        "lighting": "dusk",
+        "cue": "tap",
+        "gaze": 0.6
+      },
+      "2": {
+        "x": 0.86,
+        "companions": [
+          {
+            "actor": "main",
+            "x": -0.86,
+            "emotion": "sad",
+            "gaze": 1,
+            "action": "nod"
+          }
+        ],
+        "framing": "two",
+        "duration": 3.33,
+        "camera": "orbit",
+        "orbit": 6,
+        "emotion": "comfort",
+        "beats": [
+          {
+            "at": 0.0,
+            "emotion": "comfort"
+          },
+          {
+            "at": 0.333,
+            "emotion": "resolve"
+          },
+          {
+            "at": 0.667,
+            "emotion": "tender"
+          }
+        ],
+        "actions": [
+          "nod",
+          "emotion"
+        ],
+        "cue": "none"
+      },
+      "3": {
+        "x": -0.86,
+        "companions": [
+          {
+            "actor": "Role2",
+            "x": 0.86,
+            "emotion": "tender",
+            "gaze": -1,
+            "action": "nod"
+          }
+        ],
+        "framing": "two",
+        "duration": 2.55,
+        "camera": "push",
+        "move": 0.65,
+        "emotion": "fear",
+        "beats": [
+          {
+            "at": 0.0,
+            "emotion": "hesitate"
+          },
+          {
+            "at": 0.333,
+            "emotion": "dread"
+          },
+          {
+            "at": 0.667,
+            "emotion": "fear"
+          }
+        ],
+        "actions": [
+          "shake_head",
+          "emotion"
+        ],
+        "lighting": "dusk",
+        "cue": "paper"
+      },
+      "4": {
+        "x": 0.86,
+        "companions": [
+          {
+            "actor": "main",
+            "x": -0.86,
+            "emotion": "hope",
+            "gaze": 1,
+            "action": "nod"
+          }
+        ],
+        "framing": "two",
+        "duration": 3.33,
+        "camera": "pull",
+        "move": 0.55,
+        "emotion": "tender",
+        "lighting": "lantern",
+        "reach_target": [
+          -0.39,
+          -0.13
+        ],
+        "props": [
+          {
+            "kind": "lantern",
+            "held_by": "Role2",
+            "hand": -1,
+            "scale": 1.12
+          }
+        ],
+        "cue": "bubble",
+        "cue_time": 0.4
+      }
+    },
+    "cues": {
+      "2": {
+        "file": "cues/linh1.wav",
+        "voice": "linh",
+        "actor": "Role2",
+        "text": "Đừng lo. Mình cùng đi tìm nhé!"
+      },
+      "4": {
+        "file": "cues/linh2.wav",
+        "voice": "linh",
+        "actor": "Role2",
+        "text": "Cầm lấy chiếc đèn này, có tớ đây."
+      }
+    }
+  },
+  "tap-02": {
+    "fps": 15,
+    "music_level": 0.38,
+    "sfx_level": 0.44,
+    "shots": {
+      "1": {
+        "x": 0.86,
+        "companions": [
+          {
+            "actor": "main",
+            "x": -0.86,
+            "emotion": "awe",
+            "gaze": 1
+          }
+        ],
+        "framing": "two",
+        "duration": 3.33,
+        "pose": "open",
+        "gaze": 1,
+        "camera": "tilt",
+        "move": 0.38,
+        "emotion": "excited",
+        "reach_target": [
+          0.39,
+          -0.13
+        ],
+        "props": [
+          {
+            "kind": "lantern",
+            "held_by": "Role2",
+            "hand": 1,
+            "scale": 1.12
+          },
+          {
+            "kind": "star",
+            "height": 2.26,
+            "x": 2.08,
+            "y": 0.45,
+            "scale": 1.15,
+            "float": 0.12
+          }
+        ],
+        "cue": "click"
+      },
+      "2": {
+        "duration": 1.25,
+        "framing": "insert",
+        "props": [
+          {
+            "kind": "star",
+            "height": 2.26,
+            "x": 2.08,
+            "y": 0.45,
+            "scale": 1.15,
+            "float": 0.12
+          }
+        ],
+        "camera": "push",
+        "move": 0.48,
+        "emotion": "awe",
+        "cue": "bubble",
+        "transition": "dissolve",
+        "zoom": 1.12,
+        "x": -1.2,
+        "companions": []
+      },
+      "3": {
+        "x": -0.86,
+        "companions": [
+          {
+            "actor": "Role2",
+            "x": 0.86,
+            "emotion": "comfort",
+            "gaze": -1,
+            "reach_target": [
+              0.39,
+              -0.13
+            ]
+          }
+        ],
+        "framing": "wide",
+        "duration": 2.6,
+        "camera": "pan",
+        "move": 0.54,
+        "emotion": "realize",
+        "beats": [
+          {
+            "at": 0.0,
+            "emotion": "awe"
+          },
+          {
+            "at": 0.333,
+            "emotion": "realize"
+          },
+          {
+            "at": 0.667,
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "kind": "lantern",
+            "held_by": "Role2",
+            "hand": 1,
+            "scale": 1.12
+          },
+          {
+            "kind": "star",
+            "height": 2.26,
+            "x": 2.08,
+            "y": -0.45,
+            "scale": 1.15,
+            "float": 0.12,
+            "flight": [
+              -0.23,
+              0.98,
+              0.93
+            ],
+            "spin": 136
+          }
+        ],
+        "actions": [
+          "emotion",
+          "reach"
+        ],
+        "cue": "none",
+        "reach_target": [
+          0.41,
+          0.1
+        ]
+      },
+      "4": {
+        "x": 0.86,
+        "companions": [
+          {
+            "actor": "main",
+            "x": -0.86,
+            "emotion": "gratitude",
+            "gaze": 1,
+            "action": "nod",
+            "reach_target": [
+              0.41,
+              0.1
+            ]
+          }
+        ],
+        "framing": "two",
+        "duration": 3.53,
+        "camera": "push",
+        "move": 0.54,
+        "emotion": "tender",
+        "reach_target": [
+          0.39,
+          -0.13
+        ],
+        "props": [
+          {
+            "kind": "lantern",
+            "held_by": "Role2",
+            "hand": 1,
+            "scale": 1.12
+          },
+          {
+            "kind": "star",
+            "held_by": "main",
+            "hand": 1,
+            "scale": 1.15
+          }
+        ],
+        "cue": "none",
+        "lighting": "lantern"
+      },
+      "5": {
+        "x": -0.86,
+        "companions": [
+          {
+            "actor": "Role2",
+            "x": 0.86,
+            "emotion": "joy",
+            "gaze": -1,
+            "reach_target": [
+              0.39,
+              -0.13
+            ]
+          }
+        ],
+        "framing": "two",
+        "duration": 2.86,
+        "camera": "pull",
+        "move": 0.86,
+        "emotion": "brave",
+        "beats": [
+          {
+            "at": 0.0,
+            "emotion": "brave"
+          },
+          {
+            "at": 0.333,
+            "emotion": "proud"
+          },
+          {
+            "at": 0.667,
+            "emotion": "joy"
+          }
+        ],
+        "actions": [
+          "nod",
+          "celebrate"
+        ],
+        "props": [
+          {
+            "kind": "lantern",
+            "held_by": "Role2",
+            "hand": 1,
+            "scale": 1.12
+          },
+          {
+            "kind": "star",
+            "held_by": "main",
+            "hand": 1,
+            "scale": 1.15
+          }
+        ],
+        "reach_target": [
+          0.41,
+          0.12
+        ],
+        "cue": "bubble",
+        "lighting": "gold"
+      }
+    },
+    "cues": {
+      "1": {
+        "file": "cues/linh3.wav",
+        "voice": "linh",
+        "actor": "Role2",
+        "text": "Mây ơi, nhìn lên kia kìa!"
+      },
+      "4": {
+        "file": "cues/linh4.wav",
+        "voice": "linh",
+        "actor": "Role2",
+        "text": "Thấy chưa, chỉ cần một chút ánh sáng thôi."
+      }
+    }
+  }
+}

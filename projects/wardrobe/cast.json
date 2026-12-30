@@ -1,0 +1,98 @@
+{
+  "format": "may.cast/1",
+  "history": [
+    {
+      "character_id": "main",
+      "revision": 1,
+      "record": {
+        "name": "Mây",
+        "aliases": [
+          "Mây nhỏ"
+        ],
+        "voice": "may",
+        "traits": [
+          "tò mò",
+          "nhút nhát"
+        ],
+        "look": {
+          "shape": "soft-3",
+          "hair": "tuft-3",
+          "outfit": "sailor-1",
+          "body": "small-2",
+          "accessory": "pin-3",
+          "palette": "berry",
+          "size": 0.94
+        }
+      },
+      "parent": null,
+      "by": "May Studio",
+      "reason": "Giữ bản v3.0",
+      "utc": "2026-12-29T14:14:03.988075+00:00",
+      "hash": "32c62f331cd2574f8a62fc7d89119934642b5dfd529b7d36b1483a2a6a179112"
+    },
+    {
+      "character_id": "Role2",
+      "revision": 1,
+      "record": {
+        "name": "Linh",
+        "aliases": [
+          "Linh ơi"
+        ],
+        "voice": "linh",
+        "traits": [
+          "ân cần"
+        ],
+        "look": {
+          "shape": "heart-2",
+          "hair": "bunpair-4",
+          "outfit": "dress-5",
+          "accessory": "flower-3",
+          "body": "slim-2",
+          "palette": "mint",
+          "size": 1
+        }
+      },
+      "parent": "32c62f331cd2574f8a62fc7d89119934642b5dfd529b7d36b1483a2a6a179112",
+      "by": "May Studio",
+      "reason": "Giữ bản v3.0",
+      "utc": "2026-12-29T14:14:03.988392+00:00",
+      "hash": "98efd0d78d49683aa991c1c012949750fe710e1348494e2b69eee53de650c468"
+    },
+    {
+      "character_id": "main",
+      "revision": 2,
+      "record": {
+        "name": "Mây",
+        "aliases": [
+          "Mây nhỏ"
+        ],
+        "voice": "may",
+        "traits": [
+          "tò mò",
+          "nhút nhát"
+        ],
+        "look": {
+          "shape": "soft-3",
+          "hair": "tuft-3",
+          "outfit": "sailor-1",
+          "body": "small-2",
+          "accessory": "pin-3",
+          "palette": "berry",
+          "size": 0.94
+        },
+        "variants": {
+          "rain": {
+            "outfit": "coat-1",
+            "fabric": "#4288d5"
+          }
+        }
+      },
+      "parent": "98efd0d78d49683aa991c1c012949750fe710e1348494e2b69eee53de650c468",
+      "by": "May Studio",
+      "reason": "Áo đi mưa",
+      "utc": "2026-12-29T14:14:03.989001+00:00",
+      "hash": "01a7f46fae9935ae0389556dc0fc2089d63ac4db22a5881956bbee3ba491d2e4"
+    }
+  ],
+  "head": "01a7f46fae9935ae0389556dc0fc2089d63ac4db22a5881956bbee3ba491d2e4"
+}

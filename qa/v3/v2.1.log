@@ -1,0 +1,64 @@
+test_alias_lock (test_3.Identity.test_alias_lock) ... ok
+test_collision (test_3.Identity.test_collision) ... ok
+test_cross_episode (test_3.Identity.test_cross_episode) ... ok
+test_permutations (test_3.Identity.test_permutations) ... ok
+test_ai_response_mock (test_studio.StudioTest.test_ai_response_mock) ... ok
+test_beat (test_studio.StudioTest.test_beat) ... ok
+test_cache_identity (test_studio.StudioTest.test_cache_identity) ... ok
+test_catalog (test_studio.StudioTest.test_catalog) ... ok
+test_demo (test_studio.StudioTest.test_demo) ... ok
+test_duck (test_studio.StudioTest.test_duck) ... ok
+test_editor_backend (test_studio.StudioTest.test_editor_backend) ... ok
+test_invalid (test_studio.StudioTest.test_invalid) ... ok
+test_legacy (test_studio.StudioTest.test_legacy) ... ok
+test_plaintext (test_studio.StudioTest.test_plaintext) ... ok
+test_transition (test_studio.StudioTest.test_transition) ... ok
+test_voice_mappings (test_studio.StudioTest.test_voice_mappings) ... ok
+test_lock_released (test_v11.StabilityTests.test_lock_released) ... ok
+test_project_save_load_and_replace (test_v11.StabilityTests.test_project_save_load_and_replace) ... ok
+test_project_traversal (test_v11.StabilityTests.test_project_traversal) ... ok
+test_sandbox_media (test_v12.EditorTests.test_sandbox_media) ... ok
+test_ensemble (test_v13.EnsembleTests.test_ensemble) ... ok
+test_no_duplicate (test_v13.EnsembleTests.test_no_duplicate) ... ok
+test_speaker_present (test_v13.EnsembleTests.test_speaker_present) ... ok
+test_bad_prop (test_v14.WorldTests.test_bad_prop) ... ok
+test_direct_world (test_v14.WorldTests.test_direct_world) ... ok
+test_world_catalog (test_v14.WorldTests.test_world_catalog) ... ok
+test_distinct_motion (test_v15.MotionTests.test_distinct_motion) ... ok
+test_invalid_action (test_v15.MotionTests.test_invalid_action) ... ok
+test_jump (test_v15.MotionTests.test_jump) ... ok
+test_positions_and_continuity (test_v15.MotionTests.test_positions_and_continuity) ... ok
+test_bad_heading (test_v16.DirectorTests.test_bad_heading) ... ok
+test_context_and_roles (test_v16.DirectorTests.test_context_and_roles) ... ok
+test_no_text (test_v16.DirectorTests.test_no_text) ... ok
+test_cancel_and_validation (test_v20.ProductionTests.test_cancel_and_validation) ... ok
+test_media_receipt_detects_corruption (test_v20.ProductionTests.test_media_receipt_detects_corruption) ... ok
+test_resume_and_repair (test_v20.ProductionTests.test_resume_and_repair) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.927s
+
+OK
+127.0.0.1 - - [29/Dec/2026 09:23:40] "GET /init HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /projects HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /media HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /series HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 09:23:40] "POST /save HTTP/1.1" 403 -
+JS actual editor script / mock DOM: PASS
+Real HTTP server + JS logic simulation: PASS (not full browser)
+Blender scene state: PASS
+Blender 4.3.2
+Read blend: "/workspace/scratch/d0cafb9a6749/May25/build/841f458ca1cf63/film.blend"
+
+Blender quit
+/workspace/scratch/d0cafb9a6749/May25/build/841f458ca1cf63
+Vẽ nhân vật, trộn âm thanh và dựng rig…
+Render 2 khung hình…
+/workspace/scratch/d0cafb9a6749/May25/build/841f458ca1cf63/storyboard.jpg
+Render 8 khung hình…
+Đang ghép video và kiểm tra luồng âm thanh…
+/workspace/scratch/d0cafb9a6749/May25/build/841f458ca1cf63/video.mp4
+{"version": "v2.1", "status": "PASS", "elapsed_seconds": 11.3, "frames": 10, "shots": 2, "resolution": [512, 288], "video": {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "codec_type": "video", "width": 512, "height": 288, "r_frame_rate": "12/1", "duration": "0.833333", "nb_frames": "10"}, {"codec_name": "aac", "codec_type": "audio", "r_frame_rate": "0/0", "duration": "0.833000", "nb_frames": "41"}]}, "cache": "841f458ca1cf63", "scope": "Linux Blender 4.3.2, FFmpeg; draft smoke + cumulative unittest"}

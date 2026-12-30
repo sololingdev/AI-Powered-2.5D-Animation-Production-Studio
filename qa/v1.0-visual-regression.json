@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Eight center frames visual comparison, draft; exact pixel comparison against original Blender scene",
+  "frames": [
+    {
+      "frame": "f_0016.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0046.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0076.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0106.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0136.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0166.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0196.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    },
+    {
+      "frame": "f_0226.png",
+      "mean_abs_rgb": 0.0,
+      "identical_pixel_percent": 100.0
+    }
+  ],
+  "video_v2": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 288,
+        "height": 512,
+        "r_frame_rate": "30/1",
+        "duration": "16.000000",
+        "nb_frames": "480"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "16.000000",
+        "nb_frames": "751"
+      }
+    ]
+  }
+}

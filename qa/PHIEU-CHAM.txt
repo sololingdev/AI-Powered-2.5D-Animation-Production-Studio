@@ -1,0 +1,22 @@
+MÂY 2.5D STUDIO   /   THỬ QUY TRÌNH CHẤM MÙ   /   v3.2 PREVIEW
+
+ĐÂY LÀ BỘ TẬP DƯỢT
+20 vai hư cấu, 60 tranh và 60 mặt nạ. Không có ảnh chụp thật. Đã dùng tranh trong quá trình phát triển. Không dùng điểm của bộ này để mở mốc kế tiếp.
+
+NGƯỜI TỔ CHỨC
+1. Giải nén vào thư mục riêng. Chỉ gửi Cham-01.html cho người thứ nhất, Cham-02.html cho người thứ hai và Cham-03.html cho người thứ ba. Không gửi cả ZIP hoặc thư mục Quan-tri. Người chấm không tham gia tạo mẫu và không trao đổi kết quả với nhau.
+2. Mỗi phiếu chứa sẵn toàn bộ ảnh, chạy cục bộ bằng trình duyệt. Mỗi lượt chọn 1 trong 5 ảnh khớp với bản đầu nhân vật. Mỗi người gặp từng vai đúng một lần. Mẫu tự động tạo từ view1. Ứng viên là view0 hoặc view2 cùng kiểu, đã xóa nền. Hãy ghi phần khó nhận ra hoặc thuộc tính sai.
+3. Giữ trang mở đến câu cuối. Nếu phải khởi động lại, ghi nhận sự cố và bố trí người thay thế để tránh xem lại. Không cố đoán đáp án qua tên tệp.
+4. Thu đủ ba tệp Phieu-01-before.json, Phieu-02-before.json và Phieu-03-before.json. Dùng Quan-tri/tong-hop.html, chọn Quan-tri/key.json rồi chọn cả ba tệp. Lưu ket-qua.json. Không có dịch vụ bên ngoài, không cần cài Python để chấm. Dự phòng dùng lệnh sau trong Quan-tri sau khi chép ba tệp vào đó.
+
+python cham.py key.json Phieu-01-before.json Phieu-02-before.json Phieu-03-before.json > ket-qua.json
+
+5. Ghi biên bản phân công bằng phan-cong.csv. Mã phiếu chỉ kiểm tra đủ ba lượt khác nhau, không chứng minh danh tính. Người tổ chức chịu trách nhiệm kiểm tra tính độc lập. Bảo mật đáp án, không công bố cho người chấm trước khi kết thúc đợt sau sửa.
+
+QUẢN TRỊ
+Minh-hoa chứa 20 thư mục vai. Mỗi ảnh đi kèm mặt nạ nhị phân từ độ phủ nét vẽ trước khi ghép nền. Ca-kho có thêm 20 ca cảnh báo. Cột warnings trong iou.csv là cảnh báo tự động, có thể báo nhầm. metrics.json không chứa điểm người chấm.
+
+ĐỢT NGHIỆM THU ĐỘC LẬP
+Dùng bộ mới, tách hoàn toàn khỏi dữ liệu tinh chỉnh, 20 vai × 3 ảnh có quyền sử dụng. Cần cả ảnh chụp và tranh. Chọn các ứng viên tương đương về phong cách trong cùng nhóm. Ghi nguồn, phạm vi, thời hạn lưu và người duyệt. Dùng ve-mat-na.html để tô từ ảnh gốc. Một người khác đối chiếu lại mặt nạ. Không dùng mặt nạ đề xuất của chương trình làm chuẩn. Xem hướng dẫn trong mã nguồn để tạo bộ phiếu mới và lượt chấm sau sửa.
+
+Mục tiêu trước sửa tối thiểu 54/60, ngưỡng IoU trung vị 0,90 và phân vị 10 là 0,80. Không gộp hai lượt. Thời gian phản hồi từng câu không thay cho số giây của họa sĩ chỉnh hình.

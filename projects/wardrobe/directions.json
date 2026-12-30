@@ -1,0 +1,38 @@
+{
+  "tap-01": {
+    "fps": 12,
+    "music_level": 0,
+    "shots": {
+      "1": {
+        "duration": 0.55
+      },
+      "2": {
+        "duration": 0.72
+      }
+    },
+    "pins": {
+      "main": {
+        "revision": 2,
+        "variant": "base"
+      }
+    }
+  },
+  "tap-02": {
+    "fps": 12,
+    "music_level": 0,
+    "shots": {
+      "1": {
+        "duration": 0.55
+      },
+      "2": {
+        "duration": 0.72
+      }
+    },
+    "pins": {
+      "main": {
+        "revision": 2,
+        "variant": "rain"
+      }
+    }
+  }
+}

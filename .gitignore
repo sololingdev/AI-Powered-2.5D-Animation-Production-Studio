@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+build/
+*.blend1
+*.pyc
+
+exports/
+projects/saved/
+providers.local.json
+
+node_modules/
+vi.onnx*
+tet/video/

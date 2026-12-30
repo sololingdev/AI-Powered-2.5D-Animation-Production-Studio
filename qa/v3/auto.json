@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "first": [
+    {
+      "id": "tap-01",
+      "quality": "draft",
+      "status": "complete",
+      "key": "94ed7871e7d130"
+    },
+    {
+      "id": "tap-02",
+      "quality": "draft",
+      "status": "complete",
+      "key": "cc64cfd24b6119"
+    }
+  ],
+  "after_damage": [
+    {
+      "id": "tap-01",
+      "quality": "draft",
+      "status": "skipped",
+      "key": "94ed7871e7d130"
+    },
+    {
+      "id": "tap-02",
+      "quality": "draft",
+      "status": "complete",
+      "key": "cc64cfd24b6119"
+    }
+  ]
+}

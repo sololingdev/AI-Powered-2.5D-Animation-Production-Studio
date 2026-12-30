@@ -1,0 +1,167 @@
+{
+  "title": "Chiếc bánh chưng thứ năm • Trích cảnh 13",
+  "shots": [
+    {
+      "actor": "main",
+      "x": -0.8,
+      "emotion": "neutral",
+      "action": "idle",
+      "gaze": 1,
+      "companions": [
+        {
+          "actor": "Cbdd73a23e5956111",
+          "x": 0.8,
+          "emotion": "calm",
+          "action": "idle",
+          "gaze": -1
+        }
+      ],
+      "set": "festival",
+      "framing": "two",
+      "camera": "still",
+      "text": "Năm nào cũng có ảnh gia đình Mây.",
+      "silent": false,
+      "duration": 3.5,
+      "lighting": "gold",
+      "props": [],
+      "speaker": "@narrator"
+    },
+    {
+      "actor": "main",
+      "x": -1.53,
+      "emotion": "neutral",
+      "action": "idle",
+      "gaze": 1,
+      "beats": [
+        {
+          "at": 0,
+          "emotion": "neutral"
+        },
+        {
+          "at": 0.62,
+          "emotion": "shy"
+        }
+      ],
+      "companions": [
+        {
+          "actor": "Cbdd73a23e5956111",
+          "x": 1.53,
+          "emotion": "calm",
+          "action": "idle",
+          "gaze": -1
+        }
+      ],
+      "set": "festival",
+      "framing": "close",
+      "camera": "push",
+      "text": "Bà ơi… sao năm nào bác Tư cũng chụp ảnh cho mọi người, mà chẳng thấy bác trong ảnh vậy?",
+      "silent": false,
+      "duration": 6.8,
+      "lighting": "gold",
+      "props": [],
+      "speaker": "main"
+    },
+    {
+      "actor": "main",
+      "x": -1.53,
+      "emotion": "shy",
+      "action": "idle",
+      "gaze": 1,
+      "companions": [
+        {
+          "actor": "Cbdd73a23e5956111",
+          "x": 1.53,
+          "emotion": "calm",
+          "action": "idle",
+          "gaze": -1
+        }
+      ],
+      "set": "festival",
+      "framing": "reaction",
+      "camera": "still",
+      "text": "",
+      "silent": true,
+      "duration": 1.2,
+      "lighting": "gold",
+      "props": []
+    },
+    {
+      "actor": "Cbdd73a23e5956111",
+      "x": 0.8,
+      "emotion": "calm",
+      "action": "idle",
+      "gaze": -1,
+      "companions": [
+        {
+          "actor": "main",
+          "x": -0.8,
+          "emotion": "focus",
+          "action": "idle",
+          "gaze": 1
+        }
+      ],
+      "set": "festival",
+      "framing": "two",
+      "camera": "pull",
+      "text": "Vì bác ấy lúc nào cũng đứng phía sau máy ảnh mà con.",
+      "silent": false,
+      "duration": 4.1,
+      "lighting": "gold",
+      "props": [],
+      "speaker": "Cbdd73a23e5956111"
+    }
+  ],
+  "actors": {
+    "Cbdd73a23e5956111": {
+      "palette": "sun",
+      "shape": "long-5",
+      "hair": "bun",
+      "outfit": "robe-7",
+      "accessory": "glasses-8",
+      "body": "small-1",
+      "size": 1.01,
+      "colors": [
+        "#8d4835",
+        "#372035",
+        "#f4b466",
+        "#ffcc97",
+        "#b2a6a1"
+      ]
+    }
+  },
+  "format": "16:9",
+  "fps": 24,
+  "beat": false,
+  "captions": true,
+  "identities": {
+    "Cbdd73a23e5956111": {
+      "name": "bà ngoại",
+      "aliases": [],
+      "voice": "ba",
+      "traits": [
+        "Tóc bạc búi thấp, áo nâu"
+      ],
+      "lock": "d3a3d042450837579902d97cc7050d57c8d649aa17abd82bfb2dea6450587794"
+    },
+    "main": {
+      "name": "Mây",
+      "aliases": [],
+      "voice": "may",
+      "traits": [
+        "Áo đỏ, tóc đen, kẹp sao vàng"
+      ],
+      "lock": "55cd520017dab3686bfdee624fff08bd4f17355198f2e95d9d91d0ec63723784"
+    }
+  },
+  "palette": "berry",
+  "shape": "round",
+  "hair": "wave",
+  "size": 0.82,
+  "colors": [
+    "#c72f24",
+    "#302336",
+    "#ffdc61",
+    "#ffc99a",
+    "#281c32"
+  ]
+}

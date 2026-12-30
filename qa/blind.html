@@ -1,0 +1,29 @@
+<!doctype html><html lang="vi"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mây • Ghép hình</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.45 system-ui;color:#1f2946;background:#f4f1eb;margin:0}main{width:min(1080px,98%);margin:auto;padding:12px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}b{color:#136c63}h2{font-size:1.25em;margin:10px 0 2px}p{margin:6px 0 10px}button,input,select{font:inherit;color:inherit;border-radius:12px;padding:.6em;border:1px solid #c2c6ce;background:white}button{cursor:pointer}button:focus-visible{outline:3px solid #eaa331}img{display:block;width:100%;object-fit:contain}#hero{height:26vh;min-height:150px;margin:6px 0 12px}#cards{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}#cards img{height:23vh}#cards button{padding:3px;border:3px solid white;font-weight:bold}#cards button.on{border-color:#08776d;background:#e4faf0}footer{margin:14px 0}.go{color:white;background:#12645a}progress{width:100%;height:10px;accent-color:#198277}#note{flex:1;min-width:120px}#warn{color:#9a3030}@media(max-width:640px){#cards{grid-template-columns:repeat(3,1fr)}#cards img{height:16vh}body{font-size:14px}#hero{height:21vh}}
+</style>
+<main><header><b id="label"></b><span id="count"></span></header><progress id="bar" max="20"></progress>
+<h2>Ảnh nào cùng nhân vật với hình bên dưới?</h2><p>Chọn độc lập, không trao đổi đáp án. Mỗi câu chỉ xác nhận một lần. Giữ trang mở đến khi tải kết quả.</p>
+<img id="hero" alt="Bản dựng"><div id="cards"></div>
+<footer><label>Khó nhận ra nhất <select id="attr"><option>Không có</option><option>Tóc</option><option>Mặt</option><option>Phụ kiện</option><option>Dáng</option><option>Màu da</option><option>Áo</option><option>Khác</option></select></label><input id="note" placeholder="Ghi chú (tùy chọn)" maxlength="180"><button id="go" class="go">Xác nhận →</button></footer><p id="warn" role="status"></p>
+</main>
+<script>
+const pack=__DATA__, $=s=>document.getElementById(s), results=[];
+let chosen=-1,start;
+$('label').textContent='MÂY   /   Phiếu '+pack.id+'   •   '+(pack.stage==='before'?'Trước sửa':'Sau sửa');
+function show(){
+  const index=results.length,q=pack.questions[index];
+  $('bar').value=index;$('count').textContent=(index+1)+' / 20';
+  $('hero').src=q.draft;$('cards').replaceChildren();chosen=-1;$('note').value='';$('attr').selectedIndex=0;
+  q.options.forEach((src,i)=>{const b=document.createElement('button'),img=document.createElement('img');img.src=src;img.alt='Ảnh '+(i+1);b.append(img,'ABCDE'[i]);b.onclick=()=>{chosen=i;for(let t of $('cards').children)t.className=t===b?'on':'';$('warn').textContent=''};$('cards').append(b)});
+  start=performance.now()
+}
+function save(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({id:pack.id,batch:pack.batch,stage:pack.stage,results})],{type:'application/json'}));a.download='Phieu-'+pack.id+'-'+pack.stage+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('go').onclick=()=>{
+ if(results.length===20)return save();
+ if(chosen<0){$('warn').textContent='Vui lòng chọn một ảnh trước khi tiếp tục.';return}
+ results.push({question:pack.questions[results.length].key,answer:chosen,attribute:$('attr').value,note:$('note').value,ms:Math.round(performance.now()-start)});
+ if(results.length<20)return show();
+ $('bar').value=20;$('go').textContent='Tải lại phiếu';$('cards').replaceChildren();$('hero').hidden=true;$('hero').style.display='none';$('warn').textContent='Đã hoàn tất. Chỉ gửi tệp JSON cho người tổng hợp.';save()
+};show()
+</script></html>

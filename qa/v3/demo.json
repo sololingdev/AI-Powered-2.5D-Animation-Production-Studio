@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "quality": "demo",
+  "episodes": [
+    {
+      "id": "tap-01",
+      "first": "main",
+      "frames": 179,
+      "shots": 4,
+      "seconds": 11.933333333333334,
+      "resolution": [
+        960,
+        540
+      ],
+      "video": "8711d82012f5cd79f3cf807f1927f97d1f9d5712dd6a315ed8241369a5e1c38d"
+    },
+    {
+      "id": "tap-02",
+      "first": "Role2",
+      "frames": 204,
+      "shots": 5,
+      "seconds": 13.6,
+      "resolution": [
+        960,
+        540
+      ],
+      "video": "a0a4adb188cd68e4420a38ccdd25d01d0d1754136bf63149c8b7423364e7312f"
+    }
+  ],
+  "cast": {
+    "Role2": {
+      "lock": "65db8dbe11a59d04ef147cc414eeea62dba596c7ff3e81e063841f18da936d87",
+      "voice": "linh",
+      "textures": {
+        "body.png": "4c2a0d130172a63e75cacb575033892cb3479d28f8a08e91ff2d7ac25d2fdcac",
+        "upper.png": "98f3f8d5254b14ca2485e70049c21596c1d2414a77e17553d21c2c03042d6452",
+        "leg.png": "31299053d2a94962ae8ee79740988db53a92e6f44d6221ccac8b882ff960a8ee",
+        "lower.png": "d17ce985285ba04a42b850486b6299bcee4ab1f96a52d3725e07a6b75a4b72a4",
+        "foot.png": "792ca589780b00c9dcbf431e0894e0516dc490cb942f416f121b4d110900710c",
+        "head.png": "694230d33e50a7020d030e703bc675b1b6849a3a256b6e95062c9e72577e4929"
+      }
+    },
+    "main": {
+      "lock": "7c7ec87ef4b0a717c0603ab548a94660293d69ef5b4c810a18c40a23f8aea416",
+      "voice": "may",
+      "textures": {
+        "body.png": "451d6b236a8b4ff2f889f011025672f6551eb21286f79bd8c1c176d68de7c292",
+        "upper.png": "5ff7f57248f85e441db30703344a4aa4bc5aafbd52de29f3f3a7bc904c407274",
+        "leg.png": "2fcd9217b0f214a004ecc52c16a0a8ed546e9d59e6e98afdad6bbcf551d5f21e",
+        "lower.png": "4900e049f8cb88ae2a659aa01b6180469eedc6d9afba52b15804b43b97e935c9",
+        "foot.png": "86b4c86563812143deffcc017b40e4fd75c49b087a80c9a349a23b501d27fe70",
+        "head.png": "8f8845230881da75e83e6a8a9eae03f32a2c3950c4a8e30557122334543a54ec"
+      }
+    }
+  },
+  "resume": "2/2 skipped"
+}

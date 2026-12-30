@@ -1,0 +1,14 @@
+{
+  "1": {
+    "actor": "@narrator",
+    "voice": "narrator",
+    "text": "Đêm hội đèn, có hai bạn nhỏ bị lạc.",
+    "file": "dan-01.wav"
+  },
+  "8": {
+    "actor": "@narrator",
+    "voice": "narrator",
+    "text": "Và ánh sao dẫn cả hai về nhà.",
+    "file": "dan-08.wav"
+  }
+}

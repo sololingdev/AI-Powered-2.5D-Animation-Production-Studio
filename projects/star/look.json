@@ -1,0 +1,84 @@
+{
+  "title": "Xin chào!",
+  "format": "16:9",
+  "actors": {
+    "Role2": {
+      "shape": "heart-2",
+      "hair": "bunpair-4",
+      "outfit": "dress-5",
+      "accessory": "flower-3",
+      "body": "slim-2",
+      "palette": "mint",
+      "size": 1
+    }
+  },
+  "shots": [
+    {
+      "text": "Xin chào!",
+      "set": "forest",
+      "actor": "Role2",
+      "speaker": "Role2",
+      "emotion": "play",
+      "action": "wave",
+      "x": 0,
+      "camera": "push",
+      "duration": 0.42,
+      "transition": "cut"
+    },
+    {
+      "text": "Tớ đây!",
+      "set": "forest",
+      "actor": "main",
+      "speaker": "main",
+      "emotion": "joy",
+      "action": "emotion",
+      "x": -0.65,
+      "camera": "pull",
+      "duration": 0.42,
+      "transition": "cut",
+      "companions": [
+        {
+          "actor": "Role2",
+          "emotion": "curious",
+          "pose": "think",
+          "x": 0.65
+        }
+      ]
+    }
+  ],
+  "identities": {
+    "Role2": {
+      "name": "Linh",
+      "aliases": [
+        "Linh ơi"
+      ],
+      "voice": "linh",
+      "traits": [
+        "ân cần"
+      ],
+      "lock": "65db8dbe11a59d04ef147cc414eeea62dba596c7ff3e81e063841f18da936d87"
+    },
+    "main": {
+      "name": "Mây",
+      "aliases": [
+        "Mây nhỏ"
+      ],
+      "voice": "may",
+      "traits": [
+        "tò mò",
+        "nhút nhát"
+      ],
+      "lock": "7c7ec87ef4b0a717c0603ab548a94660293d69ef5b4c810a18c40a23f8aea416"
+    }
+  },
+  "palette": "berry",
+  "shape": "soft-3",
+  "hair": "tuft-3",
+  "size": 0.94,
+  "beat": false,
+  "fps": 12,
+  "music": "",
+  "outfit": "sailor-1",
+  "body": "small-2",
+  "accessory": "pin-3"
+}

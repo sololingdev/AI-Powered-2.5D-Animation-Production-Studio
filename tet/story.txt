@@ -1,0 +1,947 @@
+﻿MÂY VÀ CÁ NÓC
+TẬP ĐẶC BIỆT TẾT 2027
+
+CHIẾC BÁNH CHƯNG THỨ NĂM
+Kịch bản phim hoạt hình 2.5D
+
+“Có những người luôn xuất hiện trong ngày Tết của chúng ta,
+nhưng lại chẳng bao giờ có mặt trong bức ảnh ngày Tết.”
+
+
+MỤC LỤC
+
+01. Tổng quan kịch bản
+02. Hệ thống nhân vật
+03. Cấu trúc cảm xúc và thời lượng
+04. Kịch bản chi tiết 18 phân cảnh
+05. Cảnh sau danh đề
+06. Định hướng mỹ thuật, bối cảnh và chuyển cảnh trong Blender 2.5D
+07. Khai thác nội dung cho Page
+08. Tiêu đề, mô tả và hashtag
+09. Ghi chú biên kịch và dựng phim
+
+
+========================================================================
+01. TỔNG QUAN KỊCH BẢN
+========================================================================
+
+Thể loại        Hoạt hình 2.5D, hài hước, gia đình, giáo dục
+Thời lượng      Phim chính 05 phút 00 giây, gồm 18 phân cảnh
+Cảnh bổ sung    08–10 giây sau danh đề
+Tổng dự kiến    05 phút 08 giây đến 05 phút 10 giây
+Bối cảnh        Ngày 28 và 29 tháng Chạp, khu phố của Mây
+Sự kiện         Ngày hội gói bánh chưng đón Tết tại sân nhà văn hóa
+Phong cách      Vector Cartoon 2.5D, điện ảnh, ấm áp
+Khán giả        Trẻ em, gia đình, người trẻ
+Thông điệp      Tết là khi không ai bị bỏ quên
+Âm thanh        Nhạc xuân không lời, âm thanh môi trường, tiếng nhân vật
+Lời kể          Giọng kể ấm áp, tự nhiên, gần gũi
+Khung hình      16:9 cho YouTube, có thể dựng lại 9:16 cho Reels
+
+TÓM TẮT
+
+Ngày hội gói bánh chưng năm nay, mỗi gia đình sẽ gói năm chiếc bánh.
+Mây tự tin nhận việc rồi nhanh chóng phát hiện ra rằng chỉ riêng chuyện
+gấp lá cho vuông cũng đủ khiến cậu toát mồ hôi. Cá Nóc thì liên tục
+khiến mọi chuyện rối thêm.
+
+Khi bốn chiếc bánh đầu tiên đã nằm trên mẹt, Mây phát hiện một điều lạ.
+Bác Tư có mặt ở mọi ngày hội, vậy mà trong những bức ảnh Tết treo quanh
+sân lại chẳng thấy bác đâu. Mây kéo chiếc khuôn cuối cùng về phía mình.
+Lần này, cậu đã biết mình muốn gói bánh cho ai.
+
+
+========================================================================
+02. HỆ THỐNG NHÂN VẬT
+========================================================================
+
+MÂY
+  Áo đỏ, tóc đen, ngôi sao vàng. Tò mò, hậu đậu, tốt bụng. Lúc đầu
+  cậu chỉ muốn chứng tỏ mình gói bánh giỏi. Khi nhận ra Bác Tư luôn
+  đứng sau máy ảnh, Mây quyết tâm tự tay gói chiếc bánh cuối cùng.
+
+CÁ NÓC
+  Chú cá màu vàng sống trong bong bóng nước. Ham ăn, tinh nghịch, giàu
+  biểu cảm. Gây cười qua ánh mắt, hai má phồng, động tác vây và tiếng
+  “ục ục”. Đến lúc Mây cần giúp, Cá Nóc tự chọn những chiếc lá đẹp nhất.
+
+BÀ NGOẠI
+  Tóc bạc búi thấp, áo nâu. Hiền từ, khéo léo. Bà dạy Mây gói bánh,
+  động viên khi cậu thất bại và kể cho cậu nghe ý nghĩa của buổi tối
+  cả nhà quây quần bên nồi bánh.
+
+MẸ
+  Áo dài cách tân màu vàng nhạt. Dịu dàng, chu đáo. Chuẩn bị nguyên liệu,
+  hướng dẫn ngâm gạo, ngâm đậu và ướp thịt.
+
+BỐ
+  Áo len xanh, quần nâu. Vui tính, tháo vát. Thái thịt, chuẩn bị bếp,
+  xếp nồi và cùng những người lớn thay phiên trông bánh.
+
+BÁC TƯ
+  Tóc hoa râm, áo khoác cũ, đeo máy ảnh. Ít nói, nhiệt tình. Bác đi
+  khắp sân hội để chụp ảnh cho từng gia đình. Chiếc máy ảnh là dấu hiệu
+  nhận biết của bác từ đầu đến cuối phim.
+
+MC NGÀY HỘI
+  Giọng vui vẻ, rõ ràng. Chào đón các gia đình và thông báo nhiệm vụ
+  gói năm chiếc bánh.
+
+NGƯỜI DÂN KHU PHỐ
+  Người lớn, trẻ nhỏ trong trang phục mùa đông, áo dài ngày Tết. Cùng
+  trang trí sân, chuẩn bị bánh, trông bếp và chụp bức ảnh tập thể.
+
+
+========================================================================
+03. CẤU TRÚC CẢM XÚC VÀ THỜI LƯỢNG
+========================================================================
+
+Hồi 1    00:00–00:40    Cảnh 01–03    Chiếc bánh bí ẩn
+         Tò mò. Mở bằng món quà rồi trở về ngày hôm trước.
+
+Hồi 2    00:40–01:50    Cảnh 04–08    Bí mật của chiếc bánh chưng
+         Háo hức, vui nhộn. Làm quen nguyên liệu và các bước sơ chế.
+
+Hồi 3    01:50–03:20    Cảnh 09–13    Cuộc thi gói bánh chưng
+         Hài hước, hồi hộp. Mây tập gói bánh rồi phát hiện điều đặc biệt.
+
+Hồi 4    03:20–04:10    Cảnh 14–16    Đêm bên nồi bánh chưng
+         Hoài niệm, ấm áp. Buổi tối sum vầy và điều ước nhỏ của Mây.
+
+Hồi 5    04:10–05:00    Cảnh 17–18    Chiếc bánh chưng thứ năm
+         Xúc động, hạnh phúc. Bác Tư nhận quà và bước vào bức ảnh.
+
+Sau danh đề
+         05:00–05:08 hoặc 05:10       Cá Nóc ăn vụng bánh chưng
+
+Quy ước đọc
+  Mốc thời gian theo phút và giây tính từ đầu phim. Chỉ đọc thành tiếng
+  phần thoại nhân vật và lời dẫn. Chữ trên màn hình, hành động, góc máy,
+  âm thanh và chuyển cảnh là chỉ dẫn sản xuất.
+
+
+========================================================================
+04. KỊCH BẢN CHI TIẾT 18 PHÂN CẢNH
+========================================================================
+
+HỒI 1 — CHIẾC BÁNH BÍ ẨN
+------------------------------------------------------------------------
+
+CẢNH 01 | 00:00–00:08 | 08 giây
+AI ĐÃ GÓI CHIẾC BÁNH NÀY?
+
+NGOẠI CẢNH — SÂN NHÀ VĂN HÓA KHU PHỐ — SÁNG 29 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Một chiếc bánh chưng xanh vuông vắn đặt trên chiếc bàn gỗ. Kế bên
+  là một chiếc bánh méo mó, dây lạt buộc xiêu vẹo. Một tấm thiệp nhỏ
+  màu đỏ được cài dưới dây lạt. Một bàn tay già nua chậm rãi nhấc
+  chiếc bánh méo lên.
+
+Góc máy
+  Đặc tả nút dây lạt. Camera trượt dần sang tấm thiệp, chỉ để lộ một
+  góc giấy đỏ. Cắt nhanh sang đôi mắt đang ngạc nhiên của Bác Tư.
+
+BÁC TƯ
+  “Ơ… bánh này… gói cho bác thật à?”
+
+MÂY (ngoài khung hình)
+  “Bác đừng chê nó méo nhé!”
+
+Âm thanh
+  Giấy sột soạt, chuông gió rung nhẹ. Nhạc nền bất ngờ ngắt một nhịp.
+
+Chuyển cảnh
+  Một hạt gạo nếp rơi xuống, phóng lớn phủ kín màn hình.
+
+Chữ trên màn hình
+  24 GIỜ TRƯỚC...
+
+
+CẢNH 02 | 00:08–00:23 | 15 giây
+TẾT VỀ KHẮP PHỐ
+
+NGOẠI CẢNH — KHU PHỐ CỦA MÂY — SÁNG 28 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Toàn cảnh khu phố những ngày cuối năm. Sương mỏng phủ trên mái ngói
+  đỏ. Người dân treo đèn lồng. Một chiếc xe chở cành đào đi ngang qua
+  những chậu quất vàng rực trước hiên nhà. Trẻ con chạy quanh sân.
+
+  Tấm băng rôn lớn dần hiện ra giữa hai hàng đèn lồng.
+
+Chữ trên băng rôn
+  NGÀY HỘI GÓI BÁNH CHƯNG
+  GÓI TRỌN YÊU THƯƠNG – ĐÓN TẾT SUM VẦY
+
+NGƯỜI DẪN CHUYỆN
+  “Những ngày cuối năm, khi hoa đào bắt đầu hé nở, khi khắp con phố
+  thơm mùi lá dong và gạo nếp… cũng là lúc khu phố của Mây trở nên
+  nhộn nhịp nhất.”
+
+Góc máy và chuyển cảnh
+  Bay từ trên cao xuống khu phố. Tạo chiều sâu bằng chuyển động lệch
+  giữa các lớp mái nhà, cành đào và người đi đường. Camera xuyên qua
+  khoảng trống giữa hai chiếc đèn lồng để tiến vào sân hội.
+
+Âm thanh
+  Tiếng chim buổi sáng, chuông xe đạp leng keng, tiếng người mua bán.
+  Nhạc xuân nguyên bản với sáo trúc và đàn tranh.
+
+
+CẢNH 03 | 00:23–00:40 | 17 giây
+NGÀY HỘI BẮT ĐẦU
+
+NGOẠI CẢNH — SÂN NHÀ VĂN HÓA — BUỔI SÁNG
+
+Hình ảnh và diễn xuất
+  Mây chạy vào sân trong trạng thái cực kỳ phấn khích. Cá Nóc bay theo
+  phía sau trong bong bóng nước. Các gia đình ngồi quanh những chiếc
+  bàn tre. Mỗi bàn có lá dong, gạo nếp, đậu xanh, thịt và khuôn bánh.
+  Bác Tư cầm máy ảnh đi khắp nơi.
+
+MC SỰ KIỆN
+  “Chào mừng các gia đình đến với ngày hội gói bánh chưng năm nay!
+  Mỗi gia đình sẽ cùng nhau hoàn thành năm chiếc bánh để đón Tết!”
+
+MÂY
+  “Năm chiếc á? Chuyện nhỏ!”
+
+  Cá Nóc nhìn năm chiếc bánh mẫu, hai mắt biến thành hình trái tim.
+
+CÁ NÓC
+  “Ục ục!”
+
+MÂY
+  “Gói bánh! Không phải thi ăn bánh!”
+
+  Bác Tư giơ máy ảnh lên, hướng ống kính về phía hai đứa.
+
+BÁC TƯ
+  “Hai đứa nhìn đây nào!”
+
+Âm thanh và chuyển cảnh
+  Tách! Hình ảnh đóng băng thành một bức ảnh có viền trắng. Trong
+  ảnh chỉ có Mây và Cá Nóc. Bác Tư đứng phía sau máy ảnh.
+
+
+HỒI 2 — BÍ MẬT CỦA CHIẾC BÁNH CHƯNG
+------------------------------------------------------------------------
+
+CẢNH 04 | 00:40–00:55 | 15 giây
+NHỮNG NGUYÊN LIỆU KỲ DIỆU
+
+NGOẠI CẢNH — BÀN GÓI BÁNH CỦA GIA ĐÌNH MÂY — BUỔI SÁNG
+
+Hình ảnh và diễn xuất
+  Bà ngoại đặt một chiếc mẹt tre lên bàn. Mỗi khi bà gọi tên một
+  nguyên liệu, nguyên liệu đó bật lên khỏi mẹt, xoay nhẹ trong không
+  trung rồi trở về vị trí.
+
+Đồ họa định lượng tham khảo cho 5 chiếc bánh cỡ vừa
+  Gạo nếp cái hoa vàng       650 g
+  Đậu xanh không vỏ          400 g
+  Thịt ba chỉ                300 g
+  Lá dong                    20–30 lá, khoảng 4–6 lá mỗi bánh
+  Dây lạt giang hoặc tre     20 sợi, 4 sợi mỗi bánh
+  Khuôn bánh vuông           12 × 12 cm
+  Gia vị                     Muối, tiêu, hành tím, tùy khẩu vị
+
+BÀ NGOẠI
+  “Muốn có một chiếc bánh chưng ngon, trước hết phải chọn được những
+  hạt nếp thật thơm, đậu thật bùi và miếng thịt có cả nạc lẫn mỡ.”
+
+MÂY
+  “Thế có cần cho thêm kẹo không bà?”
+
+  Bà khựng lại. Cá Nóc lập tức giơ một chiếc kẹo lên.
+
+BÀ NGOẠI
+  “Hai đứa định gói bánh chưng hay bánh sinh nhật đấy?”
+
+Hiệu ứng
+  Các nguyên liệu nảy nhẹ. Chữ định lượng hiện cạnh từng nguyên liệu.
+  Một dấu X đỏ bật lên trên chiếc kẹo.
+
+
+CẢNH 05 | 00:55–01:10 | 15 giây
+TẮM CHO LÁ DONG
+
+NGOẠI CẢNH — KHU RỬA LÁ — BUỔI SÁNG
+
+Hình ảnh và diễn xuất
+  Mây ngồi cạnh chậu nước lớn, cẩn thận lau từng chiếc lá dong.
+  Bà hướng dẫn rửa sạch hai mặt lá, làm mỏng phần sống lá cứng và
+  để ráo. Những sợi lạt được ngâm riêng cho mềm.
+
+BÀ NGOẠI
+  “Lá phải được rửa sạch, lau khô và làm mềm phần sống. Có như vậy
+  khi gấp mới không bị rách.”
+
+  Mây quay sang lấy khăn. Phía sau, Cá Nóc đã chui vào chậu nước,
+  nằm trên chiếc lá dong như đang nghỉ dưỡng.
+
+MÂY
+  “CÁ NÓC! ĐẤY LÀ CHẬU RỬA LÁ!”
+
+  Cá Nóc giật mình phồng tròn. Nước bắn tung tóe. Mây ướt từ đầu
+  đến chân.
+
+Góc máy
+  Đặt máy ngang mặt nước. Quay chậm từng giọt nước bay về phía Mây.
+  Zoom nhanh vào gương mặt bất lực của cậu.
+
+Âm thanh
+  Rào rào. Bụp! Tõm! Tiếng nước nhỏ tí tách.
+
+Chuyển cảnh
+  Một giọt nước bắn thẳng vào ống kính, chuyển thành chậu gạo đang ngâm.
+
+
+CẢNH 06 | 01:10–01:25 | 15 giây
+NHỮNG HẠT GẠO BIẾT LỚN
+
+NỘI CẢNH — BẾP GIA ĐÌNH — HỒI TƯỞNG TỐI 27 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Mẹ đổ gạo nếp vào chậu nước. Mây ngồi bên cạnh, chăm chú nhìn
+  từng hạt gạo.
+
+MẸ
+  “Nếp phải ngâm khoảng bốn đến tám tiếng. Đậu xanh thì cần khoảng
+  hai đến bốn tiếng.”
+
+MÂY
+  “Lâu thế thì con ngồi đây trông vậy!”
+
+Chuỗi tua nhanh thời gian
+  Đồng hồ quay nhanh. Mặt trăng di chuyển qua cửa sổ. Mây chống cằm,
+  ngáp dài rồi ngủ gục. Cá Nóc lấy một chiếc lá nhỏ đắp lên đầu Mây.
+
+NGƯỜI DẪN CHUYỆN
+  “Trong lúc Mây ngủ say, những hạt gạo nhỏ xíu cũng đang từ từ
+  căng tròn.”
+
+Đồ họa
+  Chia đôi màn hình giữa gạo và đậu. Phóng đại từng hạt gạo đang hút
+  nước và nở đều. Đồng hồ minh họa thời gian ngâm riêng của từng loại.
+
+  GẠO NẾP     4–8 TIẾNG
+  ĐẬU XANH    2–4 TIẾNG
+
+
+CẢNH 07 | 01:25–01:38 | 13 giây
+BÍ QUYẾT LÀM NHÂN BÁNH
+
+NGOẠI CẢNH — BÀN SƠ CHẾ — TRỞ LẠI SÁNG 28 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Mẹ vớt gạo, để ráo và trộn muối. Bà đồ đậu xanh rồi giã nhuyễn.
+  Bố thái thịt ba chỉ thành miếng vừa phải. Mẹ cho muối, tiêu và
+  hành tím vào ướp thịt.
+
+NGƯỜI DẪN CHUYỆN
+  “Gạo được trộn với một chút muối. Đậu xanh được đồ chín, giã nhuyễn.
+  Còn thịt ba chỉ sẽ được ướp gia vị khoảng ba mươi đến sáu mươi phút.”
+
+Góc máy
+  Máy đặt thẳng từ trên xuống. Đặc tả những hạt tiêu rơi. Cắt nối
+  các động tác theo nhịp tay để hình ảnh chuyển liền mạch.
+
+Âm thanh
+  Tiếng dao chạm thớt, tiếng chày giã đậu, tiếng gạo đảo trong rổ.
+
+
+CẢNH 08 | 01:38–01:50 | 12 giây
+VỤ MẤT TÍCH BÍ ẨN
+
+NGOẠI CẢNH — BÀN SƠ CHẾ — BUỔI SÁNG
+
+Hình ảnh và diễn xuất
+  Bà vừa nắm xong những viên đậu xanh. Bà quay đi lấy lá. Khi quay
+  lại, một viên đậu đã biến mất. Mây nhìn sang Cá Nóc. Cá Nóc cố tỏ
+  ra bình thường, nhưng hai má phồng to bất thường.
+
+MÂY
+  “Cậu có thấy viên đậu nào đi ngang qua đây không?”
+
+  Cá Nóc lắc đầu liên tục. Một ít đậu xanh rơi khỏi miệng.
+
+  Giữ khoảng lặng hai giây.
+
+MÂY
+  “À… hóa ra nó đi vào trong này!”
+
+Góc máy và hiệu ứng
+  Camera zoom sát hai má Cá Nóc. Màn hình chuyển sang phong cách
+  điều tra phá án trong một giây.
+
+Chữ trên màn hình
+  ĐÃ TÌM THẤY THỦ PHẠM
+
+
+HỒI 3 — CUỘC THI GÓI BÁNH CHƯNG
+------------------------------------------------------------------------
+
+CẢNH 09 | 01:50–02:05 | 15 giây
+CHIẾC KHUÔN VUÔNG
+
+NGOẠI CẢNH — BÀN GÓI BÁNH — BAN NGÀY
+
+Hình ảnh và diễn xuất
+  Bà ngoại đặt chiếc khuôn gỗ vuông lên bàn. Mây và Cá Nóc ngồi ngay
+  ngắn như hai học sinh.
+
+BÀ NGOẠI
+  “Bây giờ mới đến phần quan trọng nhất. Hai đứa nhìn thật kỹ nhé!”
+
+Thao tác của bà
+  1. Chuẩn bị dây lạt đã ngâm mềm.
+  2. Đặt khuôn vuông lên bàn.
+  3. Gấp lá dong, hướng mặt xanh đậm vào phía trong.
+  4. Xếp lá vào bốn góc khuôn.
+  5. Điều chỉnh để các mép lá kín nhau, không hở góc.
+
+MÂY
+  “Sao bà gấp nhanh thế?”
+
+BÀ NGOẠI
+  “Bà tập từ hồi bằng tuổi con đấy!”
+
+Góc máy và đồ họa
+  Giữ camera cố định từ trên xuống. Đường nét đứt xuất hiện trên
+  lá dong. Mũi tên chuyển động chỉ hướng gấp. Hiện kích thước khuôn
+  bánh 12 × 12 cm bên cạnh hai cạnh vuông góc.
+
+
+CẢNH 10 | 02:05–02:25 | 20 giây
+NĂM LỚP BÍ MẬT
+
+NGOẠI CẢNH — BÀN GÓI BÁNH, CHUYỂN SANG HÌNH MINH HỌA TÁCH LỚP
+
+Hình ảnh và diễn xuất
+  Bà cho nguyên liệu vào khuôn. Từng lớp nguyên liệu lần lượt được
+  tách ra trong không gian 3D, lơ lửng phía trên chiếc bánh.
+
+Thứ tự từ đáy khuôn lên trên
+  Lớp 1    Gạo nếp       Hạt gạo rơi đều, phủ một lớp mỏng dưới đáy.
+  Lớp 2    Đậu xanh      Lớp đậu vàng trải rộng trên phần nếp.
+  Lớp 3    Thịt ba chỉ   Miếng thịt đặt chính giữa.
+  Lớp 4    Đậu xanh      Đậu phủ lên phần thịt.
+  Lớp 5    Gạo nếp       Nếp phủ kín toàn bộ nhân.
+
+BÀ NGOẠI
+  “Một lớp nếp, một lớp đậu, thịt nằm ở giữa. Sau đó lại thêm đậu
+  và phủ kín bằng nếp.”
+
+MÂY (đọc theo nhịp)
+  “Nếp! Đậu! Thịt! Đậu! Nếp!”
+
+  Cá Nóc giơ lên năm chiếc bảng. Cả năm bảng đều ghi chữ THỊT.
+
+MÂY
+  “Cậu học kiểu gì thế hả?”
+
+Góc máy và hiệu ứng
+  Camera xoay nhẹ quanh năm lớp nguyên liệu đang lơ lửng. Tất cả
+  lần lượt hạ xuống đúng vị trí trong khuôn. Giữ thứ tự các lớp rõ
+  ràng để người xem có thể nhắc lại cùng Mây.
+
+
+CẢNH 11 | 02:25–02:40 | 15 giây
+NGHỆ THUẬT BUỘC LẠT
+
+NGOẠI CẢNH — BÀN GÓI BÁNH — BAN NGÀY
+
+Hình ảnh và diễn xuất
+  Bà gấp từng mép lá, giữ chặt khối bánh, nhẹ nhàng rút khuôn.
+  Bốn sợi lạt được buộc thành hai đường ngang và hai đường dọc.
+
+BÀ NGOẠI
+  “Buộc vừa tay thôi nhé. Chặt quá, nếp không có chỗ nở. Lỏng quá,
+  bánh lại dễ mất dáng.”
+
+  Bà đặt chiếc bánh hoàn chỉnh trước mặt Mây. Ánh sáng lấp lánh
+  xuất hiện xung quanh chiếc bánh.
+
+MÂY
+  “Oaaaa! Dễ mà!”
+
+  Mây xắn tay áo.
+
+Góc máy và âm thanh
+  Camera hạ thấp, nhìn lên gương mặt đầy tự tin của Mây. Âm nhạc
+  chuyển sang phong cách quyết chiến hài hước.
+
+
+CẢNH 12 | 02:40–03:00 | 20 giây
+THẢM HỌA BÁNH CHƯNG
+
+NGOẠI CẢNH — BÀN GÓI BÁNH — BAN NGÀY
+
+Chuỗi tình huống hài liên tiếp
+  Lần 1    Mây cho quá nhiều gạo. Gạo tràn khỏi khuôn.
+  Lần 2    Mây gấp sai mép lá. Nhân đổ ra bàn.
+  Lần 3    Dây lạt quấn vào tay Mây.
+  Lần 4    Cá Nóc kéo giúp. Mây bị kéo ngã.
+  Lần 5    Chiếc bánh trở thành hình tam giác.
+
+  Mây nhìn chiếc bánh tam giác. Nhìn sang chiếc bánh vuông của bà.
+  Nhìn lại chiếc bánh của mình. Giữ một nhịp để người xem kịp nhìn
+  thấy hai chiếc bánh cạnh nhau.
+
+MÂY
+  “Bà ơi… bánh chưng có nhất thiết phải vuông không ạ?”
+
+  Bà bật cười.
+
+BÀ NGOẠI
+  “Con cứ từ từ. Bánh đầu tiên của bà ngày xưa còn chẳng vuông
+  bằng chiếc này.”
+
+Âm thanh
+  Tiếng dây lạt bật, tiếng gạo đổ, tiếng ngã bịch và tiếng đàn gảy
+  hài hước. Hạ nhạc khi bà lên tiếng.
+
+
+CẢNH 13 | 03:00–03:20 | 20 giây
+CHIẾC BÁNH THỨ NĂM
+
+NGOẠI CẢNH — SÂN HỘI VÀ BÀN GÓI BÁNH — BUỔI CHIỀU
+
+Hình ảnh và diễn xuất
+  Bốn chiếc bánh đẹp đẽ đã nằm ngay ngắn trên mẹt. Mây nhìn chiếc
+  khuôn cuối cùng. Xung quanh, các gia đình đang vui vẻ chụp ảnh.
+  Bác Tư chạy từ bàn này sang bàn khác, liên tục chỉnh máy ảnh cho
+  mọi người.
+
+BÁC TƯ
+  “Nào! Cả nhà cười lên nhé!”
+
+  Tách!
+
+  Mây nhìn lên những bức ảnh Tết cũ được treo trên dây trang trí.
+  Năm nào cũng có ảnh gia đình Mây. Nhưng chẳng có tấm nào xuất hiện
+  Bác Tư.
+
+MÂY
+  “Bà ơi… sao năm nào bác Tư cũng chụp ảnh cho mọi người, mà chẳng
+  thấy bác trong ảnh vậy?”
+
+  Bà nhìn theo ánh mắt Mây.
+
+BÀ NGOẠI
+  “Vì bác ấy lúc nào cũng đứng phía sau máy ảnh mà con.”
+
+  Mây im lặng một lúc. Sau đó kéo chiếc khuôn cuối cùng về phía mình.
+
+MÂY
+  “Bà ơi… chiếc bánh này để con tự gói nhé!”
+
+  Cá Nóc nhẹ nhàng đẩy những chiếc lá đẹp nhất về phía Mây.
+
+Góc máy và âm thanh
+  Đi theo ánh mắt Mây từ máy ảnh của Bác Tư đến dây ảnh cũ, rồi trở
+  về chiếc khuôn trống. Nhạc nền chuyển sang giai điệu nhẹ nhàng.
+
+
+HỒI 4 — ĐÊM BÊN NỒI BÁNH CHƯNG
+------------------------------------------------------------------------
+
+CẢNH 14 | 03:20–03:35 | 15 giây
+NỒI BÁNH KHỔNG LỒ
+
+NGOẠI CẢNH — KHU BẾP SÂN HỘI — HOÀNG HÔN
+
+Hình ảnh và diễn xuất
+  Mặt trời dần khuất sau những mái nhà. Bố và người lớn chuẩn bị
+  một chiếc nồi lớn.
+
+  1. Lót cuống lá dong dưới đáy nồi.
+  2. Nhẹ nhàng xếp bánh vào sát nhau, tránh để bánh xô lệch.
+  3. Đổ nước ngập bánh.
+  4. Nhóm bếp củi.
+
+MÂY
+  “Bố ơi, bao giờ bánh chín?”
+
+BỐ
+  “Bánh nhà mình sẽ phải luộc khoảng tám tiếng đấy!”
+
+MÂY
+  “TÁM TIẾNG?”
+
+  Mây hóa đá tại chỗ. Cá Nóc lập tức lấy ra một chiếc gối.
+
+NGƯỜI DẪN CHUYỆN
+  “Tùy vào kích thước và cách gói, bánh chưng có thể cần từ năm
+  đến mười tiếng để chín đều. Người lớn phải thường xuyên kiểm tra
+  và châm thêm nước sôi để bánh luôn ngập nước.”
+
+
+CẢNH 15 | 03:35–03:55 | 20 giây
+ĐÊM CUỐI NĂM
+
+NGOẠI CẢNH — BÊN NỒI BÁNH CHƯNG — ĐÊM 28 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Đêm xuống. Ánh lửa màu cam phản chiếu trên khuôn mặt mọi người.
+  Hơi nước bốc lên từ nồi bánh. Bà ngồi kể chuyện. Bố thêm củi vào
+  bếp. Mẹ rót trà nóng. Trẻ con quây quần bên nhau, giữ khoảng cách
+  với bếp lửa. Cá Nóc ngủ trong bong bóng nước.
+
+MÂY
+  “Bà ơi, sao mình phải mất cả ngày để làm bánh? Ra chợ mua nhanh
+  hơn mà?”
+
+  Bà nhìn nồi bánh đang sôi. Bà mỉm cười.
+
+BÀ NGOẠI
+  “Ừ, mua một chiếc bánh thì nhanh lắm.”
+
+  Bà nhẹ nhàng kéo chiếc khăn quàng cổ cho Mây.
+
+BÀ NGOẠI
+  “Nhưng con ra chợ có mua được một buổi tối cả nhà ngồi bên nhau
+  thế này không?”
+
+  Mây nhìn quanh. Bố mẹ đang cười. Cá Nóc đang ngủ ngon lành.
+  Mây tựa đầu vào vai bà.
+
+Góc máy và âm thanh
+  Từ toàn cảnh vòng người quanh bếp, tiến chậm đến bàn tay bà đang
+  chỉnh khăn. Giữ hình Mây tựa đầu vào vai bà. Chỉ còn tiếng củi cháy
+  lách tách, tiếng nước sôi và một đoạn nhạc piano nhẹ.
+
+
+CẢNH 16 | 03:55–04:10 | 15 giây
+ĐIỀU ƯỚC NHỎ BÉ
+
+NGOẠI CẢNH — SÂN HỘI — TỪ ĐÊM 28 ĐẾN SÁNG 29 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Mây phát hiện Bác Tư vẫn đang đi quanh sân chụp ảnh. Mây lấy một
+  tấm thiệp đỏ, hí hoáy viết gì đó. Cá Nóc tò mò ghé sát vào.
+  Mây che lại.
+
+MÂY
+  “Suỵt! Bí mật nhé!”
+
+Chuỗi tua nhanh thời gian
+  Đồng hồ chạy nhanh. Bầu trời đầy sao. Người lớn thay phiên nhau
+  trông nồi bánh. Khi bánh đã chín, người lớn vớt bánh ra, rửa nhẹ
+  rồi ép cho ráo. Ánh bình minh bắt đầu xuất hiện.
+
+Chuyển cảnh
+  Hơi nước từ nồi bánh hòa thành những đám mây trên bầu trời sáng sớm.
+  Giữ nội dung tấm thiệp ngoài tầm nhìn của khán giả đến cảnh sau.
+
+
+HỒI 5 — TẾT LÀ KHI KHÔNG AI BỊ BỎ QUÊN
+------------------------------------------------------------------------
+
+CẢNH 17 | 04:10–04:35 | 25 giây
+MÓN QUÀ DÀNH CHO BÁC TƯ
+
+NGOẠI CẢNH — BÀN GỖ TRONG SÂN NHÀ VĂN HÓA — SÁNG 29 THÁNG CHẠP
+
+Hình ảnh và diễn xuất
+  Quay trở lại cảnh mở đầu bộ phim. Bác Tư nhìn chiếc bánh chưng
+  méo mó trên tay. Bác mở tấm thiệp nhỏ. Dòng chữ nguệch ngoạc của
+  Mây hiện ra.
+
+Nội dung trên tấm thiệp
+
+    Gửi bác Tư!
+    Cảm ơn bác vì đã lưu giữ Tết cho mọi người.
+    Năm nay bác nhớ vào trong ảnh nhé!
+
+    Mây và Cá Nóc
+
+  Bác Tư khựng lại. Đôi mắt bác hơi đỏ.
+
+BÁC TƯ
+  “Ơ… bánh này… gói cho bác thật à?”
+
+MÂY
+  “Bác đừng chê nó méo nhé! Cháu gói mãi mới được đấy!”
+
+  Bác Tư ngồi xuống ngang tầm mắt Mây.
+
+BÁC TƯ
+  “Bác thấy… đây là chiếc bánh đẹp nhất năm nay rồi.”
+
+  Cá Nóc gật đầu đắc ý. Mây nắm tay bác, kéo về phía mọi người.
+
+Góc máy
+  Dùng lại góc đặc tả nút lạt và tấm thiệp của cảnh 01. Lần này
+  giữ đủ lâu để đọc được lời nhắn. Hạ góc máy cùng Bác Tư khi bác
+  ngồi xuống ngang tầm mắt Mây.
+
+
+CẢNH 18 | 04:35–05:00 | 25 giây
+BỨC ẢNH TẾT ĐẦU TIÊN
+
+NGOẠI CẢNH — SÂN HỘI VÀ DÂY ẢNH KỶ NIỆM — BUỔI SÁNG
+
+Hình ảnh và diễn xuất
+  Bác Tư đứng giữa gia đình Mây và những người dân trong khu phố.
+
+BÁC TƯ
+  “Nhưng bác đứng đây thì ai chụp ảnh?”
+
+  Mây giơ ngón tay cái.
+
+MÂY
+  “Cháu có trợ lý rồi!”
+
+  Camera chuyển sang Cá Nóc đang lơ lửng trước chiếc máy ảnh đặt trên
+  chân máy. Cá Nóc chạm vào nút hẹn giờ.
+
+Âm thanh và hành động
+  BÍP!
+
+  3...    Cá Nóc bay về phía mọi người.
+  2...    Bong bóng nước mắc vào cành đào.
+  1...    Cá Nóc phồng tròn, bật khỏi cành cây và lao thẳng vào mặt Mây.
+
+  TÁCH!
+
+  Bức ảnh được chụp lại đúng khoảnh khắc tất cả mọi người bật cười.
+  Khung hình đóng băng. Camera từ từ lùi ra xa, để lộ bức ảnh vừa được
+  treo cạnh những bức ảnh Tết năm trước. Lần đầu tiên, Bác Tư xuất hiện
+  trong ảnh.
+
+NGƯỜI DẪN CHUYỆN
+  “Chiếc bánh chưng của Mây năm ấy chẳng vuông vắn như bánh của bà.”
+
+  “Nhưng có lẽ, đó là chiếc bánh mang theo nhiều yêu thương nhất.”
+
+  “Bởi đôi khi, điều làm nên một cái Tết trọn vẹn…”
+
+  “Chỉ đơn giản là nhớ dành một chỗ cho nhau.”
+
+Chuyển cảnh
+  Màn hình chuyển dần sang màu vàng ấm.
+
+Chữ kết phim
+  MÂY VÀ CÁ NÓC
+  CHÚC MỪNG NĂM MỚI 2027
+  Tết là khi không ai bị bỏ quên.
+
+
+========================================================================
+05. CẢNH SAU DANH ĐỀ
+========================================================================
+
+05:00–05:08 hoặc 05:10 | 08–10 giây
+CÁ NÓC ĂN VỤNG BÁNH CHƯNG
+
+  Màn hình đen. Tiếng nhai phát ra. Đèn bật sáng.
+
+  Mây phát hiện Cá Nóc đang nằm cạnh một chiếc đĩa bánh chưng đã
+  hết sạch.
+
+MÂY
+  “Cậu vừa ăn hết bao nhiêu miếng rồi?”
+
+  Cá Nóc giơ một chiếc vây.
+
+MÂY
+  “Một miếng?”
+
+  Cá Nóc lắc đầu. Cá Nóc giơ lên một chiếc lá dong rỗng.
+
+MÂY
+  “MỘT CÁI Á?!”
+
+  Cá Nóc ợ một tiếng.
+
+  CẮT NGAY VỀ MÀN HÌNH ĐEN.
+
+HẾT PHIM
+
+
+========================================================================
+06. ĐỊNH HƯỚNG MỸ THUẬT, BỐI CẢNH VÀ CHUYỂN CẢNH TRONG BLENDER 2.5D
+========================================================================
+
+6.1. BẢNG MÀU THEO THỜI GIAN
+
+Buổi sáng cuối năm
+  Vàng kem, xanh ngọc. Cảm giác tươi mới khi khu phố thức giấc.
+
+Sân hội
+  Đỏ son, vàng, xanh lá. Không khí rộn ràng của ngày hội.
+
+Bàn gói bánh
+  Xanh lá dong, nâu tre. Tập trung vào chất liệu truyền thống của
+  lá, lạt, khuôn và mẹt.
+
+Hoàng hôn
+  Cam đào, tím nhạt. Chuyển dần sang cảm giác hoài niệm.
+
+Đêm bên bếp lửa
+  Xanh navy, cam hổ phách. Ánh lửa ấm trên gương mặt mọi người,
+  sân đêm dịu màu phía sau.
+
+Sáng hôm sau
+  Vàng mật ong. Cảm giác hạnh phúc khi Bác Tư nhận bánh và cả
+  khu phố chụp tấm ảnh chung.
+
+
+6.2. DANH SÁCH BỐI CẢNH VÀ THÀNH PHẦN CHUYỂN ĐỘNG
+
+BG01    Khu phố ngày Tết
+        Cành đào, xe đạp, đèn lồng, mái ngói và người qua đường.
+
+BG02    Sân nhà văn hóa
+        Người dân, cờ dây, băng rôn, bàn tre, những gia đình dự hội.
+
+BG03    Bếp gia đình
+        Hơi nước, rèm cửa, ánh sáng, đồng hồ và trăng ngoài cửa sổ.
+
+BG04    Khu vực rửa lá
+        Mặt nước, lá dong, khăn lau, giọt bắn và bong bóng của Cá Nóc.
+
+BG05    Bàn gói bánh
+        Nguyên liệu, mẹt tre, khuôn, lá dong, dây lạt và bánh đã gói.
+
+BG06    Hướng dẫn trực quan
+        Năm lớp nguyên liệu tách rời, nhãn, mũi tên và nét gấp lá.
+
+BG07    Sân hội hoàng hôn
+        Mặt trời, bóng đổ, mái nhà, nồi bánh và bếp củi.
+
+BG08    Bếp củi ban đêm
+        Lửa, than hồng, khói, hơi nước, ánh sáng trên mặt nhân vật.
+
+BG09    Sân hội sáng hôm sau
+        Nắng sớm, hoa đào rơi, bàn gỗ, máy ảnh và chân máy.
+
+BG10    Bức tường kỷ niệm
+        Ảnh treo, kẹp ảnh, dây ảnh đung đưa và bức ảnh mới có Bác Tư.
+
+
+6.3. HIỆU ỨNG VÀ CHUYỂN CẢNH CHỦ ĐẠO
+
+Match Cut — Cắt nối theo hình dáng hoặc chuyển động
+  Có thể nối một hạt gạo trắng với mặt trăng ngoài cửa sổ, hoặc nối
+  động tác của các bàn tay khi chuẩn bị nhân ở cảnh 07.
+
+Object Wipe — Che khung hình bằng vật thể
+  Lá dong đi ngang ống kính, che kín khung hình rồi mở ra góc máy mới.
+
+Water Transition — Chuyển bằng nước
+  Giọt nước ở cảnh 05 phủ ống kính, mở ra chậu gạo ngâm ở cảnh 06.
+
+Steam Transition — Chuyển bằng hơi nước
+  Hơi nước từ nồi bánh hòa vào mây trời lúc bình minh ở cảnh 16.
+
+Photo Freeze — Đóng băng thành ảnh kỷ niệm
+  Dùng tiếng màn trập và viền trắng ở cảnh 03, lặp lại vào cảnh 18.
+
+Time-lapse — Tua nhanh thời gian
+  Đồng hồ và mặt trăng trong đoạn ngâm gạo. Bầu trời, bếp lửa và
+  bình minh trong đoạn trông nồi bánh.
+
+Parallax — Chuyển động lệch giữa các lớp
+  Tách tiền cảnh, nhân vật và hậu cảnh để tạo chiều sâu khi camera
+  di chuyển qua khu phố, sân hội và dây ảnh.
+
+Squash & Stretch — Co giãn khi diễn xuất
+  Nhấn nhịp Mây giật mình, Cá Nóc phồng má, nảy lên hoặc bật khỏi
+  cành đào. Giữ nét mặt dễ đọc ở thời điểm gây cười.
+
+
+========================================================================
+07. KHAI THÁC NỘI DUNG CHO PAGE
+========================================================================
+
+Phim chính    Chiếc bánh chưng thứ năm                           05 phút
+              Cảnh 01–18. Có thể nối thêm cảnh sau danh đề.
+
+Reels 01      Cá Nóc đi tắm trong chậu rửa lá                    15 giây
+              Cảnh 05. Kết ở gương mặt ướt sũng của Mây.
+
+Reels 02      Vụ mất tích của viên đậu xanh                      15 giây
+              Cảnh 08. Giữ khoảng lặng trước khi lộ thủ phạm.
+
+Reels 03      Học gói bánh chưng trong 30 giây                   30 giây
+              Dựng gọn cảnh 09–11. Giữ hình năm lớp nguyên liệu
+              và nhịp đọc “Nếp! Đậu! Thịt! Đậu! Nếp!”.
+
+Reels 04      Thảm họa gói bánh lần đầu                         20 giây
+              Cảnh 12. Kết bằng câu hỏi về chiếc bánh tam giác.
+
+Reels 05      Vì sao phải tự gói bánh chưng?                     25 giây
+              Cảnh 15. Mở bằng câu hỏi của Mây, kết ở khoảnh khắc
+              Mây tựa đầu vào vai bà.
+
+Reels 06      Người luôn đứng sau máy ảnh                        45 giây
+              Dựng lại từ cảnh 13, 17 và 18. Nối dây ảnh cũ, món
+              quà và bức ảnh đầu tiên có Bác Tư.
+
+Reels 07      Cá Nóc ăn vụng bánh chưng                          10 giây
+              Dùng cảnh sau danh đề, cắt đen ngay sau tiếng ợ.
+
+Reels 08      Hậu trường làm phim hoạt hình bằng Blender         30 giây
+              Cần ghi hình quá trình dựng. Có thể chọn cảnh tách
+              lớp nguyên liệu hoặc cảnh bếp lửa để minh họa.
+
+
+========================================================================
+08. TIÊU ĐỀ, MÔ TẢ VÀ HASHTAG
+========================================================================
+
+TIÊU ĐỀ PHIM
+
+Chiếc Bánh Chưng Thứ Năm – Mây Và Cá Nóc | Phim Hoạt Hình Tết 2027
+
+TIÊU ĐỀ THIÊN VỀ CẢM XÚC
+
+Cậu Bé Gói Chiếc Bánh Chưng Méo Nhất Xóm Và Cái Kết Khiến Ai Cũng Xúc Động
+
+CAPTION FACEBOOK
+
+🧧 Có bao giờ bạn tự hỏi… người chụp những bức ảnh gia đình ngày Tết có bao nhiêu tấm ảnh của chính mình?
+
+Tết năm nay, Mây quyết tâm tự tay gói một chiếc bánh chưng. Dù chiếc bánh chẳng vuông vắn, dây lạt cũng xiêu vẹo, nhưng người nhận lại nói rằng đó là chiếc bánh đẹp nhất mà bác từng nhận được.
+
+Cùng Mây và Cá Nóc khám phá cách gói bánh chưng truyền thống và một câu chuyện nhỏ đầy yêu thương trong những ngày cuối năm nhé! ❤️
+
+🎬 Chiếc bánh chưng thứ năm
+🌸 Tập đặc biệt Tết 2027
+
+#MayVaCaNoc #Tet2027 #BanhChung #HoatHinhVietNam #TetSumVay
+
+
+========================================================================
+09. GHI CHÚ BIÊN KỊCH VÀ DỰNG PHIM
+========================================================================
+
+Mạch kể
+  Chiếc bánh thứ năm, người chụp ảnh và bức ảnh gia đình cuối phim
+  liên kết với nhau. Bác Tư xuất hiện ngay từ đầu để người xem nhớ
+  đến bác khi Mây phát hiện ra điều đặc biệt trên dây ảnh.
+
+  Những trò nghịch ngợm của Cá Nóc tạo khoảng nghỉ giữa các bước
+  hướng dẫn. Dành đủ thời gian cho câu nói của bà ngoại bên bếp lửa
+  và khoảnh khắc Bác Tư đọc thiệp.
+
+Tính liên tục
+  • Chiếc bánh ở cảnh 01 và 17 phải có cùng dáng méo, vị trí nút lạt
+    và tấm thiệp đỏ. Tấm thiệp chỉ được cài vào bánh sau khi luộc, ép.
+  • Cảnh 13 cần thấy đủ bốn chiếc bánh trên mẹt và một khuôn trống.
+  • Trước cảnh 18, Bác Tư luôn đứng ngoài những bức ảnh do bác chụp.
+    Ở cảnh cuối, giữ rõ gương mặt đang cười của bác giữa mọi người.
+  • Hai cảnh 03 và 18 dùng cùng âm thanh màn trập để nối hai khoảnh
+    khắc chụp ảnh ở đầu và cuối phim.
+
+Thời lượng khi thu âm
+  Các mốc thời gian là dự kiến. Cần đọc thử lời dẫn và lời thoại ở
+  cảnh 14 và 18 trước khi chốt nhịp dựng. Nếu thiếu thời gian, có thể
+  kéo dài hình nồi bánh hoặc bức ảnh cuối để giữ nhịp kể tự nhiên.
+  Phần hướng dẫn này không thay đổi lời thoại gốc hay mốc dựng ở trên.
+
+HẾT TÀI LIỆU

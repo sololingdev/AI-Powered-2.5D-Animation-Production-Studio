@@ -1,0 +1,218 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Mây Studio • Biên tập phim</title><meta name="viewport" content="width=device-width">
+<style>
+@font-face{font-family:Nunito;src:url(/font.ttf)}*{box-sizing:border-box}body{margin:0;background:#f3f3ee;color:#1d2339;font:15px Nunito,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dadde2;border-radius:10px;background:#fff;padding:10px 12px;min-width:0}button,select{cursor:pointer}button:hover{background:#e3eedb}button:disabled{opacity:.5;cursor:wait}button.main{background:#145949;color:white;border-color:transparent}button.gold{background:#fbd579;color:#222335;border:0}
+header,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#1a2039;color:#fff;padding:16px 3%}header button{color:#242838}header strong{font-size:24px;color:#9ce0c3;letter-spacing:-1px}header span{font-size:14px;color:#ccd1df}
+header select{color:#1e2440}main{margin:24px auto;max-width:1510px;width:94%}.grid{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:17px;align-items:start}
+section{border-radius:18px;background:white;border:1px solid #dfdfd8;padding:19px;min-width:0}h2,h3{margin:0 0 12px}h2{font-size:19px}h3{font-size:16px}#title{font-size:25px;letter-spacing:-.65px;background:none;border:0;padding-left:0;width:min(480px,100%)}
+#total{background:#e4e8dd;color:#436255;border-radius:30px;padding:7px 15px}#status{padding:14px 0 18px;overflow-wrap:anywhere;color:#366459}#links a{color:#16594d;margin-right:18px}#shots{max-height:620px;overflow:auto;margin-bottom:15px}
+.item{display:grid;grid-template-columns:51px auto;align-items:center;text-align:left;gap:12px;width:100%;padding:9px;margin:5px 0;border:none;border-radius:13px}.item img{width:51px;border-radius:11px;background:#ffeab7}.item small{display:block;color:#647074;font-size:13px;margin-top:3px}.sel{box-shadow:inset 0 0 0 2px #388569;background:#e9f7f1}label{font-size:13px;color:#525971;display:grid;gap:4px}input,select,textarea{color:#1c2334;background:#fafbf9;font-size:15px;width:100%}textarea{resize:vertical;min-height:69px}input[type=checkbox]{width:19px;height:19px;accent-color:#246d5b}.bool{display:flex;align-items:center;gap:8px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:13px 0 20px}summary{cursor:pointer;margin-bottom:9px;color:#256558}details{border-top:1px solid #e6e7e6;padding:14px 0 0;margin-top:15px}.push{margin-left:auto}.muted{font-size:13px;color:#66736e}
+#output img,#output video{max-height:520px;max-width:100%;border-radius:12px}#output{text-align:center}dialog{border:0;border-radius:18px;max-width:590px;width:90%;padding:24px}dialog textarea{height:260px;margin:8px 0 18px}dialog::backdrop{background:#17183399}#quality{width:auto}#shots span{overflow-wrap:anywhere}#links{margin-bottom:12px}
+@media(max-width:970px){.grid{grid-template-columns:1fr 1fr}.config{grid-column:1/-1}}@media(max-width:650px){.grid{display:block}section{margin-bottom:12px}#shots{max-height:280px}.push{margin-left:0}}
+#timeline{display:flex;overflow-x:auto;gap:5px;padding:14px 0 8px;align-items:stretch;min-height:84px}.clip{flex:none;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#dbeadd;border-radius:7px;border:1px solid #9bbbaf;min-width:76px;max-width:480px}.clip.sel{background:#286c5b;color:#fff}.clip small{display:block;opacity:.8}.worktools{margin:12px 0}.timeline-section{margin:14px 0}.timeline-section h2{margin:0}.toolbar-button{white-space:nowrap}#scenePreview{width:100%;max-height:420px;object-fit:contain;background:#21263b;border-radius:10px}#projectPicker{max-width:220px}#mediaPanel button{margin:3px}#mediaStatus{overflow-wrap:anywhere}#undo,#redo{min-width:44px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #42b3a0;outline-offset:2px}.config #output{margin-top:13px}.scene-preview{margin-top:12px}.version{font-size:12px;opacity:.76} 
+#dubDialog{max-width:740px}#dubRows{max-height:45vh;overflow:auto}
+#dubRows section{padding:12px;margin:8px 0;background:#f5f7f4}#dubRows input,#dubRows audio{max-width:100%;width:100%}
+#dubRows audio{height:34px;margin-top:7px}#dubWarning{color:#a03120}
+#narratorSettings input,#voiceRole select{width:100%}#openDub{width:100%;margin-top:10px}
+#narrationPanel summary{color:#145949}#dubRows strong{color:#145949}
+</style>
+<header><strong>mây ✦</strong><span>XƯỞNG HOẠT HÌNH 2.5D <span class="version">v3.2 Preview</span></span><a href="/cast" target="_blank" rel="noopener" style="color:#27a793">Sổ nhân vật</a><button class="push" id="write">Nhập kịch bản</button><button id="load">Mở JSON</button><button id="save">Lưu JSON</button><input type="file" id="file" hidden accept=".json">
+<select id="quality"><option value="draft">Nháp 288p</option><option value="preview" selected>Thử 432p</option><option value="demo">Mẫu 540p</option><option value="hd">HD 720p</option><option value="full">Full HD</option></select><button id="preview">Dựng ảnh thử</button><button class="gold" id="render">▶ Xuất MP4</button></header>
+<main><div class="row"><input id="title" aria-label="Tên phim"><span id="total" class="push"></span></div><div id="status" role="status"></div><div id="links"></div>
+<div class="row worktools"><button id="newProject">Dự án mới</button><select id="projectPicker" aria-label="Dự án đã lưu"><option value="">Dự án đã lưu</option></select><button id="storeProject" class="main">Lưu dự án</button><button id="seriesOpen">Xuất nhiều tập</button><button id="seriesStop" hidden>Dừng sau tập này</button><button id="undo" aria-label="Hoàn tác">↶</button><button id="redo" aria-label="Làm lại">↷</button><span class="muted" id="saveState">Chưa lưu dự án</span></div>
+<section class="timeline-section"><div class="row"><h2>Timeline</h2><span class="push muted" id="timecode"></span></div><div id="timeline"></div></section>
+<details><summary>Kết nối AI và MCP</summary><label>Hồ sơ API<input id="providerName" value="writer"></label><label>JSON, lệnh cURL hoặc OpenAPI JSON (khóa lấy từ biến môi trường)<textarea id="providerRaw" placeholder='{"url":"http://localhost:8000/v1/chat/completions","model":"local","key_env":"MAY_AI_KEY"}'></textarea></label><button id="providerAdd">Lưu cấu hình</button><button id="probe">Thử gửi OK</button><label>Thứ tự gọi AI, cách nhau bằng dấu phẩy<input id="providerOrder"></label></details><details><summary>Ảnh, video và văn bản tham chiếu</summary><label>Cách áp dụng<select id="refMode"><option value="backdrop">Ảnh nền</option><option value="style">Độ ấm của ảnh</option><option value="character">Màu áo và điểm nhấn cho vai chính chưa khóa</option><option value="motion">Nhịp chuyển động từ video</option></select></label><input type="file" id="refFile" accept=".txt,.md,.pdf,.docx,.png,.jpg,.webp,.mp4,.mov,.webm"></details><details><summary>Hồ sơ nhân vật xuyên tập</summary><p>Chỉnh ngoại hình trong thiết lập phim. Nhập tên, bí danh và mã giọng ở đây rồi khóa hồ sơ. Kịch bản hội thoại mới sẽ dùng lại danh sách đã khóa.</p><textarea id="personData" rows="6"></textarea><button id="bindCast">Khóa và tải hồ sơ JSON</button><button id="freeCast">Dùng danh sách mới cho kịch bản sau</button><input id="openCast" type="file" accept=".json"></details><div class="grid"><section><h2>Phân cảnh</h2><div id="shots"></div><div class="row"><button class="main" id="add">+ Cảnh</button><button id="up">↑</button><button id="down">↓</button><button id="dupe">Nhân đôi</button><button id="del">Xóa</button></div></section>
+<section><h2 id="scene"></h2><label>Nội dung / phụ đề<textarea id="line" maxlength="240"></textarea></label><div id="primary" class="duo"></div>
+<details><summary>Chuỗi động tác và cảm xúc</summary><label>Hành động, phân cách bằng dấu phẩy<input id="sequence" placeholder="walk,jump,wave"></label><label>Diễn biến theo thời gian, từ 0 đến 1<textarea id="beatData"></textarea></label><button id="applyAct">Áp dụng diễn xuất</button></details><details><summary>Đạo cụ</summary><div id="props"></div><button id="addProp">+ Đạo cụ</button></details><details><summary>Nhân vật cùng cảnh</summary><div id="companions"></div><button id="addCompanion">+ Nhân vật cùng cảnh</button></details><details open><summary>Diễn xuất và camera</summary><div id="cam" class="duo"></div></details><details><summary>Ánh sáng, chuyển cảnh và tiếng động</summary><div id="extra" class="duo"></div></details></section>
+<section class="config"><h2>Thiết lập phim</h2><div id="cfg" class="duo"></div><details><summary>Danh sách nhân vật</summary><div id="actorList"></div><button id="newActor">+ Tạo nhân vật</button></details><details><summary>Nhân vật chính và âm thanh</summary><div class="duo" id="design"></div></details>
+<details id="narrationPanel" open><summary>Lời dẫn và bản thu</summary>
+<div id="voiceRole"></div>
+<div id="narratorSettings" hidden><label>Nhãn phụ đề<input id="narratorLabel" maxlength="32"></label>
+<label>Mã giọng dẫn<input id="narratorVoice" maxlength="128"></label>
+<p class="muted">Người dẫn ở ngoài hình. Nhân vật chỉ diễn, không nhép môi theo lời dẫn.</p></div>
+<button id="openDub">Ghép bản thu theo cảnh</button><p id="dubResult" role="status"></p></details>
+<details id="mediaPanel"><summary>Thư viện âm thanh / khẩu hình</summary><p class="muted">Lưu dự án trước khi nhập file. Tối đa 28 MB mỗi tệp.</p><div id="mediaButtons"></div><div id="mediaStatus" class="muted"></div><input type="file" id="mediaFile" hidden></details><div class="scene-preview" id="sceneView"></div><div id="output"></div><p class="muted">Hình nhỏ minh họa cảm xúc. Dựng ảnh thử để xem nhân vật, ánh sáng và bố cục thật trong Blender. Hãy lưu JSON trước khi đóng trang.</p></section></div></main>
+<dialog id="dubDialog" aria-labelledby="dubHeading">
+<h2 id="dubHeading">Ghép bản thu theo cảnh</h2>
+<p>Chọn tệp cho từng câu. Cảnh tự dài thêm nếu cần. Phim đã ghép sẽ được lưu thành dự án mới trên máy.</p>
+<p class="muted">WAV, MP3, FLAC, M4A hoặc OGG. Tối đa 28 MB mỗi tệp, 30 MB tổng bản thu. Không gửi đến dịch vụ AI.</p>
+<div id="dubRows"></div>
+<label class="bool"><input type="checkbox" id="allowSilent" checked>Dùng phụ đề cho câu chưa có bản thu</label>
+<p id="dubWarning" role="alert"></p>
+<div class="row"><button id="closeDub">Quay lại</button><button class="main push" id="makeDub">Tạo bản có tiếng</button></div>
+</dialog>
+<dialog id="dialog"><h2>Tách cảnh từ kịch bản</h2>Mỗi câu hoặc dòng sẽ thành một cảnh. Bản mới thay danh sách đang mở.<label>Chế độ<select id="directorMode"><option value="screenplay">Đạo diễn hội thoại offline</option><option value="simple">Tách câu đơn giản (v1.0)</option><option value="ai">Đề tài AI (cần MAY_AI_URL)</option></select></label><p class="muted">Lời dẫn ngoài hình trong chế độ hội thoại offline<br>Lời dẫn: [Mây] Đêm xuống bên bờ sông.</p><textarea id="story" placeholder="# Rừng
+Mây: Xin chào!
+Linh: Chúng mình đi bộ nhé!"></textarea><div class="row"><button id="cancel">Quay lại</button><button class="main push" id="direct">Tạo phân cảnh</button></div></dialog>
+<dialog id="seriesDialog"><h2>Hàng đợi sản xuất</h2><label>Tên series<input id="seriesTitle" value="Series Mây"></label><p class="muted">Chọn các dự án đã lưu theo thứ tự xuất. Chạy lại cùng tên và danh sách để tiếp tục; tập đã xác minh sẽ được bỏ qua.</p><details open><summary>Tạo loạt phim từ một bản thảo</summary><textarea id="manuscript" placeholder="## Tập 1 – Đêm hội&#10;# Hội đèn&#10;Mây: Sao của tớ đâu rồi?&#10;## Tập 2 – Rừng đêm&#10;# Rừng đêm&#10;Linh: Kia kìa!"></textarea><label>Số câu mỗi tập khi thiếu tiêu đề<input type="number" id="lengthLimit" min="1" max="100" value="10"></label><label class="bool"><input type="checkbox" id="asTopic"> Gửi đề tài và tên vai tới API chat đã chọn</label><button id="split" type="button">Tách, kiểm tra và lưu các tập</button><p id="splitReport" role="status"></p></details><div id="seriesProjects"></div><div class="row"><button id="seriesClose">Quay lại</button><button class="main push" id="seriesRun">Bắt đầu hàng đợi</button></div></dialog>
+<script>
+const $=id=>document.getElementById(id),el=k=>document.createElement(k);let pollTimer;let db,film,i=0,version,changed=false,pid=null,history=[],future=[],lastSnapshot="",sceneFiles=[],mediaKind=null
+async function api(url,data){let r=await fetch(url,data?{method:'POST',headers:{'X-May':'SESSION_KEY','Content-Type':'application/json'},body:JSON.stringify(data)}:{}),o=await r.json();if(o.error)throw Error(o.error);return o}
+function checkpoint(){let snap=JSON.stringify(film);if(snap!==lastSnapshot){if(lastSnapshot)history.push(lastSnapshot);history=history.slice(-80);future=[];lastSnapshot=snap;changed=true;sceneFiles=[];$('sceneView').replaceChildren();$('saveState').textContent='Có thay đổi chưa lưu'}$('undo').disabled=!history.length;$('redo').disabled=!future.length}
+function resetHistory(){history=[];future=[];lastSnapshot=JSON.stringify(film);changed=false;$('saveState').textContent=pid?'Đã lưu':'Chưa lưu dự án'}
+function restore(from,to){if(!from.length)return;to.push(JSON.stringify(film));film=JSON.parse(from.pop());lastSnapshot=JSON.stringify(film);i=Math.min(i,film.shots.length-1);changed=true;paint()}
+function selectScene(j){i=j;paint();let v=$('output').querySelector('video');if(v){v.currentTime=timings()[j].start}}
+function timings(){let last=0,raw=0,fps=film.fps||15,beat=60/(film.bpm||120);return film.shots.map(s=>{let start=last;raw+=s.duration??2;last=Math.round(((film.beat??true)?Math.round(raw/beat)*beat:raw)*fps)/fps;return {start,end:last}})}
+function paintTimeline(){let times=timings();$('timeline').replaceChildren();film.shots.forEach((s,j)=>{let b=el('button'),t=el('small');b.className='clip'+(i===j?' sel':'');b.style.width=Math.max(76,(times[j].end-times[j].start)*90)+'px';b.textContent=(s.text||'Cảnh trống').slice(0,35);t.textContent=times[j].start.toFixed(2)+'–'+times[j].end.toFixed(2)+'s';b.append(t);b.onclick=()=>selectScene(j);$('timeline').append(b)});$('timecode').textContent=times[i].start.toFixed(2)+'s / '+times.at(-1).end.toFixed(2)+'s'}
+function msg(s){$('status').textContent=s}
+function row(parent,target,key,label,options,def,step=.05){
+ const l=el('label');l.textContent=label;let b=el(options&&options!=='bool'?'select':'input')
+ if(options==='bool'){b.type='checkbox';b.checked=target[key]??def;l.className='bool'}
+ else if(options){for(let [a,v] of Object.entries(options)){let op=el('option');op.textContent=v;op.value=Array.isArray(options)?v:a;b.append(op)}b.value=target[key]??def}
+ else {b.type='number';b.step=step;b.value=target[key]??def}
+ b.onchange=()=>{let v=b.type==='checkbox'?b.checked:options?b.value:Number(b.value);if(key==='fps')v=+v;if(v==='auto'&&['pose','held_by'].includes(key))delete target[key];else target[key]=v;if(key==='palette')delete target.colors;if(key==='actor'){let s=film.shots[i];if(s.speaker!=='@narrator')delete s.speaker;paintVoice(s)}list()}
+ l.appendChild(b);$(parent).appendChild(l)
+}
+function list(){
+ const box=$('shots'),scl=box.scrollTop;box.replaceChildren()
+ film.shots.forEach((s,j)=>{let b=el('button'),img=el('img'),t=el('span'),m=el('small');b.className='item'+(i===j?' sel':'')
+ img.src='/'+(s.emotion||'neutral')+'.png';t.textContent=(s.text||'Cảnh trống').slice(0,65);m.textContent=String(j+1).padStart(2,'0')+'   /   '+(s.duration??2)+' s   ·   '+(s.set||'studio');t.append(m);b.append(img,t);b.onclick=()=>selectScene(j);box.appendChild(b)})
+ box.scrollTop=scl;let secs=film.shots.reduce((n,s)=>n+(s.duration??2),0);if(film.beat??true)secs=Math.round(secs*(film.bpm||120)/60)*60/(film.bpm||120)
+ $('total').textContent=film.shots.length+' cảnh  •  '+secs.toFixed(1)+' giây';paintTimeline();checkpoint()
+}
+$('applyAct').onclick=()=>{try{let s=film.shots[i],a=$('sequence').value.split(',').map(x=>x.trim()).filter(Boolean),b=JSON.parse($('beatData').value||'[]');if(!Array.isArray(b)||a.some(x=>!db.actions.includes(x)))throw Error('Sai chuỗi động tác');if(a.length)s.actions=a;else delete s.actions;if(b.length)s.beats=b;else delete s.beats;paint()}catch(e){msg(e.message)}}
+function paintProps(){$('sequence').value=(film.shots[i].actions||[]).join(',');$('beatData').value=JSON.stringify(film.shots[i].beats||[],null,2);let s=film.shots[i],box=$('props');box.replaceChildren();for(let [j,p] of (s.props||[]).entries()){let e=el('div');e.id='prop-'+j;e.className='duo';box.append(e);for(let args of [['kind','Loại',db.props,'book'],['x','Ngang',null,0],['y','Chiều sâu',null,.1],['scale','Kích cỡ',null,1],['height','Cao',null,0],['float','Bồng bềnh 0–1',null,0],['spin','Xoay °/s',null,0],['hand','Tay ±1',null,1],['held_by','Người cầm',['auto',s.actor||'main',...(s.companions||[]).map(x=>x.actor)],'auto']])row(e.id,p,...args);let b=el('button');b.textContent='Xóa đạo cụ';b.onclick=()=>{s.props.splice(j,1);paint()};e.append(b)}}
+$('addProp').onclick=()=>{let s=film.shots[i];s.props??=[];if(s.props.length<6){s.props.push({kind:'book',x:.8,y:.1,scale:1});paint()}}
+let records=null
+$('openCast').onchange=async e=>{try{records=JSON.parse(await e.target.files[0].text());msg('Đã nạp hồ sơ cho kịch bản tiếp theo')}catch(err){msg(err.message)}}
+$('freeCast').onclick=()=>{records=null;msg('Đã bỏ danh sách cho kịch bản tiếp theo')}
+$('bindCast').onclick=async()=>{try{let r=await api('/registry',{film,people:JSON.parse($('personData').value)});film=r.film;records=r.records;paint();let a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(records,null,2)]));a.download='registry.json';a.click();msg('Đã khóa hồ sơ cho kịch bản sau')}catch(e){msg(e.message)}}
+function styles(panel,a){for(let [k,v] of Object.entries(db.styles))row(panel,a,k,({rig:'Dáng nhân vật',body:'Thân',outfit:'Trang phục',accessory:'Phụ kiện'})[k],v,v[0])}
+const offscreen='@narrator'
+function paintVoice(shot){
+ const panel=$('voiceRole'),label=el('label'),select=el('select')
+ panel.replaceChildren();label.textContent='Người nói trong cảnh '+(i+1);select.id='speakerChoice'
+ for(let key of [shot.actor||'main',...(shot.companions||[]).map(c=>c.actor)]){
+   select.append(new Option(film.identities?.[key]?.name||key,key))
+ }
+ select.append(new Option('Người dẫn truyện • ngoài hình',offscreen))
+ select.value=shot.speaker||shot.actor||'main'
+ select.onchange=()=>{
+   shot.speaker=select.value
+   if(select.value===offscreen)film.narrator??={name:'Lời dẫn',voice:'narrator'}
+   if(!film.shots.some(s=>s.speaker===offscreen))delete film.narrator
+   paintVoice(shot);list()
+ }
+ label.append(select);panel.append(label)
+ $('narratorSettings').hidden=select.value!==offscreen
+ for(let [id,key,def] of [['narratorLabel','name','Lời dẫn'],['narratorVoice','voice','narrator']]){
+   $(id).value=film.narrator?.[key]??def
+   $(id).onchange=()=>{film.narrator??={name:'Lời dẫn',voice:'narrator'};film.narrator[key]=$(id).value.trim();checkpoint()}
+ }
+}
+let recordings=[],previews=[]
+function releaseClips(){for(let url of previews)URL.revokeObjectURL(url);recordings=[];previews=[];$('dubRows').replaceChildren()}
+$('dubDialog').onclose=releaseClips
+$('closeDub').onclick=()=>$('dubDialog').close()
+$('openDub').onclick=()=>{
+ releaseClips();$('dubWarning').textContent=''
+ if(film.voice||film.words||film.phonemes){$('dubResult').textContent='Dùng bản trước khi ghép hoặc gỡ giọng và mốc cũ trước.';return}
+ film.shots.forEach((s,j)=>{
+   if(!s.text?.trim())return
+   let actor=s.speaker||s.actor||'main',person=actor===offscreen?(film.narrator||{name:'Lời dẫn',voice:'narrator'}):film.identities?.[actor]
+   let card=el('section'),head=el('strong'),line=el('p'),file=el('input'),audio=el('audio')
+   head.textContent=String(j+1).padStart(2,'0')+'  ·  '+(person?.name||actor)+'  ·  '+(person?.voice||'Thiếu hồ sơ giọng')
+   line.textContent=s.text;file.type='file';file.accept='.wav,.mp3,.m4a,.ogg,.flac';file.disabled=!person
+   file.setAttribute('aria-label','Bản thu cảnh '+(j+1));audio.controls=true;audio.hidden=true
+   file.onchange=()=>{
+     let f=file.files[0];if(previews[j])URL.revokeObjectURL(previews[j])
+     audio.hidden=!f;audio.removeAttribute('src')
+     if(f)audio.src=previews[j]=URL.createObjectURL(f)
+   }
+   recordings.push({number:j+1,actor,voice:person?.voice,text:s.text,file})
+   card.append(head,line,file,audio);$('dubRows').append(card)
+ })
+ $('dubDialog').showModal()
+}
+$('makeDub').onclick=async()=>{
+ let files={},size=0
+ $('makeDub').disabled=$('closeDub').disabled=true
+ $('dubDialog').oncancel=e=>e.preventDefault()
+ try{
+   for(let {number,actor,voice,text,file} of recordings){
+     let f=file.files[0];if(!f)continue
+     size+=f.size
+     if(f.size>28*1024**2||size>30*1024**2)throw Error('Quá giới hạn dung lượng bản thu')
+     let data=await new Promise((ok,fail)=>{let r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=()=>fail(Error('Không đọc được tệp'));r.readAsDataURL(f)})
+     files[number]={actor,voice,text,name:f.name,data}
+   }
+   if(!size)throw Error('Chọn ít nhất một bản thu')
+   $('dubWarning').textContent='Đang căn bản thu…'
+   let result=await api('/dub',{film,id:pid,files,allowSilent:$('allowSilent').checked})
+   pid=result.id;film=result.film;sceneFiles=[];resetHistory();paint();$('dubDialog').close()
+   $('dubResult').textContent='Đã lưu dự án mới với '+result.report.filter(r=>r.source==='recorded').length+' bản thu.'
+   await refreshProjects()
+ }catch(e){$('dubWarning').textContent=e.message}
+ finally{$('makeDub').disabled=$('closeDub').disabled=false;$('dubDialog').oncancel=null}
+}
+
+function paintCast(){
+ let meta={};for(let k of ['main',...Object.keys(film.actors||{})]){let a=film.identities?.[k];if(k==='main'&&film.identities&&!a)continue;meta[k]={name:a?.name||k,voice:a?.voice||k,aliases:a?.aliases||[],traits:a?.traits||[]}}
+ $('personData').value=JSON.stringify(meta,null,2)
+ styles('design',film)
+
+ let list=$('actorList');list.replaceChildren();
+ Object.entries(film.actors||{}).forEach(([id,a])=>{let title=el('h3');title.textContent=id;list.append(title);let panel=el('div');panel.className='duo';panel.id='actor-'+id;list.append(panel);
+ for(let args of [['palette','Màu',Object.keys(db.palettes),'berry'],['shape','Dáng mặt',db.shapes,'round'],['hair','Tóc',db.hair,'wave'],['size','Kích thước',null,1]])row(panel.id,a,...args);styles(panel.id,a)})
+ let shot=film.shots[i],box=$('companions');box.replaceChildren();
+ for(let [j,c] of (shot.companions||[]).entries()){let frame=el('div');frame.className='duo';frame.id='companion-'+j;box.append(frame);
+ for(let args of [['actor','Nhân vật',['main',...Object.keys(film.actors||{})],c.actor],['emotion','Cảm xúc',db.moods,'neutral'],['pose','Tư thế',['auto',...db.poses],'auto'],['x','Vị trí ngang',null,.72],['action','Hành động',db.actions,'emotion'],['action_speed','Tốc độ',null,1],['to_x','Vị trí đích',null,c.x??.72],['continuous','Nối tiếp','bool',false],['intensity','Cường độ',null,.82]])row(frame.id,c,...args);
+ let b=el('button');b.textContent='Bỏ nhân vật';b.onclick=()=>{shot.companions.splice(j,1);if(shot.speaker===c.actor)delete shot.speaker;paint()};frame.append(b)}
+ paintVoice(shot)
+}
+$('newActor').onclick=()=>{film.actors??={};let n=1;while(film.actors['Ban'+n])n++;film.actors['Ban'+n]={palette:'mint',shape:'oval',hair:'bun',size:.88};paint()}
+$('addCompanion').onclick=()=>{let s=film.shots[i];s.companions??=[];if(s.companions.length>=3)return;let name=['main',...Object.keys(film.actors||{})].find(n=>n!==(s.actor||'main')&&!s.companions.some(a=>a.actor===n));if(!name){msg('Tạo nhân vật mới trong danh sách nhân vật trước.');return}s.companions.push({actor:name,emotion:'calm',x:.8-1.6*(s.companions.length%2)});paint()}
+function paint(){
+ $('dubResult').textContent=''
+ $('title').value=film.title||'';list();let s=film.shots[i];$('scene').textContent='Cảnh '+String(i+1).padStart(2,'0');$('line').value=s.text||''
+ $('sceneView').replaceChildren();if(sceneFiles.includes('scene-'+(i+1)+'.png')){let im=el('img');im.id='scenePreview';im.alt='Ảnh render của cảnh '+(i+1);im.src='/scene-'+(i+1)+'.png?v='+version;$('sceneView').append(im)}
+ for(let id of ['primary','cam','extra','cfg','design'])$(id).replaceChildren()
+ for(let [id,entries] of Object.entries({
+ primary:[['set','Bối cảnh',Object.fromEntries(db.sets.map(k=>[k,({roof:'Sân thượng',studio:'Phòng sách',reef:'Dưới nước',glade:'Rừng đom đóm',festival:'Hội đèn',forest:'Rừng',classroom:'Lớp học',cafe:'Quán cà phê',beach:'Bãi biển',space:'Vũ trụ',workshop:'Xưởng chế tạo'})[k]||k]))],['emotion','Cảm xúc',db.moods],['duration','Thời lượng (s)'],['transition','Chuyển vào',db.cuts],['moon','Mặt trăng','bool'],['fish','Cá Nóc','bool']],
+ cam:[['silent','Không thoại','bool',false],['ambience','Âm thanh nền',['none','night','wind','surf'],'none'],['framing','Cỡ cảnh',['classic','wide','two','medium','close','follow','reaction','insert'],'classic'],['lighting','Ánh sáng',['base','dusk','gold','moon','lantern'],'base'],['aperture','Khẩu độ (0 tắt)',null,0],['pose','Tư thế',['auto',...db.poses],'auto'],['action','Hành động',db.actions,'emotion'],['action_speed','Tốc độ động tác',null,1],['to_x','Vị trí đích',null,s.x??0],['continuous','Nối tiếp cảnh trước','bool',false],['intensity','Cường độ 0–2',null,film.intensity??.82],['camera','Máy quay',db.cameras],['easing','Gia tốc',['smooth','linear','in','out','back']],['move','Chuyển động 0–2'],['zoom','Thu phóng 0.65–1.55'],['orbit','Xoay ngang ±32°'],['pitch','Góc cao ±22°'],['roll','Nghiêng ±25°'],['shake','Rung 0–1'],['x','Vị trí ngang ±0.65'],['actor','Nhân vật',['main',...Object.keys(film.actors||{})]]],
+ extra:[['light','Sáng 0.15–2.5'],['warmth','Ấm / lạnh ±1'],['fade','Thời gian chuyển (s)'],['lead','Trễ chữ ±0.4s'],['cue','Tiếng động',db.cues],['cue_time','Mốc tiếng 0–1',null,.15]]}))
+ for(let [k,n,opt,def] of entries)row(id,s,k,n,opt,def??db.defaults[k])
+ for(let args of [['format','Tỉ lệ',['9:16','16:9','1:1'],'9:16'],['fps','FPS',[12,15,24,25,30],15],['bpm','Nhịp BPM',null,120,1],['intensity','Cường độ chung',null,.82],['beat','Căn nhịp','bool',true],['captions','Phụ đề','bool',true],['speaker_labels','Tên người nói','bool',false]])row('cfg',film,...args)
+ paintCast();paintProps();$('mediaStatus').textContent=['music','voice','words','phonemes'].filter(k=>film[k]).map(k=>k+': '+film[k]).join(' · ');
+ for(let args of [['palette','Bảng màu',Object.keys(db.palettes),'berry'],['shape','Dáng mặt',db.shapes,'round'],['hair','Kiểu tóc',db.hair,'wave'],['size','Kích thước',null,1],['music_level','Nhạc nền',null,.6],['sfx_level','Hiệu ứng',null,.75],['voice_level','Giọng đọc',null,1]])row('design',film,...args)
+}
+$('title').oninput=e=>{film.title=e.target.value;checkpoint()};$('line').oninput=e=>{film.shots[i].text=e.target.value;list()}
+$('write').onclick=()=>$('dialog').showModal();$('cancel').onclick=()=>$('dialog').close()
+$('direct').onclick=async()=>{if(!$('story').value.trim())return;try{let mode=$('directorMode').value;film=await api(mode==='ai'?'/ai':'/direct',mode==='ai'?{topic:$('story').value,providers:$('providerOrder').value.split(',').map(x=>x.trim()).filter(Boolean)}:{text:$('story').value,mode,records});i=0;pid=null;sceneFiles=[];paint();resetHistory();$('dialog').close()}catch(e){msg(e.message)}}
+$('add').onclick=()=>{film.shots.splice(++i,0,{text:'',emotion:'calm'});paint();$('line').focus()}
+$('dupe').onclick=()=>{let a=JSON.parse(JSON.stringify(film.shots[i]));film.shots.splice(++i,0,a);paint()}
+$('del').onclick=()=>{if(film.shots.length===1)return;film.shots.splice(i,1);i=Math.min(i,film.shots.length-1);paint()}
+for(let [id,d] of [['up',-1],['down',1]])$(id).onclick=()=>{let j=i+d,a=film.shots;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];i=j;paint()}
+$('save').onclick=()=>{let a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(film,null,2)],{type:'application/json'}));a.download='film.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let v=JSON.parse(await e.target.files[0].text());if(!v.shots?.length)throw Error('Thiếu cảnh');film=v;i=0;pid=null;sceneFiles=[];resetHistory();paint()}catch(err){msg(err.message)}e.target.value=''}
+async function poll(){clearTimeout(pollTimer);let st=await api('/state');msg(st.message);$('render').disabled=$('preview').disabled=$('seriesOpen').disabled=st.busy;$('seriesStop').hidden=!st.queue
+if(st.busy){pollTimer=setTimeout(poll,1000);return}
+if(st.version!==version){version=st.version;sceneFiles=st.scenes||[];paint();$('links').replaceChildren();$('output').replaceChildren()
+ for(let k of (st.files||[])){let a=el('a');a.href='/'+k;a.textContent=k;a.download=k;$('links').append(a)}
+ if(st.files?.includes('video.mp4')||st.files?.includes('storyboard.jpg')){let v=st.files.includes('video.mp4'),p=el(v?'video':'img');p.src=(v?'/video.mp4':'/storyboard.jpg')+'?v='+version;p.controls=true;$('output').append(p)}}}
+for(let task of ['preview','render'])$(task).onclick=async()=>{try{await api('/run',{film,task,quality:$('quality').value,id:pid});poll()}catch(e){msg(e.message)}}
+let seriesIds=[];
+$('seriesOpen').onclick=async()=>{try{let r=await api('/projects',{});seriesIds=[];$('seriesProjects').replaceChildren();for(let p of r.projects){let l=el('label'),cb=el('input');l.className='bool';cb.type='checkbox';l.append(cb,document.createTextNode(p.title));cb.onchange=()=>{seriesIds=cb.checked?[...seriesIds,p.id]:seriesIds.filter(x=>x!==p.id)};$('seriesProjects').append(l)}$('seriesDialog').showModal()}catch(e){msg(e.message)}}
+$('split').onclick=async()=>{let b=$('split'),out=$('splitReport');b.disabled=true
+ try{let res=await api('/split',{text:$('manuscript').value,title:$('seriesTitle').value,limit:$('lengthLimit').value,records,topic:$('asTopic').checked,providers:$('providerOrder').value.split(',').map(x=>x.trim()).filter(Boolean)})
+ records=res.records;seriesIds=res.ids;await refreshProjects();$('seriesProjects').replaceChildren()
+ res.checks.forEach((m,j)=>{let label=el('label'),cb=el('input');cb.type='checkbox';cb.checked=true;label.className='bool';label.append(cb,document.createTextNode(m.title+' · '+m.characters.join(', ')));cb.onchange=()=>{seriesIds=res.ids.filter((id,k)=>$('seriesProjects').querySelectorAll('input')[k].checked)};$('seriesProjects').append(label)})
+ out.textContent='Đã lưu '+seriesIds.length+' tập, '+Object.keys(records).length+' vai. '+res.checks.map(m=>[...m.repairs,...m.warnings].map(x=>m.title+' / cảnh '+x.join(' • ')).join(' ')).join(' ')
+ }catch(e){out.textContent=e.message}finally{b.disabled=false}}
+$('seriesClose').onclick=()=>$('seriesDialog').close()
+$('seriesRun').onclick=async()=>{try{await api('/series',{title:$('seriesTitle').value,ids:seriesIds,quality:$('quality').value});$('seriesDialog').close();poll()}catch(e){msg(e.message)}}
+$('seriesStop').onclick=async()=>{try{await api('/cancel-series',{});msg('Sẽ dừng khi tập hiện tại hoàn thành')}catch(e){msg(e.message)}}
+async function refreshProjects(){let res=await api('/projects',{});$('projectPicker').replaceChildren(new Option('Dự án đã lưu',''));for(let p of res.projects)$('projectPicker').append(new Option(p.title,p.id));$('projectPicker').value=pid||''}
+async function saveProject(){let r=await api('/save',{film,id:pid});pid=r.id;changed=false;$('saveState').textContent='Đã lưu';await refreshProjects()}
+$('storeProject').onclick=async()=>{try{await saveProject()}catch(e){msg(e.message)}}
+$('projectPicker').onchange=async e=>{if(!e.target.value)return;if(changed&&!confirm('Bỏ các thay đổi chưa lưu?')){e.target.value=pid||'';return}try{pid=e.target.value;film=(await api('/open',{id:pid})).film;i=0;sceneFiles=[];resetHistory();paint()}catch(e){msg(e.message)}}
+$('newProject').onclick=()=>{if(changed&&!confirm('Bỏ các thay đổi chưa lưu?'))return;pid=null;film={title:'Phim mới',shots:[{text:'',emotion:'calm'}]};i=0;sceneFiles=[];resetHistory();paint();$('projectPicker').value=''}
+$('undo').onclick=()=>restore(history,future);$('redo').onclick=()=>restore(future,history)
+for(let [key,label] of [['music','Nhạc nền'],['voice','Giọng đọc'],['words','Mốc từ JSON'],['phonemes','Khẩu hình JSON']]){let b=el('button');b.textContent='Nhập '+label;b.onclick=async()=>{try{if(!pid)await saveProject();mediaKind=key;$('mediaFile').accept=['words','phonemes'].includes(key)?'.json':'audio/*';$('mediaFile').click()}catch(e){msg(e.message)}};$('mediaButtons').append(b);let clear=el('button');clear.textContent='Gỡ '+label;clear.onclick=()=>{if(key==='music')film.music='';else delete film[key];checkpoint();$('mediaStatus').textContent='Đã gỡ '+label};$('mediaButtons').append(clear)}
+$('mediaFile').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>28*1024*1024)throw Error('File vượt 28 MB');let data=await new Promise((ok,fail)=>{let r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=fail;r.readAsDataURL(f)});let v=await api('/media',{id:pid,kind:mediaKind,name:f.name,data});film[mediaKind]=v.path;checkpoint();await saveProject();$('mediaStatus').textContent='Đã nhập '+f.name}catch(err){msg(err.message)}e.target.value=''}
+window.addEventListener('beforeunload',e=>{if(changed){e.preventDefault();e.returnValue=''}})
+$('providerAdd').onclick=async()=>{try{let name=$('providerName').value;await api('/provider',{name,raw:$('providerRaw').value});$('providerRaw').value='';$('providerOrder').value=name;msg('Đã lưu '+name)}catch(e){msg(e.message)}}
+$('probe').onclick=async()=>{try{await api('/provider',{probe:$('providerName').value});msg('Kết nối được')}catch(e){msg(e.message)}}
+$('refFile').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;let mode=$('refMode').value;if(mode==='character'&&film.identities?.main)throw Error('Hãy đổi màu trong hồ sơ đã khóa');let data=await new Promise((ok,fail)=>{let r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=fail;r.readAsDataURL(f)});let v=await api('/reference',{name:f.name,data,film,mode});if(v.text){$('story').value=v.text;$('dialog').showModal()}else{film=v.film;paint()}}catch(err){msg(err.message)}e.target.value=''}
+api('/init').then(async x=>{db=x;film=x.demo;resetHistory();paint();await refreshProjects();poll()}).catch(e=>msg(e.message))
+</script></html>

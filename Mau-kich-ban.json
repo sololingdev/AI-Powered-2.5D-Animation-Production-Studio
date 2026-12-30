@@ -1,0 +1,159 @@
+{
+  "phim": "Chiếc bánh chưng thứ năm • Trích cảnh 13",
+  "nhân_vật": [
+    {
+      "tên": "Mây",
+      "nhận_diện": "Áo đỏ, tóc đen, kẹp sao vàng",
+      "giọng": "may",
+      "look": {
+        "colors": [
+          "#c72f24",
+          "#302336",
+          "#ffdc61",
+          "#ffc99a",
+          "#281c32"
+        ],
+        "size": 0.82
+      }
+    },
+    {
+      "tên": "Bà ngoại",
+      "nhận_diện": "Tóc bạc búi thấp, áo nâu",
+      "giọng": "ba",
+      "look": {
+        "hair": "bun",
+        "colors": [
+          "#8d4835",
+          "#372035",
+          "#f4b466",
+          "#ffcc97",
+          "#b2a6a1"
+        ]
+      }
+    }
+  ],
+  "cảnh": [
+    {
+      "nơi": "Sân hội, chiều 28 tháng Chạp",
+      "bối_cảnh": "festival",
+      "sáng": "gold",
+      "mục_tiêu": "Mây nhận ra người chụp ảnh không có trong ảnh. Giữ Mây bên trái, bà bên phải.",
+      "cú_máy": [
+        {
+          "giây": 3.5,
+          "cỡ": "two",
+          "máy": "still",
+          "khoảnh_khắc": "Bà dừng tay. Mây nhìn khoảng trống bên mép ảnh.",
+          "âm_thanh": "Tiếng sân hội lùi xa",
+          "hình": [
+            {
+              "vai": "Mây",
+              "x": -0.8,
+              "nhìn": 1,
+              "tâm_trạng": "neutral",
+              "động_tác": "idle"
+            },
+            {
+              "vai": "Bà ngoại",
+              "x": 0.8,
+              "nhìn": -1,
+              "tâm_trạng": "calm",
+              "động_tác": "idle"
+            }
+          ],
+          "lời": {
+            "vai": "Dẫn",
+            "câu": "Năm nào cũng có ảnh gia đình Mây."
+          }
+        },
+        {
+          "giây": 6.8,
+          "cỡ": "close",
+          "máy": "push",
+          "khoảnh_khắc": "Mây tìm một lần nữa rồi quay sang bà.",
+          "âm_thanh": "Nhạc hạ dưới giọng Mây",
+          "hình": [
+            {
+              "vai": "Mây",
+              "x": -1.53,
+              "nhìn": 1,
+              "tâm_trạng": "neutral",
+              "động_tác": "idle",
+              "nhịp": [
+                {
+                  "at": 0,
+                  "emotion": "neutral"
+                },
+                {
+                  "at": 0.62,
+                  "emotion": "shy"
+                }
+              ]
+            },
+            {
+              "vai": "Bà ngoại",
+              "x": 1.53,
+              "nhìn": -1,
+              "tâm_trạng": "calm",
+              "động_tác": "idle"
+            }
+          ],
+          "lời": {
+            "vai": "Mây",
+            "câu": "Bà ơi… sao năm nào bác Tư cũng chụp ảnh cho mọi người, mà chẳng thấy bác trong ảnh vậy?"
+          }
+        },
+        {
+          "giây": 1.2,
+          "cỡ": "reaction",
+          "máy": "still",
+          "khoảnh_khắc": "Bà nhìn theo Mây, chưa trả lời.",
+          "âm_thanh": "Giữ một khoảng im",
+          "hình": [
+            {
+              "vai": "Mây",
+              "x": -1.53,
+              "nhìn": 1,
+              "tâm_trạng": "shy",
+              "động_tác": "idle"
+            },
+            {
+              "vai": "Bà ngoại",
+              "x": 1.53,
+              "nhìn": -1,
+              "tâm_trạng": "calm",
+              "động_tác": "idle"
+            }
+          ]
+        },
+        {
+          "giây": 4.1,
+          "cỡ": "two",
+          "máy": "pull",
+          "khoảnh_khắc": "Bà đáp khẽ. Mây nhìn xuống khuôn.",
+          "âm_thanh": "Lá chạm mặt bàn",
+          "hình": [
+            {
+              "vai": "Bà ngoại",
+              "x": 0.8,
+              "nhìn": -1,
+              "tâm_trạng": "calm",
+              "động_tác": "idle"
+            },
+            {
+              "vai": "Mây",
+              "x": -0.8,
+              "nhìn": 1,
+              "tâm_trạng": "focus",
+              "động_tác": "idle"
+            }
+          ],
+          "lời": {
+            "vai": "Bà ngoại",
+            "câu": "Vì bác ấy lúc nào cũng đứng phía sau máy ảnh mà con."
+          }
+        }
+      ]
+    }
+  ]
+}

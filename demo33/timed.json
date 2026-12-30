@@ -1,0 +1,66 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.5,
+    "id": 0,
+    "speaker": "dan",
+    "text": "Năm nào cũng có ảnh gia đình Mây.",
+    "location": "Sân hội, chiều 28 tháng Chạp",
+    "intent": "Mây nhận ra người chụp ảnh không có trong ảnh. Giữ Mây bên trái, bà bên phải.",
+    "beat": "Bà dừng tay. Mây nhìn khoảng trống bên mép ảnh.",
+    "sound": "Tiếng sân hội lùi xa",
+    "frame": "two",
+    "cast": [
+      "mây",
+      "bà ngoại"
+    ]
+  },
+  {
+    "start": 3.5,
+    "end": 10.291666666666666,
+    "id": 1,
+    "speaker": "may",
+    "text": "Bà ơi… sao năm nào bác Tư cũng chụp ảnh cho mọi người, mà chẳng thấy bác trong ảnh vậy?",
+    "location": "Sân hội, chiều 28 tháng Chạp",
+    "intent": "Mây nhận ra người chụp ảnh không có trong ảnh. Giữ Mây bên trái, bà bên phải.",
+    "beat": "Mây tìm một lần nữa rồi quay sang bà.",
+    "sound": "Nhạc hạ dưới giọng Mây",
+    "frame": "close",
+    "cast": [
+      "mây",
+      "bà ngoại"
+    ]
+  },
+  {
+    "start": 10.291666666666666,
+    "end": 11.5,
+    "id": 2,
+    "speaker": null,
+    "text": "",
+    "location": "Sân hội, chiều 28 tháng Chạp",
+    "intent": "Mây nhận ra người chụp ảnh không có trong ảnh. Giữ Mây bên trái, bà bên phải.",
+    "beat": "Bà nhìn theo Mây, chưa trả lời.",
+    "sound": "Giữ một khoảng im",
+    "frame": "reaction",
+    "cast": [
+      "mây",
+      "bà ngoại"
+    ]
+  },
+  {
+    "start": 11.5,
+    "end": 15.583333333333334,
+    "id": 3,
+    "speaker": "ba",
+    "text": "Vì bác ấy lúc nào cũng đứng phía sau máy ảnh mà con.",
+    "location": "Sân hội, chiều 28 tháng Chạp",
+    "intent": "Mây nhận ra người chụp ảnh không có trong ảnh. Giữ Mây bên trái, bà bên phải.",
+    "beat": "Bà đáp khẽ. Mây nhìn xuống khuôn.",
+    "sound": "Lá chạm mặt bàn",
+    "frame": "two",
+    "cast": [
+      "bà ngoại",
+      "mây"
+    ]
+  }
+]

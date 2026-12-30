@@ -1,0 +1,47 @@
+test_ai_response_mock (test_studio.StudioTest.test_ai_response_mock) ... ok
+test_beat (test_studio.StudioTest.test_beat) ... ok
+test_cache_identity (test_studio.StudioTest.test_cache_identity) ... ok
+test_catalog (test_studio.StudioTest.test_catalog) ... ok
+test_demo (test_studio.StudioTest.test_demo) ... ok
+test_duck (test_studio.StudioTest.test_duck) ... ok
+test_editor_backend (test_studio.StudioTest.test_editor_backend) ... ok
+test_invalid (test_studio.StudioTest.test_invalid) ... ok
+test_legacy (test_studio.StudioTest.test_legacy) ... ok
+test_plaintext (test_studio.StudioTest.test_plaintext) ... ok
+test_transition (test_studio.StudioTest.test_transition) ... ok
+test_voice_mappings (test_studio.StudioTest.test_voice_mappings) ... ok
+test_lock_released (test_v11.StabilityTests.test_lock_released) ... ok
+test_project_save_load_and_replace (test_v11.StabilityTests.test_project_save_load_and_replace) ... ok
+test_project_traversal (test_v11.StabilityTests.test_project_traversal) ... ok
+test_sandbox_media (test_v12.EditorTests.test_sandbox_media) ... ok
+test_ensemble (test_v13.EnsembleTests.test_ensemble) ... ok
+test_no_duplicate (test_v13.EnsembleTests.test_no_duplicate) ... ok
+test_speaker_present (test_v13.EnsembleTests.test_speaker_present) ... ok
+test_bad_prop (test_v14.WorldTests.test_bad_prop) ... ok
+test_direct_world (test_v14.WorldTests.test_direct_world) ... ok
+test_world_catalog (test_v14.WorldTests.test_world_catalog) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.802s
+
+OK
+127.0.0.1 - - [29/Dec/2026 08:45:55] "GET /init HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:45:55] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:45:55] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:45:55] "POST /projects HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 08:45:55] "POST /save HTTP/1.1" 403 -
+JS actual editor script / mock DOM: PASS
+Real HTTP server + JS logic simulation: PASS (not full browser)
+Blender scene state: PASS
+Blender 4.3.2
+Read blend: "/workspace/scratch/d0cafb9a6749/May25/build/ee6b8db67727a0/film.blend"
+
+Blender quit
+/workspace/scratch/d0cafb9a6749/May25/build/ee6b8db67727a0
+Vẽ nhân vật, trộn âm thanh và dựng rig…
+Render 6 khung hình…
+/workspace/scratch/d0cafb9a6749/May25/build/ee6b8db67727a0/storyboard.jpg
+Render 23 khung hình…
+Đang ghép video và kiểm tra luồng âm thanh…
+/workspace/scratch/d0cafb9a6749/May25/build/ee6b8db67727a0/video.mp4
+{"version": "v1.4", "status": "PASS", "elapsed_seconds": 14.43, "frames": 29, "shots": 6, "resolution": [512, 288], "video": {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "codec_type": "video", "width": 512, "height": 288, "r_frame_rate": "12/1", "duration": "2.416667", "nb_frames": "29"}, {"codec_name": "aac", "codec_type": "audio", "r_frame_rate": "0/0", "duration": "2.416000", "nb_frames": "115"}]}, "cache": "ee6b8db67727a0", "scope": "Linux Blender 4.3.2, FFmpeg; draft smoke + cumulative unittest"}

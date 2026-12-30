@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.blend
+*.blend1
+*.mp3
+*.wav
+*.mp4
+chars/
+tex/
+frames*/
+renders/
+build/

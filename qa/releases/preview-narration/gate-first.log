@@ -1,0 +1,136 @@
+test_beats (test_3.Acting.test_beats) ... ok
+test_negation (test_3.Acting.test_negation) ... ok
+test_reaction (test_3.Acting.test_reaction) ... ok
+test_http (test_3.Bridge.test_http) ... 127.0.0.1 - - [29/Dec/2026 15:28:07] "POST / HTTP/1.1" 200 -
+ok
+test_import (test_3.Bridge.test_import) ... ok
+test_stdio (test_3.Bridge.test_stdio) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+ok
+test_aspect (test_3.Cameras.test_aspect) ... ok
+test_reaction (test_3.Cameras.test_reaction) ... ok
+test_hands (test_3.Choreography.test_hands) ... ok
+test_sequence (test_3.Choreography.test_sequence) ... ok
+test_solver (test_3.Choreography.test_solver) ... ok
+test_catalog_design (test_3.Design.test_catalog_design) ... ok
+test_costume_changes (test_3.Design.test_costume_changes) ... ok
+test_old_registry (test_3.Design.test_old_registry) ... ok
+test_missing_voice (test_3.Dialogue.test_missing_voice) ... ok
+test_timed_duo (test_3.Dialogue.test_timed_duo) ... ok
+test_wrong_voice (test_3.Dialogue.test_wrong_voice) ... FAIL
+test_alias_lock (test_3.Identity.test_alias_lock) ... ok
+test_collision (test_3.Identity.test_collision) ... ok
+test_cross_episode (test_3.Identity.test_cross_episode) ... ok
+test_permutations (test_3.Identity.test_permutations) ... ok
+test_extract (test_3.Reference.test_extract) ... ok
+test_video (test_3.Reference.test_video) ... ok
+test_evening (test_3.Worlds.test_evening) ... ok
+test_prop_bounds (test_3.Worlds.test_prop_bounds) ... ok
+test_cannot_replace (test_holdout32.Holdout.test_cannot_replace) ... ok
+test_reject_known (test_holdout32.Holdout.test_reject_known) ... ok
+test_scope (test_holdout32.Holdout.test_scope) ... ok
+test_alias_and_actor (test_narration.Narration.test_alias_and_actor) ... ok
+test_booth_copy_and_failure (test_narration.Narration.test_booth_copy_and_failure) ... ok
+test_caption (test_narration.Narration.test_caption) ... ok
+test_clip_and_lips (test_narration.Narration.test_clip_and_lips) ... ok
+test_dialogue_and_narrator (test_narration.Narration.test_dialogue_and_narrator) ... ok
+test_frozen_cast (test_narration.Narration.test_frozen_cast) ... ok
+test_missing_or_wrong (test_narration.Narration.test_missing_or_wrong) ... ok
+test_no_implicit_remote (test_narration.Narration.test_no_implicit_remote) ... ok
+test_reserved (test_narration.Narration.test_reserved) ... ok
+test_split (test_narration.Narration.test_split) ... ok
+test_voice_drift (test_narration.Narration.test_voice_drift) ... ok
+test_30_episodes (test_series.Story.test_30_episodes) ... ok
+test_adaptive (test_series.Story.test_adaptive) ... ok
+test_bad_flight (test_series.Story.test_bad_flight) ... ok
+test_bravery (test_series.Story.test_bravery) ... ok
+test_credits (test_series.Story.test_credits) ... ok
+test_long_auto (test_series.Story.test_long_auto) ... ok
+test_no_injected_attributes (test_series.Story.test_no_injected_attributes) ... ok
+test_no_swap (test_series.Story.test_no_swap) ... ok
+test_pin (test_series.Story.test_pin) ... ok
+test_provider (test_series.Story.test_provider) ... ok
+test_tts_transport (test_series.Story.test_tts_transport) ... 127.0.0.1 - - [29/Dec/2026 15:28:28] "POST /speech HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 15:28:28] "POST /speech HTTP/1.1" 200 -
+ok
+test_unknown (test_series.Story.test_unknown) ... ok
+test_variants_do_not_drift (test_series.Story.test_variants_do_not_drift) ... ok
+test_vietnamese_cues (test_series.Story.test_vietnamese_cues) ... ok
+test_ai_response_mock (test_studio.StudioTest.test_ai_response_mock) ... ok
+test_beat (test_studio.StudioTest.test_beat) ... ok
+test_cache_identity (test_studio.StudioTest.test_cache_identity) ... ok
+test_catalog (test_studio.StudioTest.test_catalog) ... ok
+test_demo (test_studio.StudioTest.test_demo) ... ok
+test_duck (test_studio.StudioTest.test_duck) ... ok
+test_editor_backend (test_studio.StudioTest.test_editor_backend) ... ok
+test_invalid (test_studio.StudioTest.test_invalid) ... ok
+test_legacy (test_studio.StudioTest.test_legacy) ... ok
+test_plaintext (test_studio.StudioTest.test_plaintext) ... ok
+test_transition (test_studio.StudioTest.test_transition) ... ok
+test_voice_mappings (test_studio.StudioTest.test_voice_mappings) ... ok
+test_lock_released (test_v11.StabilityTests.test_lock_released) ... ok
+test_project_save_load_and_replace (test_v11.StabilityTests.test_project_save_load_and_replace) ... ok
+test_project_traversal (test_v11.StabilityTests.test_project_traversal) ... ok
+test_sandbox_media (test_v12.EditorTests.test_sandbox_media) ... ok
+test_ensemble (test_v13.EnsembleTests.test_ensemble) ... ok
+test_no_duplicate (test_v13.EnsembleTests.test_no_duplicate) ... ok
+test_speaker_present (test_v13.EnsembleTests.test_speaker_present) ... ok
+test_bad_prop (test_v14.WorldTests.test_bad_prop) ... ok
+test_direct_world (test_v14.WorldTests.test_direct_world) ... ok
+test_world_catalog (test_v14.WorldTests.test_world_catalog) ... ok
+test_distinct_motion (test_v15.MotionTests.test_distinct_motion) ... ok
+test_invalid_action (test_v15.MotionTests.test_invalid_action) ... ok
+test_jump (test_v15.MotionTests.test_jump) ... ok
+test_positions_and_continuity (test_v15.MotionTests.test_positions_and_continuity) ... ok
+test_bad_heading (test_v16.DirectorTests.test_bad_heading) ... ok
+test_context_and_roles (test_v16.DirectorTests.test_context_and_roles) ... ok
+test_no_text (test_v16.DirectorTests.test_no_text) ... ok
+test_cancel_and_validation (test_v20.ProductionTests.test_cancel_and_validation) ... ok
+test_media_receipt_detects_corruption (test_v20.ProductionTests.test_media_receipt_detects_corruption) ... ok
+test_resume_and_repair (test_v20.ProductionTests.test_resume_and_repair) ... ok
+test_20_conflicts (test_v31.Ledger.test_20_conflicts) ... ok
+test_30_episodes_24_orders (test_v31.Ledger.test_30_episodes_24_orders) ... ok
+test_40_preflight (test_v31.Ledger.test_40_preflight) ... ok
+test_cli_stdio (test_v31.Ledger.test_cli_stdio) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+ok
+test_history (test_v31.Ledger.test_history) ... ok
+test_old (test_v31.Ledger.test_old) ... ok
+test_relock (test_v31.Ledger.test_relock) ... ok
+test_strip (test_v31.Ledger.test_strip) ... ok
+test_album (test_v32.PortraitTest.test_album) ... ok
+test_approval (test_v32.PortraitTest.test_approval) ... ok
+test_custom (test_v32.PortraitTest.test_custom) ... ok
+test_demo_lock (test_v32.PortraitTest.test_demo_lock) ... ok
+test_export (test_v32.PortraitTest.test_export) ... ok
+test_head_only (test_v32.PortraitTest.test_head_only) ... ok
+test_mask_and_joints (test_v32.PortraitTest.test_mask_and_joints) ... ok
+test_mask_iou (test_v32.PortraitTest.test_mask_iou) ... ok
+test_multi_crop (test_v32.PortraitTest.test_multi_crop) ... ok
+test_scoring_boundaries (test_v32.Scoring.test_scoring_boundaries) ... ok
+
+======================================================================
+FAIL: test_wrong_voice (test_3.Dialogue.test_wrong_voice)
+----------------------------------------------------------------------
+ValueError: Sai bản thu cảnh 1
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "May25/tests/test_3.py", line 141, in test_wrong_voice
+    with self.assertRaisesRegex(ValueError,'Sai giọng'):compile_track(screenplay('Linh: A'),Path('.'),{'1':dict(voice='main')})
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Sai giọng" does not match "Sai bản thu cảnh 1"
+
+----------------------------------------------------------------------
+Ran 103 tests in 68.928s
+
+FAILED (failures=1)
+Traceback (most recent call last):
+  File "May25/qa/gate.py", line 13, in <module>
+    subprocess.run([sys.executable,'-m','unittest','discover','-s','tests','-v'],cwd=ROOT,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '-m', 'unittest', 'discover', '-s', 'tests', '-v']' returned non-zero exit status 1.

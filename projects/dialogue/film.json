@@ -1,0 +1,94 @@
+{
+  "title": "Xin chào!",
+  "format": "16:9",
+  "actors": {
+    "Role2": {
+      "palette": "mint",
+      "hair": "bun",
+      "shape": "square",
+      "size": 0.9
+    }
+  },
+  "shots": [
+    {
+      "text": "Xin chào!",
+      "set": "workshop",
+      "actor": "main",
+      "speaker": "main",
+      "emotion": "play",
+      "action": "wave",
+      "x": 0,
+      "camera": "push",
+      "duration": 1.2,
+      "transition": "cut"
+    },
+    {
+      "text": "Robot này đáng yêu!",
+      "set": "workshop",
+      "actor": "Role2",
+      "speaker": "Role2",
+      "emotion": "love",
+      "action": "nod",
+      "x": 0.65,
+      "camera": "push",
+      "duration": 1.7,
+      "transition": "cut",
+      "companions": [
+        {
+          "actor": "main",
+          "emotion": "curious",
+          "pose": "think",
+          "x": -0.65
+        }
+      ],
+      "props": [
+        {
+          "kind": "robot",
+          "x": 1.35,
+          "y": -0.3,
+          "scale": 1.3
+        }
+      ]
+    },
+    {
+      "text": "Tớ có một món quà!",
+      "set": "workshop",
+      "actor": "main",
+      "speaker": "main",
+      "emotion": "joy",
+      "action": "reach",
+      "x": -0.65,
+      "camera": "pull",
+      "duration": 2.0,
+      "transition": "cut",
+      "companions": [
+        {
+          "actor": "Role2",
+          "emotion": "curious",
+          "pose": "think",
+          "x": 0.65
+        }
+      ],
+      "props": [
+        {
+          "kind": "gift",
+          "x": 1.35,
+          "y": -0.3,
+          "scale": 1.3
+        }
+      ]
+    },
+    {
+      "text": "Tuyệt quá!",
+      "set": "forest",
+      "actor": "Role2",
+      "speaker": "Role2",
+      "emotion": "joy",
+      "action": "jump",
+      "x": 0,
+      "camera": "pull",
+      "duration": 1.2,
+      "transition": "dissolve"
+    }
+  ]
+}

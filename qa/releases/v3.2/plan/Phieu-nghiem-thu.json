@@ -1,0 +1,402 @@
+[
+  {
+    "version": "v3.1",
+    "requires": "v3.0",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.1-01",
+        "expected": "Tạo 4 vai, 3 bộ đồ mỗi vai, 30 tập đảo thứ tự. Ghim và mở lại đủ 30 tập, không có hoán đổi ID hoặc giọng. Thử cả 24 hoán vị.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.1-02",
+        "expected": "Thử 20 tình huống trùng tên, trùng ảnh, ảnh nhiều người và xung đột bí danh. Mọi trường hợp mơ hồ đều chờ chọn vai, không tự hợp nhất.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.1-03",
+        "expected": "Đưa vào 40 lỗi có chủ đích, gồm xóa khóa và tráo ảnh dưới cùng tên. Chặn 40/40 trước render. Đọc mẫu v1–v3, không thay đổi tệp gốc.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.2",
+    "requires": "v3.1",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.2-01",
+        "expected": "Với 20 ca khó gồm ảnh thiếu chân, ngược sáng, bị che hoặc nhiều chủ thể, cả 20 phải hiện cảnh báo hoặc yêu cầu bổ sung đúng vùng. Không tự khóa hồ sơ.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.2-02",
+        "expected": "Dùng 20 nhân vật kiểm thử riêng, 3 ảnh mỗi vai có mặt nạ chuẩn. IoU trung vị ≥ 0,90 và phân vị 10 ≥ 0,80. Báo riêng nhóm ảnh thật và tranh minh họa. Không loại ca thất bại.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.2-03",
+        "expected": "Mỗi vai có 3 người chấm độc lập ghép bản nháp với 1 trong 5 ảnh cùng phong cách. Đúng ít nhất 54/60 lượt trước sửa. Báo riêng kết quả sau sửa, thời gian chỉnh và từng thuộc tính sai.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.3",
+    "requires": "v3.2",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.3-01",
+        "expected": "12 vai × 6 góc × 4 biểu cảm cho 288 ảnh. Đúng 100% quy tắc phụ kiện bất đối xứng trong góc thấy được. Góc không đủ căn cứ yêu cầu duyệt.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.3-02",
+        "expected": "Mỗi bộ xương thực hiện 6 động tác phù hợp. Mở lại Blender, kiểm tra thiếu lớp, khớp vượt giới hạn và vật liệu sai. Không chấp nhận lỗi nghiêm trọng.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.3-03",
+        "expected": "Render 30 đoạn ngắn chia 10 tập với 4 vai, 3 kiểu ánh sáng và thay đồ. Chấm mù đúng ≥ 95% trong 120 lượt, 0 lần đổi vai thật. Chặn toàn bộ 20 ca tráo tài nguyên cài sẵn.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.4",
+    "requires": "v3.3",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.4-01",
+        "expected": "12 video có 3 mức che khuất. So với mốc gán tay, sai số trung vị ≤ 5% chiều dài thân ở khớp nhìn thấy. 100% khoảng mất dấu dài hơn 0,3 giây phải đánh dấu để xem lại.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.4-02",
+        "expected": "Trên 20 chu kỳ đi/chạy, phân vị 95 độ trượt chân lúc trụ ≤ 2% chiều cao nhân vật. Không xuyên sàn quá 1% chiều cao ở bất kỳ khung nào.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.4-03",
+        "expected": "20 lần trao đèn hoặc nhận sao, không có vật trùng hay biến mất. Khoảng cách tay tới điểm bám ở phân vị 95 ≤ 3% chiều cao trong pha nắm.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.5",
+    "requires": "v3.4",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.5-01",
+        "expected": "Bộ giữ kín 480 lượt thoại đã duyệt, tối thiểu 10 lượt mỗi nhãn chính, chia theo truyện. Macro-F1 ≥ 0,80. Báo điểm từng nhãn, ca bỏ qua và bảng nhầm lẫn.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.5-02",
+        "expected": "60 cặp câu cùng chữ khác ngữ cảnh, đúng cả hai vế ≥ 48 cặp. Tôn trọng 100% chỉ dẫn thủ công hợp lệ. Câu thiếu căn cứ phải nêu lý do cần xem lại.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.5-03",
+        "expected": "24 đoạn so sánh mù với v3.0, 3 người chấm mỗi đoạn. ≥ 51/72 lượt thích bản mới hơn, hòa vẫn tính vào mẫu. Điểm tự nhiên trung vị ≥ 4/5.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.6",
+    "requires": "v3.5",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.6-01",
+        "expected": "4 vai, 120 câu và 20 đoạn có lời chồng. Không nhầm giọng, không mất câu. Thiếu giọng ở chế độ bắt buộc phải dừng rõ lý do trước xuất.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.6-02",
+        "expected": "Dùng ≥ 300 mốc người gán trên tối thiểu 30 câu. Sai số tuyệt đối trung vị ≤ 60 ms và phân vị 95 ≤ 120 ms. Kiểm tra môi khép, nguyên âm dài, im lặng và nói chồng.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.6-03",
+        "expected": "Xuất 10 đoạn, không cắt đỉnh, true peak ≤ −1 dBTP, chênh thời lượng âm thanh và hình ≤ 1 khung của tốc độ gốc. Thử lại trên MP4 sau mã hóa.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.7",
+    "requires": "v3.6",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.7-01",
+        "expected": "20 bản thảo gồm 5 bản quét rõ. 100% dòng thoại có liên kết về nguồn, không mất hoặc lặp câu. Tỉ lệ lỗi ký tự OCR ≤ 3% trên bản rõ, vùng không chắc được đánh dấu.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.7-02",
+        "expected": "10 tập, 100 cảnh, cài 30 lỗi nối cảnh. Phát hiện ≥ 28/30, không bỏ sót tráo vai hoặc đổi chủ đạo cụ trái kịch bản. Báo giả ≤ 5% trên 100 cảnh sạch đối chứng.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.7-03",
+        "expected": "30 cảnh × 3 tỉ lệ. Không mất chủ thể bắt buộc hoặc cắt chữ. Thử 10 lần sửa cục bộ và chứng minh 100% cảnh đã khóa, không liên quan giữ nguyên.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.8",
+    "requires": "v3.7",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.8-01",
+        "expected": "30 cấu hình hợp lệ và không hợp lệ. 100% mẫu hợp lệ ánh xạ đúng, từ chối lệnh shell, URL chứa bí mật và dữ liệu sai cấu trúc. Không ghi khóa vào log, dự án hay ZIP.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.8-02",
+        "expected": "Tạo 20 lỗi mạng hoặc phản hồi sai. Không nhân đôi tác vụ tính phí. Khi chưa biết trạng thái thì dừng đối soát. Chặn 100% công cụ chưa được bật và chi phí vượt trần cấu hình.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.8-03",
+        "expected": "Đối chiếu cùng yêu cầu từ CLI, giao diện và MCP. Có biên nhận thử thật cho từng năng lực được công bố, trên ít nhất 2 nhà cung cấp tổng cộng. Kiểm tra ngoại tuyến không phát sinh kết nối ra ngoài.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v3.9",
+    "requires": "v3.8",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v3.9-01",
+        "expected": "Từ một TXT, tự dựng 30 MP4 draft, mỗi tập ≥ 3 cảnh, 4 vai xoay thứ tự. Lần chạy lại không sửa gì phải bỏ qua 30/30 tập hợp lệ. Ghi thời gian, RAM, ổ đĩa, số lần gọi dịch vụ.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.9-02",
+        "expected": "Gây 12 sự cố gồm dừng máy, tệp hỏng, cạn dung lượng, hết hạn yêu cầu và chạy trùng. Khôi phục 12/12 sau xử lý nguyên nhân, không mất tập, không ghi đè bản tốt.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v3.9-03",
+        "expected": "Sửa một câu phụ đề, một tệp giọng và một góc máy trong ba thử nghiệm tách biệt. Chỉ chạy lại phần chịu ảnh hưởng, không render 3D khi chỉ sửa chữ. Kiểm tra một bản sao trên máy khác.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  },
+  {
+    "version": "v4.0",
+    "requires": "v3.9",
+    "status": "PLANNED",
+    "commit": null,
+    "baseline_rechecked": false,
+    "regression_passed": false,
+    "environment": {},
+    "evidence": [],
+    "criteria": [
+      {
+        "task": "v4.0-01",
+        "expected": "3 hệ điều hành × 2 trình duyệt mục tiêu × 8 thao tác chính. 48/48 thao tác đạt, không mất dự án. Ghi phiên bản thực tế, video hoặc ảnh bằng chứng và log lỗi.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v4.0-02",
+        "expected": "Loạt 10 tập, mỗi tập ≥ 60 giây, ≥ 4 vai lặp lại, ít nhất hai loại rig. 24 hoặc 30 khung gốc/giây, kiểm tra chỉ số khung nguồn, không nhân đôi 15 lên 30 để đạt chỉ tiêu. 0 lần tráo vai, sai giọng, mất câu hoặc mất tệp.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      },
+      {
+        "task": "v4.0-03",
+        "expected": "100% điều kiện bắt buộc từ v3.1–v3.9 có bằng chứng trên bản ứng viên. 0 lỗi chặn phát hành. Thử khôi phục mã và dự án từ gói cuối, kiểm tra dấu vân tay tệp và phát toàn bộ video.",
+        "status": "PLANNED",
+        "measured": null,
+        "artifacts": [],
+        "reviewer": null
+      }
+    ],
+    "blockers": [],
+    "rollback_tested": false,
+    "approved_by": null,
+    "approved_at": null
+  }
+]

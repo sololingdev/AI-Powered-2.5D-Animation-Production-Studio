@@ -1,0 +1,69 @@
+{
+  "title": "Xin chào!",
+  "format": "16:9",
+  "actors": {
+    "Role2": {
+      "palette": "mint",
+      "shape": "square",
+      "hair": "bun",
+      "size": 0.9
+    }
+  },
+  "shots": [
+    {
+      "text": "Xin chào!",
+      "set": "forest",
+      "actor": "Role2",
+      "speaker": "Role2",
+      "emotion": "play",
+      "action": "wave",
+      "x": 0,
+      "camera": "push",
+      "duration": 0.42,
+      "transition": "cut"
+    },
+    {
+      "text": "Tớ đây!",
+      "set": "forest",
+      "actor": "main",
+      "speaker": "main",
+      "emotion": "joy",
+      "action": "emotion",
+      "x": -0.65,
+      "camera": "pull",
+      "duration": 0.42,
+      "transition": "cut",
+      "companions": [
+        {
+          "actor": "Role2",
+          "emotion": "curious",
+          "pose": "think",
+          "x": 0.65
+        }
+      ]
+    }
+  ],
+  "identities": {
+    "Role2": {
+      "name": "Linh",
+      "aliases": [],
+      "voice": "Role2",
+      "traits": [],
+      "lock": "fd9fc2aced140dba8afdc55cc6ddf1c832a7794929475863cec184f3e95016a3"
+    },
+    "main": {
+      "name": "Mây",
+      "aliases": [],
+      "voice": "main",
+      "traits": [],
+      "lock": "3d5727101022cd1a3897734b2fc9fccb9da2c78d0b45d3623a5a09cb15e3b4d9"
+    }
+  },
+  "palette": "berry",
+  "shape": "round",
+  "hair": "wave",
+  "size": 1,
+  "beat": false,
+  "fps": 12,
+  "music": ""
+}

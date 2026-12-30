@@ -1,0 +1,12 @@
+{
+ "title":"Trăng trốn ở đâu?","fps":15,"bpm":120,"format":"9:16","intensity":0.9,"music_level":0.73,
+ "shots":[
+ {"text":"Ơ… trăng đâu rồi?","set":"roof","emotion":"surprise","camera":"push","zoom":1.04,"cue":"click","light":0.94},
+ {"text":"Không có trên mái nhà.","set":"roof","emotion":"sad","camera":"pan","zoom":1.105,"light":0.8,"transition":"cut","roll":-3},
+ {"text":"Trên kệ cũng chẳng có!","set":"studio","emotion":"anger","pose":"fist","camera":"snap","zoom":0.93,"shake":0.35,"light":1.08,"cue":"knock","transition":"wipe"},
+ {"text":"Khoan… dưới nước kìa!","set":"studio","emotion":"curious","camera":"tilt","roll":4,"cue":"paper","zoom":1.02,"transition":"cut"},
+ {"text":"Cá Nóc nuốt trăng à?","set":"reef","emotion":"fear","camera":"pull","fish":true,"moon":true,"x":-0.31,"transition":"iris","fade":0.36,"cue":"bubble"},
+ {"text":"À, chỉ là bóng trăng!","set":"reef","emotion":"relief","camera":"orbit","orbit":12,"x":-0.28,"fish":true,"moon":true,"cue":"bubble","light":1.02,"warmth":0.2},
+ {"text":"Trăng ra khỏi mây rồi!","set":"roof","emotion":"joy","zoom":0.9,"camera":"pull","transition":"dissolve","fade":0.35,"moon":true,"x":-0.14,"light":1.06,"cue":"tap"},
+ {"text":"Một vầng trăng, hai đứa ngắm.","set":"roof","emotion":"love","camera":"orbit","orbit":-6,"moon":true,"fish":true,"x":-0.28,"transition":"cut","zoom":0.93,"cue":"bubble","light":1.06,"warmth":0.32}
+ ]}

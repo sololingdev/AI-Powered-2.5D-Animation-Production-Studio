@@ -1,0 +1,378 @@
+{
+  "baseline": "v3.0",
+  "commit": "832457e7ed351df529cc5bc35a133994e04be025",
+  "require_prior_pass": true,
+  "stages": [
+    {
+      "version": "v3.1",
+      "requires": "v3.0",
+      "title": "Khóa danh tính trước khi nhập ảnh",
+      "area": "Nhất quán",
+      "goal": "Một nhân vật có thể thay áo, đổi góc máy hoặc già đi theo kịch bản mà không bị nhận thành vai mới.",
+      "files": [
+        "registry.py",
+        "director.py",
+        "production.py",
+        "web.py",
+        "projects.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.1-01",
+          "work": "Tách character_id bất biến, revision, appearance_variant và voice_profile. Mỗi bản sửa ghi người duyệt, lý do, hồ sơ trước và sau. Tập cũ ghim đúng phiên bản.",
+          "acceptance": "Tạo 4 vai, 3 bộ đồ mỗi vai, 30 tập đảo thứ tự. Ghim và mở lại đủ 30 tập, không có hoán đổi ID hoặc giọng. Thử cả 24 hoán vị.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.1-02",
+          "work": "Xây màn hình nhập ảnh theo từng vai, ghi mã tệp, nguồn, phạm vi sử dụng và vùng cắt. Lưu cục bộ mặc định. Phát hiện ảnh lặp, tên trùng và nhầm chữ có dấu.",
+          "acceptance": "Thử 20 tình huống trùng tên, trùng ảnh, ảnh nhiều người và xung đột bí danh. Mọi trường hợp mơ hồ đều chờ chọn vai, không tự hợp nhất.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.1-03",
+          "work": "Dùng chung hàm xác minh cho CLI, giao diện, MCP và hàng đợi. Ghim tài nguyên hình, bộ xương, giọng và phiên bản trình tạo. Chuyển dự án cũ trên bản sao, hỗ trợ quay lại.",
+          "acceptance": "Đưa vào 40 lỗi có chủ đích, gồm xóa khóa và tráo ảnh dưới cùng tên. Chặn 40/40 trước render. Đọc mẫu v1–v3, không thay đổi tệp gốc.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao lược đồ Registry, nhật ký thay đổi, bộ chuyển đổi hai chiều, trình so sánh hồ sơ và báo cáo 30 tập.",
+      "block": "Không cho sang v3.2 nếu giao diện và CLI xử lý khác nhau trên cùng hồ sơ.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.2",
+      "requires": "v3.1",
+      "title": "Tạo nhân vật 2.5D từ ảnh",
+      "area": "Ảnh tham chiếu",
+      "goal": "Nhập một ảnh chính diện hoặc bộ 3–5 ảnh để tạo bản nháp có thể sửa và duyệt trước khi dùng.",
+      "files": [
+        "reference.py",
+        "design.py",
+        "puppet.py",
+        "registry.py",
+        "editor.html"
+      ],
+      "tasks": [
+        {
+          "id": "v3.2-01",
+          "work": "Kiểm tra độ nét, góc nhìn, vùng che, số chủ thể và ánh sáng. Cho chọn chủ thể, chỉnh viền, đặt mốc mắt, tóc, miệng, vai, khuỷu và đầu gối. Đánh dấu phần ảnh không cung cấp.",
+          "acceptance": "Với 20 ca khó gồm ảnh thiếu chân, ngược sáng, bị che hoặc nhiều chủ thể, cả 20 phải hiện cảnh báo hoặc yêu cầu bổ sung đúng vùng. Không tự khóa hồ sơ.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.2-02",
+          "work": "Tách chủ thể và lớp tóc trước/sau, mặt, mắt, miệng, thân, tay, chân và phụ kiện. Ánh xạ hình dáng, màu, tỉ lệ vào thiết kế có thể chỉnh. Lưu mặt nạ và lớp tùy biến khi mẫu có sẵn không phù hợp.",
+          "acceptance": "Dùng 20 nhân vật kiểm thử riêng, 3 ảnh mỗi vai có mặt nạ chuẩn. IoU trung vị ≥ 0,90 và phân vị 10 ≥ 0,80. Báo riêng nhóm ảnh thật và tranh minh họa. Không loại ca thất bại.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.2-03",
+          "work": "Xuất bảng nhân vật gồm ảnh gốc, bản nháp, bản chỉnh và 6 biểu cảm. Đánh dấu phần suy đoán từ một góc. Cho duyệt, sửa, quay lại và ghi revision mới vào Registry.",
+          "acceptance": "Mỗi vai có 3 người chấm độc lập ghép bản nháp với 1 trong 5 ảnh cùng phong cách. Đúng ít nhất 54/60 lượt trước sửa. Báo riêng kết quả sau sửa, thời gian chỉnh và từng thuộc tính sai.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao trình tạo từ ảnh, các lớp PNG, mốc khớp, bảng đối chiếu và biên bản duyệt. Mục tiêu là nhân vật cách điệu có thể diễn.",
+      "block": "Chưa đạt nếu phần mềm chỉ đổi bảng màu hoặc dán ảnh nguyên khối. Chưa đủ dữ liệu chuẩn thì ghi BLOCKED.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.3",
+      "requires": "v3.2",
+      "title": "Giữ tạo hình ở nhiều góc và nhiều loại cơ thể",
+      "area": "Nhất quán",
+      "goal": "Cùng một vai vẫn dễ nhận ra khi quay đầu, cầm vật, thay đồ hoặc sang tập khác.",
+      "files": [
+        "design.py",
+        "puppet.py",
+        "scene.py",
+        "motion.py",
+        "registry.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.3-01",
+          "work": "Dựng hình trước, nghiêng ba phần tư trái/phải, nghiêng trái/phải và sau lưng. Giữ phụ kiện lệch bên đúng giải phẫu. Đánh dấu góc cần họa sĩ bổ sung.",
+          "acceptance": "12 vai × 6 góc × 4 biểu cảm cho 288 ảnh. Đúng 100% quy tắc phụ kiện bất đối xứng trong góc thấy được. Góc không đủ căn cứ yêu cầu duyệt.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.3-02",
+          "work": "Tách bộ xương người hai chân, thú bốn chân và robot khớp cứng. Mỗi loại có giới hạn khớp, điểm bám, thứ tự che khuất và danh sách hành động được hỗ trợ.",
+          "acceptance": "Mỗi bộ xương thực hiện 6 động tác phù hợp. Mở lại Blender, kiểm tra thiếu lớp, khớp vượt giới hạn và vật liệu sai. Không chấp nhận lỗi nghiêm trọng.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.3-03",
+          "work": "So sánh nhận dạng trên hình render với bảng nhân vật đã duyệt, kết hợp kiểm tra khóa và vật liệu. Không phạt thay đổi biểu cảm hoặc bộ đồ đã cho phép.",
+          "acceptance": "Render 30 đoạn ngắn chia 10 tập với 4 vai, 3 kiểu ánh sáng và thay đồ. Chấm mù đúng ≥ 95% trong 120 lượt, 0 lần đổi vai thật. Chặn toàn bộ 20 ca tráo tài nguyên cài sẵn.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao thư viện góc, ba bộ xương, bảng hành động tương thích và báo cáo sai lệch có ảnh từng trường hợp.",
+      "block": "Tệp khớp mã kiểm tra nhưng hình sai vai vẫn tính là lỗi.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.4",
+      "requires": "v3.3",
+      "title": "Chuyển động có trọng lượng và tương tác",
+      "area": "Diễn xuất",
+      "goal": "Nhân vật biết lấy đà, đặt chân, chuyển trọng tâm, nắm và trao đồ vật. Video mẫu cung cấp quỹ đạo tham chiếu.",
+      "files": [
+        "reference.py",
+        "motion.py",
+        "scene.py",
+        "world.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.4-01",
+          "work": "Từ video được phép dùng, chọn người và đoạn, lấy mốc khớp theo thời gian, ghi độ tin cậy, làm mượt, xử lý cảnh cắt và dịch động tác sang rig. Cho sửa đường chuyển động.",
+          "acceptance": "12 video có 3 mức che khuất. So với mốc gán tay, sai số trung vị ≤ 5% chiều dài thân ở khớp nhìn thấy. 100% khoảng mất dấu dài hơn 0,3 giây phải đánh dấu để xem lại.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.4-02",
+          "work": "Thêm pha chuẩn bị, gia tốc, dừng, dư chuyển động và chuyển tiếp giữa clip. Khóa bàn chân theo mặt sàn và điểm tiếp xúc tay theo đạo cụ.",
+          "acceptance": "Trên 20 chu kỳ đi/chạy, phân vị 95 độ trượt chân lúc trụ ≤ 2% chiều cao nhân vật. Không xuyên sàn quá 1% chiều cao ở bất kỳ khung nào.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.4-03",
+          "work": "Dùng một chủ sở hữu cho mỗi đạo cụ, sự kiện nhấc, chuyền, thả và nhận. Tạo phản ứng cho người nghe, nhìn đúng mục tiêu, tránh xuyên vật.",
+          "acceptance": "20 lần trao đèn hoặc nhận sao, không có vật trùng hay biến mất. Khoảng cách tay tới điểm bám ở phân vị 95 ≤ 3% chiều cao trong pha nắm.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao clip nguồn có quyền dùng hoặc dữ liệu thử tự tạo, lớp mốc khớp, video so sánh và số đo tiếp xúc.",
+      "block": "Không tính việc lấy nhịp chuyển cảnh hay chỉ chỉnh tốc độ máy quay là chuyển động lấy từ video.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.5",
+      "requires": "v3.4",
+      "title": "Đạo diễn tâm lý và biểu cảm tiếng Việt",
+      "area": "Diễn xuất",
+      "goal": "Phân biệt lời nói, ý định, trạng thái trước đó và phản ứng người nghe để tránh lặp một nét mặt cho cả câu.",
+      "files": [
+        "acting.py",
+        "screenplay.py",
+        "puppet.py",
+        "scene.py",
+        "series.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.5-01",
+          "work": "Giữ 48 trạng thái cũ. Bổ sung mục tiêu, quan hệ, ký ức từng vai, cảm xúc chính/phụ, cường độ, nguyên nhân và độ tin cậy. Ưu tiên chỉ dẫn rõ của biên kịch.",
+          "acceptance": "Bộ giữ kín 480 lượt thoại đã duyệt, tối thiểu 10 lượt mỗi nhãn chính, chia theo truyện. Macro-F1 ≥ 0,80. Báo điểm từng nhãn, ca bỏ qua và bảng nhầm lẫn.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.5-02",
+          "work": "Tách lời phủ định, trấn an, giấu buồn, ngập ngừng, mỉa mai và đổi ý. Giữ ngữ cảnh qua tập. Cho sửa diễn biến trên trục thời gian và khóa từng đoạn.",
+          "acceptance": "60 cặp câu cùng chữ khác ngữ cảnh, đúng cả hai vế ≥ 48 cặp. Tôn trọng 100% chỉ dẫn thủ công hợp lệ. Câu thiếu căn cứ phải nêu lý do cần xem lại.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.5-03",
+          "work": "Phối hợp mắt, mày, khẩu hình, nhịp thở, hướng nhìn, tư thế và khoảng nghỉ. Chuyển dần giữa hai nét mặt, tránh cắt cứng. Tách nhịp người nói và người nghe.",
+          "acceptance": "24 đoạn so sánh mù với v3.0, 3 người chấm mỗi đoạn. ≥ 51/72 lượt thích bản mới hơn, hòa vẫn tính vào mẫu. Điểm tự nhiên trung vị ≥ 4/5.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao bộ kiểm thử tiếng Việt, trình sửa từng nhịp biểu cảm, video A/B và phiếu chấm gốc.",
+      "block": "Không dùng câu mẫu đã viết quy tắc để thay cho tập kiểm tra độc lập.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.6",
+      "requires": "v3.5",
+      "title": "Giọng Việt đa vai và khớp khẩu hình",
+      "area": "Diễn xuất",
+      "goal": "Gắn giọng theo vai, giữ đúng người nói khi đối thoại nhanh, ngắt lời hoặc có hai tiếng đồng thời.",
+      "files": [
+        "dialogue.py",
+        "audio.py",
+        "scene.py",
+        "providers.py",
+        "post.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.6-01",
+          "work": "Tách đường thoại mỗi vai, phiên bản giọng, cảm xúc, tốc độ, ngắt nghỉ và âm lượng. Nhận WAV hoặc TTS được phép sử dụng. Chọn chế độ bắt buộc có tiếng hoặc phụ đề.",
+          "acceptance": "4 vai, 120 câu và 20 đoạn có lời chồng. Không nhầm giọng, không mất câu. Thiếu giọng ở chế độ bắt buộc phải dừng rõ lý do trước xuất.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.6-02",
+          "work": "Căn chữ và âm vị tiếng Việt với âm thanh, chuyển thành hình miệng và trộn các hình lân cận. Ưu tiên mốc tay đã duyệt. Cho nghe và sửa theo khung.",
+          "acceptance": "Dùng ≥ 300 mốc người gán trên tối thiểu 30 câu. Sai số tuyệt đối trung vị ≤ 60 ms và phân vị 95 ≤ 120 ms. Kiểm tra môi khép, nguyên âm dài, im lặng và nói chồng.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.6-03",
+          "work": "Trộn giọng, giảm nhạc khi có thoại, quản lý SFX và âm nền. Báo cáo mức đỉnh, lệch tiếng với hình, thiếu tệp và quyền sử dụng.",
+          "acceptance": "Xuất 10 đoạn, không cắt đỉnh, true peak ≤ −1 dBTP, chênh thời lượng âm thanh và hình ≤ 1 khung của tốc độ gốc. Thử lại trên MP4 sau mã hóa.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao timeline từng vai, mốc âm vị, bản trộn, SRT, báo cáo độ lệch và đoạn thử hai người nói.",
+      "block": "Không coi tín hiệu mô phỏng là bằng chứng giọng thật. Giữ nguyên giới hạn của bản thu Mây đã bị chặn. Dùng bộ thử độc lập được phép.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.7",
+      "requires": "v3.6",
+      "title": "Biên kịch, dàn cảnh và tính liên tục",
+      "area": "Tự động hóa",
+      "goal": "Một truyện dài trở thành loạt tập có mở đầu, cao trào, kết thúc và trạng thái được truyền qua các cảnh.",
+      "files": [
+        "screenplay.py",
+        "series.py",
+        "cinema.py",
+        "world.py",
+        "reference.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.7-01",
+          "work": "Nhận TXT, Markdown, DOCX, PDF, bổ sung OCR cho bản quét có màn hình soát lỗi. Chia theo sự kiện, nhân vật và thời lượng. Giữ chỉ dẫn tập tường minh và liên kết ngược tới đoạn nguồn.",
+          "acceptance": "20 bản thảo gồm 5 bản quét rõ. 100% dòng thoại có liên kết về nguồn, không mất hoặc lặp câu. Tỉ lệ lỗi ký tự OCR ≤ 3% trên bản rõ, vùng không chắc được đánh dấu.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.7-02",
+          "work": "Lập hồ sơ truyện theo tập, trạng thái trước/sau của đồ vật, thời gian, trang phục, vị trí, quan hệ và kiến thức mỗi vai. Chọn cỡ cảnh, trục nhìn, ánh sáng, phản ứng theo ý đồ.",
+          "acceptance": "10 tập, 100 cảnh, cài 30 lỗi nối cảnh. Phát hiện ≥ 28/30, không bỏ sót tráo vai hoặc đổi chủ đạo cụ trái kịch bản. Báo giả ≤ 5% trên 100 cảnh sạch đối chứng.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.7-03",
+          "work": "Tạo storyboard, phim nháp có thời lượng, kiểm tra bố cục ngang, dọc, vuông và chữ. Duyệt từng cảnh, khóa phần đã sửa. Tạo lại đoạn phụ thuộc khi sửa truyện.",
+          "acceptance": "30 cảnh × 3 tỉ lệ. Không mất chủ thể bắt buộc hoặc cắt chữ. Thử 10 lần sửa cục bộ và chứng minh 100% cảnh đã khóa, không liên quan giữ nguyên.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao hồ sơ truyện, bản đồ nguồn, storyboard, phim nháp, trình so sánh các lần sửa và báo cáo nối cảnh.",
+      "block": "Không tự thêm nhân vật hoặc đổi cốt truyện khi người dùng chọn chế độ bám sát bản thảo.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.8",
+      "requires": "v3.7",
+      "title": "Kết nối AI, API và MCP có kiểm soát",
+      "area": "Tích hợp",
+      "goal": "Dùng bộ kết nối theo năng lực, quản lý dữ liệu gửi ra ngoài, chi phí và lỗi dịch vụ.",
+      "files": [
+        "providers.py",
+        "bridge.py",
+        "web.py",
+        "editor.html",
+        "dialogue.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.8-01",
+          "work": "Nhập JSON, cURL và OpenAPI vào bản xem trước. Chọn endpoint, ánh xạ trường vào/ra, xác thực qua biến môi trường, dữ liệu ảnh và âm thanh. Hỗ trợ tác vụ bất đồng bộ, trạng thái, hủy và giới hạn thời gian.",
+          "acceptance": "30 cấu hình hợp lệ và không hợp lệ. 100% mẫu hợp lệ ánh xạ đúng, từ chối lệnh shell, URL chứa bí mật và dữ liệu sai cấu trúc. Không ghi khóa vào log, dự án hay ZIP.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.8-02",
+          "work": "Cùng một hợp đồng công cụ cho giao diện, CLI và MCP. Phân quyền đọc, dựng thử, dựng thật và gửi dữ liệu. Giới hạn nhà cung cấp và ngân sách, giám sát lượt gọi, xử lý lỗi quá tải và mất mạng.",
+          "acceptance": "Tạo 20 lỗi mạng hoặc phản hồi sai. Không nhân đôi tác vụ tính phí. Khi chưa biết trạng thái thì dừng đối soát. Chặn 100% công cụ chưa được bật và chi phí vượt trần cấu hình.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.8-03",
+          "work": "Chạy thử máy chủ và máy khách MCP, dịch vụ chat, thị giác và TTS với dữ liệu thử có quyền dùng. Có đường chạy cục bộ khi không cấp khóa.",
+          "acceptance": "Đối chiếu cùng yêu cầu từ CLI, giao diện và MCP. Có biên nhận thử thật cho từng năng lực được công bố, trên ít nhất 2 nhà cung cấp tổng cộng. Kiểm tra ngoại tuyến không phát sinh kết nối ra ngoài.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao mẫu cấu hình không chứa bí mật, nhật ký đã che dữ liệu và bảng năng lực thử thật, giả lập, chưa thử.",
+      "block": "Thiếu tài khoản, quyền gửi hoặc ngân sách thì ghi BLOCKED cho phần tương ứng. Không tự mua API hoặc hạ điều kiện nghiệm thu.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v3.9",
+      "requires": "v3.8",
+      "title": "Sản xuất hàng loạt và phục hồi",
+      "area": "Tự động hóa",
+      "goal": "Một yêu cầu sản xuất chạy qua nhiều tập, tự kiểm tra và cho phép tiếp tục sau gián đoạn.",
+      "files": [
+        "production.py",
+        "cache.py",
+        "series.py",
+        "post.py",
+        "web.py",
+        "may.py"
+      ],
+      "tasks": [
+        {
+          "id": "v3.9-01",
+          "work": "Biểu diễn phụ thuộc theo tập, cảnh, khung, giọng và phụ đề. Mỗi bước có đầu vào phiên bản hóa, đầu ra, biên nhận, hạn mức CPU, RAM, dung lượng và khóa ghi. Cho tạm dừng, hủy và chạy tiếp.",
+          "acceptance": "Từ một TXT, tự dựng 30 MP4 draft, mỗi tập ≥ 3 cảnh, 4 vai xoay thứ tự. Lần chạy lại không sửa gì phải bỏ qua 30/30 tập hợp lệ. Ghi thời gian, RAM, ổ đĩa, số lần gọi dịch vụ.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.9-02",
+          "work": "Phân biệt chỉ dựng nháp, chờ duyệt và tự xuất với hồ sơ đã duyệt. Tự sửa lỗi kỹ thuật có giới hạn. Dừng để duyệt khi đổi nhận dạng, thiếu giọng bắt buộc hoặc thiếu dữ liệu có quyền dùng.",
+          "acceptance": "Gây 12 sự cố gồm dừng máy, tệp hỏng, cạn dung lượng, hết hạn yêu cầu và chạy trùng. Khôi phục 12/12 sau xử lý nguyên nhân, không mất tập, không ghi đè bản tốt.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v3.9-03",
+          "work": "Kiểm tra MP4 bằng giải mã, kiểm tra giọng, mặt, phụ đề, khung đen ngoài chủ đích và đồ vật. Xuất MP4, SRT, ảnh bìa, Blender, tệp dựng, mô tả và báo cáo theo tập.",
+          "acceptance": "Sửa một câu phụ đề, một tệp giọng và một góc máy trong ba thử nghiệm tách biệt. Chỉ chạy lại phần chịu ảnh hưởng, không render 3D khi chỉ sửa chữ. Kiểm tra một bản sao trên máy khác.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao bảng điều khiển hàng đợi, nhật ký từng công đoạn, biên nhận đã kiểm tra và video phục hồi.",
+      "block": "Chỉ tính tự động trọn tuyến khi dùng đầu vào đã công bố và không sửa thủ công ẩn trong quá trình đo.",
+      "status": "PLANNED"
+    },
+    {
+      "version": "v4.0",
+      "requires": "v3.9",
+      "title": "Nghiệm thu và phát hành Studio",
+      "area": "Phát hành",
+      "goal": "Chạy được từ gói mới trên máy đích, kiểm tra bằng sản phẩm hoàn chỉnh và bàn giao có thể tái lập.",
+      "files": [
+        "may.py",
+        "editor.html",
+        "web.py",
+        "post.py",
+        "qa/browser_optional.py",
+        "qa/demo.py"
+      ],
+      "tasks": [
+        {
+          "id": "v4.0-01",
+          "work": "Đóng gói trình kiểm tra môi trường, hướng dẫn cài, sao lưu và chuyển dự án. Thử giao diện trên trình duyệt thật ở Windows, Linux và macOS, đường dẫn có dấu, nhập ảnh, sửa vai, hoàn tác, lưu và xuất.",
+          "acceptance": "3 hệ điều hành × 2 trình duyệt mục tiêu × 8 thao tác chính. 48/48 thao tác đạt, không mất dự án. Ghi phiên bản thực tế, video hoặc ảnh bằng chứng và log lỗi.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v4.0-02",
+          "work": "Dựng một phim đối chiếu với v3.0 và một loạt mới từ ảnh được phép dùng, bản thảo và bộ giọng đã duyệt. Tách tốc độ dựng thật khỏi tốc độ đóng gói MP4. Xuất ngang và dọc 1080p.",
+          "acceptance": "Loạt 10 tập, mỗi tập ≥ 60 giây, ≥ 4 vai lặp lại, ít nhất hai loại rig. 24 hoặc 30 khung gốc/giây, kiểm tra chỉ số khung nguồn, không nhân đôi 15 lên 30 để đạt chỉ tiêu. 0 lần tráo vai, sai giọng, mất câu hoặc mất tệp.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "v4.0-03",
+          "work": "Chạy lại toàn bộ nghiệm thu, kiểm tra hồi quy đường cũ, so thời gian trên cùng cấu hình, ghi chi phí từng phút phim. Mở dự án Blender, kiểm tra tệp đính kèm trên bản giải nén sạch.",
+          "acceptance": "100% điều kiện bắt buộc từ v3.1–v3.9 có bằng chứng trên bản ứng viên. 0 lỗi chặn phát hành. Thử khôi phục mã và dự án từ gói cuối, kiểm tra dấu vân tay tệp và phát toàn bộ video.",
+          "status": "PLANNED"
+        }
+      ],
+      "deliver": "Bàn giao source, bản chạy, Git bundle, tài liệu, demo, bộ dự án, báo cáo kiểm thử, giới hạn đã biết và hướng dẫn quay lui.",
+      "block": "Chỉ gắn tag v4.0 khi mọi điều kiện đã đạt. Tách rõ nền tảng chưa thử và bản thử nghiệm chưa phát hành.",
+      "status": "PLANNED"
+    }
+  ]
+}

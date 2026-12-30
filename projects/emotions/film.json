@@ -1,0 +1,183 @@
+{
+  "title": "18 sắc thái • Mây",
+  "fps": 12,
+  "format": "1:1",
+  "actors": {
+    "Su": {
+      "hair": "bun",
+      "palette": "mint",
+      "shape": "square",
+      "size": 0.96
+    },
+    "Bo": {
+      "hair": "spike",
+      "palette": "sun",
+      "shape": "oval",
+      "size": 1.03
+    }
+  },
+  "shots": [
+    {
+      "text": "Hỉ · Vui",
+      "actor": "main",
+      "set": "roof",
+      "emotion": "joy",
+      "transition": "cut",
+      "camera": "push",
+      "duration": 1
+    },
+    {
+      "text": "Nộ · Giận",
+      "actor": "Su",
+      "set": "roof",
+      "emotion": "anger",
+      "transition": "dissolve",
+      "camera": "pull",
+      "duration": 1
+    },
+    {
+      "text": "Ái · Yêu",
+      "actor": "Bo",
+      "set": "roof",
+      "emotion": "love",
+      "transition": "wipe",
+      "camera": "orbit",
+      "duration": 1
+    },
+    {
+      "text": "Ố · Ghét",
+      "actor": "main",
+      "set": "studio",
+      "emotion": "disgust",
+      "transition": "dip",
+      "camera": "pan",
+      "duration": 1
+    },
+    {
+      "text": "Ai · Buồn",
+      "actor": "Su",
+      "set": "studio",
+      "emotion": "sad",
+      "transition": "iris",
+      "camera": "tilt",
+      "duration": 1
+    },
+    {
+      "text": "Cụ · Sợ",
+      "actor": "Bo",
+      "set": "studio",
+      "emotion": "fear",
+      "transition": "cut",
+      "camera": "roll",
+      "duration": 1
+    },
+    {
+      "text": "Dục · Mong",
+      "actor": "main",
+      "set": "reef",
+      "emotion": "wish",
+      "transition": "dissolve",
+      "camera": "snap",
+      "duration": 1
+    },
+    {
+      "text": "Ngạc nhiên",
+      "actor": "Su",
+      "set": "reef",
+      "emotion": "surprise",
+      "transition": "wipe",
+      "camera": "still",
+      "duration": 1
+    },
+    {
+      "text": "Tò mò",
+      "actor": "Bo",
+      "set": "reef",
+      "emotion": "curious",
+      "transition": "dip",
+      "camera": "push",
+      "duration": 1
+    },
+    {
+      "text": "Quyết tâm",
+      "actor": "main",
+      "set": "roof",
+      "emotion": "focus",
+      "transition": "iris",
+      "camera": "pull",
+      "duration": 1
+    },
+    {
+      "text": "Tự hào",
+      "actor": "Su",
+      "set": "roof",
+      "emotion": "proud",
+      "transition": "cut",
+      "camera": "orbit",
+      "duration": 1
+    },
+    {
+      "text": "Ngượng",
+      "actor": "Bo",
+      "set": "roof",
+      "emotion": "shy",
+      "transition": "dissolve",
+      "camera": "pan",
+      "duration": 1
+    },
+    {
+      "text": "Bối rối",
+      "actor": "main",
+      "set": "studio",
+      "emotion": "confused",
+      "transition": "wipe",
+      "camera": "tilt",
+      "duration": 1
+    },
+    {
+      "text": "Buồn ngủ",
+      "actor": "Su",
+      "set": "studio",
+      "emotion": "sleepy",
+      "transition": "dip",
+      "camera": "roll",
+      "duration": 1
+    },
+    {
+      "text": "Nhẹ nhõm",
+      "actor": "Bo",
+      "set": "studio",
+      "emotion": "relief",
+      "transition": "iris",
+      "camera": "snap",
+      "duration": 1
+    },
+    {
+      "text": "Tinh nghịch",
+      "actor": "main",
+      "set": "reef",
+      "emotion": "play",
+      "transition": "cut",
+      "camera": "still",
+      "duration": 1
+    },
+    {
+      "text": "Bình thản",
+      "actor": "Su",
+      "set": "reef",
+      "emotion": "calm",
+      "transition": "dissolve",
+      "camera": "push",
+      "duration": 1
+    },
+    {
+      "text": "Trung tính",
+      "actor": "Bo",
+      "set": "reef",
+      "emotion": "neutral",
+      "transition": "wipe",
+      "camera": "pull",
+      "duration": 1
+    }
+  ]
+}

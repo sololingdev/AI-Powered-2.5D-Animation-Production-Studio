@@ -1,0 +1,170 @@
+[
+  {
+    "file": "1-multiple.png",
+    "expected": "multiple",
+    "actual": [
+      "multiple"
+    ],
+    "ok": true
+  },
+  {
+    "file": "1-backlight.png",
+    "expected": "backlight",
+    "actual": [
+      "backlight"
+    ],
+    "ok": true
+  },
+  {
+    "file": "1-feet_cut.png",
+    "expected": "feet_cut",
+    "actual": [
+      "feet_cut"
+    ],
+    "ok": true
+  },
+  {
+    "file": "1-occlusion.png",
+    "expected": "occlusion",
+    "actual": [
+      "multiple",
+      "check_legs",
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "2-multiple.png",
+    "expected": "multiple",
+    "actual": [
+      "multiple"
+    ],
+    "ok": true
+  },
+  {
+    "file": "2-backlight.png",
+    "expected": "backlight",
+    "actual": [
+      "backlight"
+    ],
+    "ok": true
+  },
+  {
+    "file": "2-feet_cut.png",
+    "expected": "feet_cut",
+    "actual": [
+      "feet_cut"
+    ],
+    "ok": true
+  },
+  {
+    "file": "2-occlusion.png",
+    "expected": "occlusion",
+    "actual": [
+      "multiple",
+      "check_legs",
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "3-multiple.png",
+    "expected": "multiple",
+    "actual": [
+      "multiple"
+    ],
+    "ok": true
+  },
+  {
+    "file": "3-backlight.png",
+    "expected": "backlight",
+    "actual": [
+      "backlight"
+    ],
+    "ok": true
+  },
+  {
+    "file": "3-feet_cut.png",
+    "expected": "feet_cut",
+    "actual": [
+      "feet_cut"
+    ],
+    "ok": true
+  },
+  {
+    "file": "3-occlusion.png",
+    "expected": "occlusion",
+    "actual": [
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "4-multiple.png",
+    "expected": "multiple",
+    "actual": [
+      "multiple"
+    ],
+    "ok": true
+  },
+  {
+    "file": "4-backlight.png",
+    "expected": "backlight",
+    "actual": [
+      "backlight",
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "4-feet_cut.png",
+    "expected": "feet_cut",
+    "actual": [
+      "feet_cut",
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "4-occlusion.png",
+    "expected": "occlusion",
+    "actual": [
+      "occlusion"
+    ],
+    "ok": true
+  },
+  {
+    "file": "5-multiple.png",
+    "expected": "multiple",
+    "actual": [
+      "multiple"
+    ],
+    "ok": true
+  },
+  {
+    "file": "5-backlight.png",
+    "expected": "backlight",
+    "actual": [
+      "backlight"
+    ],
+    "ok": true
+  },
+  {
+    "file": "5-feet_cut.png",
+    "expected": "feet_cut",
+    "actual": [
+      "feet_cut"
+    ],
+    "ok": true
+  },
+  {
+    "file": "5-occlusion.png",
+    "expected": "occlusion",
+    "actual": [
+      "multiple",
+      "check_legs",
+      "occlusion"
+    ],
+    "ok": true
+  }
+]

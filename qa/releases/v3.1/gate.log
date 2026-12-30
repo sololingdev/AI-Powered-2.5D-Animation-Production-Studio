@@ -1,0 +1,126 @@
+test_beats (test_3.Acting.test_beats) ... ok
+test_negation (test_3.Acting.test_negation) ... ok
+test_reaction (test_3.Acting.test_reaction) ... ok
+test_http (test_3.Bridge.test_http) ... 127.0.0.1 - - [29/Dec/2026 14:14:24] "POST / HTTP/1.1" 200 -
+ok
+test_import (test_3.Bridge.test_import) ... ok
+test_stdio (test_3.Bridge.test_stdio) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+ok
+test_aspect (test_3.Cameras.test_aspect) ... ok
+test_reaction (test_3.Cameras.test_reaction) ... ok
+test_hands (test_3.Choreography.test_hands) ... ok
+test_sequence (test_3.Choreography.test_sequence) ... ok
+test_solver (test_3.Choreography.test_solver) ... ok
+test_catalog_design (test_3.Design.test_catalog_design) ... ok
+test_costume_changes (test_3.Design.test_costume_changes) ... ok
+test_old_registry (test_3.Design.test_old_registry) ... ok
+test_missing_voice (test_3.Dialogue.test_missing_voice) ... ok
+test_timed_duo (test_3.Dialogue.test_timed_duo) ... ok
+test_wrong_voice (test_3.Dialogue.test_wrong_voice) ... ok
+test_alias_lock (test_3.Identity.test_alias_lock) ... ok
+test_collision (test_3.Identity.test_collision) ... ok
+test_cross_episode (test_3.Identity.test_cross_episode) ... ok
+test_permutations (test_3.Identity.test_permutations) ... ok
+test_extract (test_3.Reference.test_extract) ... ok
+test_video (test_3.Reference.test_video) ... ok
+test_evening (test_3.Worlds.test_evening) ... ok
+test_prop_bounds (test_3.Worlds.test_prop_bounds) ... ok
+test_30_episodes (test_series.Story.test_30_episodes) ... ok
+test_adaptive (test_series.Story.test_adaptive) ... ok
+test_bad_flight (test_series.Story.test_bad_flight) ... ok
+test_bravery (test_series.Story.test_bravery) ... ok
+test_credits (test_series.Story.test_credits) ... ok
+test_long_auto (test_series.Story.test_long_auto) ... ok
+test_no_injected_attributes (test_series.Story.test_no_injected_attributes) ... ok
+test_no_swap (test_series.Story.test_no_swap) ... ok
+test_pin (test_series.Story.test_pin) ... ok
+test_provider (test_series.Story.test_provider) ... ok
+test_tts_transport (test_series.Story.test_tts_transport) ... 127.0.0.1 - - [29/Dec/2026 14:14:27] "POST /speech HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:27] "POST /speech HTTP/1.1" 200 -
+ok
+test_unknown (test_series.Story.test_unknown) ... ok
+test_variants_do_not_drift (test_series.Story.test_variants_do_not_drift) ... ok
+test_vietnamese_cues (test_series.Story.test_vietnamese_cues) ... ok
+test_ai_response_mock (test_studio.StudioTest.test_ai_response_mock) ... ok
+test_beat (test_studio.StudioTest.test_beat) ... ok
+test_cache_identity (test_studio.StudioTest.test_cache_identity) ... ok
+test_catalog (test_studio.StudioTest.test_catalog) ... ok
+test_demo (test_studio.StudioTest.test_demo) ... ok
+test_duck (test_studio.StudioTest.test_duck) ... ok
+test_editor_backend (test_studio.StudioTest.test_editor_backend) ... ok
+test_invalid (test_studio.StudioTest.test_invalid) ... ok
+test_legacy (test_studio.StudioTest.test_legacy) ... ok
+test_plaintext (test_studio.StudioTest.test_plaintext) ... ok
+test_transition (test_studio.StudioTest.test_transition) ... ok
+test_voice_mappings (test_studio.StudioTest.test_voice_mappings) ... ok
+test_lock_released (test_v11.StabilityTests.test_lock_released) ... ok
+test_project_save_load_and_replace (test_v11.StabilityTests.test_project_save_load_and_replace) ... ok
+test_project_traversal (test_v11.StabilityTests.test_project_traversal) ... ok
+test_sandbox_media (test_v12.EditorTests.test_sandbox_media) ... ok
+test_ensemble (test_v13.EnsembleTests.test_ensemble) ... ok
+test_no_duplicate (test_v13.EnsembleTests.test_no_duplicate) ... ok
+test_speaker_present (test_v13.EnsembleTests.test_speaker_present) ... ok
+test_bad_prop (test_v14.WorldTests.test_bad_prop) ... ok
+test_direct_world (test_v14.WorldTests.test_direct_world) ... ok
+test_world_catalog (test_v14.WorldTests.test_world_catalog) ... ok
+test_distinct_motion (test_v15.MotionTests.test_distinct_motion) ... ok
+test_invalid_action (test_v15.MotionTests.test_invalid_action) ... ok
+test_jump (test_v15.MotionTests.test_jump) ... ok
+test_positions_and_continuity (test_v15.MotionTests.test_positions_and_continuity) ... ok
+test_bad_heading (test_v16.DirectorTests.test_bad_heading) ... ok
+test_context_and_roles (test_v16.DirectorTests.test_context_and_roles) ... ok
+test_no_text (test_v16.DirectorTests.test_no_text) ... ok
+test_cancel_and_validation (test_v20.ProductionTests.test_cancel_and_validation) ... ok
+test_media_receipt_detects_corruption (test_v20.ProductionTests.test_media_receipt_detects_corruption) ... ok
+test_resume_and_repair (test_v20.ProductionTests.test_resume_and_repair) ... ok
+test_20_conflicts (test_v31.Ledger.test_20_conflicts) ... ok
+test_30_episodes_24_orders (test_v31.Ledger.test_30_episodes_24_orders) ... ok
+test_40_preflight (test_v31.Ledger.test_40_preflight) ... ok
+test_cli_stdio (test_v31.Ledger.test_cli_stdio) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+ok
+test_history (test_v31.Ledger.test_history) ... ok
+test_old (test_v31.Ledger.test_old) ... ok
+test_relock (test_v31.Ledger.test_relock) ... ok
+test_strip (test_v31.Ledger.test_strip) ... ok
+
+----------------------------------------------------------------------
+Ran 79 tests in 6.117s
+
+OK
+127.0.0.1 - - [29/Dec/2026 14:14:31] "GET /init HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /projects HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /split HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /open HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "GET /cast HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "GET /cast-sample HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /vault HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /vault HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /direct HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /vault HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /vault HTTP/1.1" 400 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /media HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /save HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /series HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 14:14:31] "POST /save HTTP/1.1" 403 -
+JS actual editor script / mock DOM: PASS
+HTTP /vault and CLI verification parity: PASS
+Real HTTP server + JS logic simulation: PASS (not full browser)
+Blender scene state: PASS
+Rig lock & projected face centers: PASS
+Embedded rig texture mapping & content: PASS
+Blender 4.3.2
+Read blend: "/workspace/scratch/d0cafb9a6749/May4/build/f6d74bb818dbd5/film.blend"
+
+Blender quit
+/workspace/scratch/d0cafb9a6749/May4/build/f6d74bb818dbd5
+/workspace/scratch/d0cafb9a6749/May4/build/f6d74bb818dbd5/storyboard.jpg
+Đang ghép video và kiểm tra luồng âm thanh…
+/workspace/scratch/d0cafb9a6749/May4/build/f6d74bb818dbd5/video.mp4
+{"version": "v3.1", "status": "PASS", "elapsed_seconds": 9.62, "frames": 15, "shots": 2, "resolution": [512, 288], "video": {"programs": [], "stream_groups": [], "streams": [{"codec_name": "h264", "codec_type": "video", "width": 512, "height": 288, "r_frame_rate": "12/1", "duration": "1.250000", "nb_frames": "15"}, {"codec_name": "aac", "codec_type": "audio", "r_frame_rate": "0/0", "duration": "1.250000", "nb_frames": "60"}]}, "cache": "f6d74bb818dbd5", "scope": "Linux Blender 4.3.2, FFmpeg; draft smoke + cumulative unittest"}

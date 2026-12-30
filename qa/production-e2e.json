@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "initial": {
+    "title": "Mây và những người bạn",
+    "status": "complete",
+    "episodes": [
+      {
+        "id": "tap-01",
+        "quality": "draft",
+        "status": "complete",
+        "key": "9608937236a4d1"
+      },
+      {
+        "id": "tap-02",
+        "quality": "draft",
+        "status": "complete",
+        "key": "d7fd656ddb9e98"
+      },
+      {
+        "id": "tap-03",
+        "quality": "draft",
+        "status": "complete",
+        "key": "4fb65826f07960"
+      }
+    ],
+    "updated": 1798534336.4414053
+  },
+  "resume": {
+    "title": "Mây và những người bạn",
+    "status": "complete",
+    "episodes": [
+      {
+        "id": "tap-01",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "9608937236a4d1"
+      },
+      {
+        "id": "tap-02",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "d7fd656ddb9e98"
+      },
+      {
+        "id": "tap-03",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "4fb65826f07960"
+      }
+    ],
+    "updated": 1798534336.8625855
+  },
+  "repair_video": {
+    "title": "Mây và những người bạn",
+    "status": "complete",
+    "episodes": [
+      {
+        "id": "tap-01",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "9608937236a4d1"
+      },
+      {
+        "id": "tap-02",
+        "quality": "draft",
+        "status": "complete",
+        "key": "d7fd656ddb9e98"
+      },
+      {
+        "id": "tap-03",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "4fb65826f07960"
+      }
+    ],
+    "updated": 1798534337.835422
+  },
+  "repair_media": {
+    "title": "Mây và những người bạn",
+    "status": "complete",
+    "episodes": [
+      {
+        "id": "tap-01",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "9608937236a4d1"
+      },
+      {
+        "id": "tap-02",
+        "quality": "draft",
+        "status": "skipped",
+        "key": "d7fd656ddb9e98"
+      },
+      {
+        "id": "tap-03",
+        "quality": "draft",
+        "status": "complete",
+        "key": "4fb65826f07960"
+      }
+    ],
+    "updated": 1798534338.7960184
+  },
+  "portable_media": true
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "shot": 1,
+    "actor": "@narrator",
+    "voice": "narrator",
+    "source": "recorded",
+    "start": 0.0,
+    "end": 3.11
+  },
+  {
+    "shot": 2,
+    "actor": "Vung",
+    "voice": "Vung",
+    "source": "silent"
+  },
+  {
+    "shot": 3,
+    "actor": "Bap",
+    "voice": "Bap",
+    "source": "silent"
+  },
+  {
+    "shot": 4,
+    "actor": "Vung",
+    "voice": "Vung",
+    "source": "silent"
+  },
+  {
+    "shot": 5,
+    "actor": "Bap",
+    "voice": "Bap",
+    "source": "silent"
+  },
+  {
+    "shot": 6,
+    "actor": "Vung",
+    "voice": "Vung",
+    "source": "silent"
+  },
+  {
+    "shot": 7,
+    "actor": "Bap",
+    "voice": "Bap",
+    "source": "silent"
+  },
+  {
+    "shot": 8,
+    "actor": "@narrator",
+    "voice": "narrator",
+    "source": "recorded",
+    "start": 18.933333333333334,
+    "end": 22.10333333333333
+  }
+]
